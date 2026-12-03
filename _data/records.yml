@@ -1,3 +1,114 @@
+- title: Bobby Hutcherson - The Kicker
+  description:
+  condition_vinyl: NM
+  condition_cover: NM
+  price: 9999
+  sold: false
+  for_sale: true
+  label: Blue Note, Blue Note, Blue Note, Blue Note
+  catalog: B0031654-01, BST 21437, ST-21437, 21437
+  year: 2020
+  discogs_url: https://www.discogs.com/release/15797945
+  front_image: /assets/img/15797945/1.jpg
+  other_images:
+  - /assets/img/15797945/2.jpg
+
+- title: Miles Davis - Milestones
+  description:
+  condition_vinyl: VG
+  condition_cover: VG
+  price: 9999
+  sold: false
+  for_sale: true
+  label: Columbia
+  catalog: CL 1193
+  year: 1958
+  discogs_url: https://www.discogs.com/release/10772385
+  front_image: /assets/img/10772385/1.jpg
+  other_images:
+  - /assets/img/10772385/2.jpg
+
+- title: Donald Byrd - Chant
+  description:
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 9999
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: LT-991
+  year: 1979
+  discogs_url: https://www.discogs.com/release/1140179
+  front_image: /assets/img/1140179/1.jpg
+  other_images:
+  - /assets/img/1140179/2.jpg
+
+- title: Don Ellis - New Ideas
+  description:
+  condition_vinyl: VG
+  condition_cover: VG+
+  price: 9999
+  sold: false
+  for_sale: true
+  label: New Jazz, New Jazz
+  catalog: NJ 8257, NJLP 8257
+  year: 1961
+  discogs_url: https://www.discogs.com/release/3592429
+  front_image: /assets/img/3592429/1.jpg
+  other_images:
+  - /assets/img/3592429/2.jpg
+
+- title: Miles Davis - Volume 1
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG
+  price: 9999
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 1501
+  year: 1959
+  discogs_url: https://www.discogs.com/release/12122237
+  front_image: /assets/img/12122237/1.jpg
+  other_images:
+  - /assets/img/12122237/2.jpg
+  - /assets/img/12122237/3.jpg
+  - /assets/img/12122237/4.jpg
+  - /assets/img/12122237/5.jpg
+
+- title: Ornette Coleman - The Shape Of Jazz To Come
+  description:
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 9999
+  sold: false
+  for_sale: true
+  label: Atlantic
+  catalog: '1317'
+  year:
+  discogs_url: https://www.discogs.com/release/5963584
+  front_image: /assets/img/5963584/1.jpg
+  other_images:
+  - /assets/img/5963584/2.jpg
+  - /assets/img/5963584/3.jpg
+  - /assets/img/5963584/4.jpg
+  - /assets/img/5963584/5.jpg
+
+- title: Freddie Redd Quintet - Shades Of Redd
+  description:
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 500
+  sold: false
+  for_sale: true
+  label: Classic Records, Blue Note
+  catalog: BN 4045-MONO-200G, BLP 4045
+  year: 2005
+  discogs_url: https://www.discogs.com/release/3097177
+  front_image: /assets/img/3097177/1.jpg
+  other_images:
+  - /assets/img/3097177/2.jpg
+
 # ---- Added 2026-11-15 from the Discogs collection export.
 # ---- Placeholder photos from Discogs and price 9999: replace with own photos and real prices.
 

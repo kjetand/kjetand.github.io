@@ -3843,3 +3843,80 @@
   - /assets/img/1603958/3.jpg
   - /assets/img/1603958/4.jpg
   - /assets/img/1603958/5.jpg
+
+- title: The Donald Byrd Quintet - Byrd In Paris
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 9999
+  sold: false
+  for_sale: true
+  label: Brunswick
+  catalog: 87 903
+  year: 1958
+  discogs_url: https://www.discogs.com/release/3761438
+  front_image: /assets/img/3761438/1.jpg
+  other_images:
+  - /assets/img/3761438/2.jpg
+  - /assets/img/3761438/3.jpg
+  - /assets/img/3761438/4.jpg
+  - /assets/img/3761438/5.jpg
+  - /assets/img/3761438/6.jpg
+  - /assets/img/3761438/7.jpg
+
+- title: The Miles Davis Quintet - Steamin' With The Miles Davis Quintet
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 9999
+  sold: false
+  for_sale: true
+  label: Barclay, Prestige
+  catalog: 84 087, PRLP 7200
+  year: 1962
+  discogs_url: https://www.discogs.com/release/7073526
+  front_image: /assets/img/7073526/1.jpg
+  other_images:
+  - /assets/img/7073526/2.jpg
+  - /assets/img/7073526/3.jpg
+  - /assets/img/7073526/4.jpg
+  - /assets/img/7073526/5.jpg
+
+- title: Sonny Criss - Mr Blues Pour Flirter
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 9999
+  sold: false
+  for_sale: true
+  label: Brunswick
+  catalog: 87 519
+  year: 1963
+  discogs_url: https://www.discogs.com/release/4799457
+  front_image: /assets/img/4799457/1.jpg
+  other_images:
+  - /assets/img/4799457/2.jpg
+  - /assets/img/4799457/3.jpg
+  - /assets/img/4799457/4.jpg
+  - /assets/img/4799457/5.jpg
+  - /assets/img/4799457/6.jpg
+
+- title: Miles Davis - Volume 2
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 9999
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 1502
+  year: 1956
+  discogs_url: https://www.discogs.com/release/2108054
+  front_image: /assets/img/2108054/1.jpg
+  other_images:
+  - /assets/img/2108054/2.jpg
+  - /assets/img/2108054/3.jpg
+  - /assets/img/2108054/4.jpg
+  - /assets/img/2108054/5.jpg
+  - /assets/img/2108054/6.jpg
+  - /assets/img/2108054/7.jpg

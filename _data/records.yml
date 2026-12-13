@@ -461,10 +461,10 @@
   - /assets/img/4869746/5.jpg
 
 - title: Walt Dickerson - Relativity
-  description:
-  condition_vinyl: VG+
+  description: Light repetitive tick track 1 side B, rest of record is VG+.
+  condition_vinyl: VG(+)
   condition_cover: VG+
-  price: 850
+  price: 1250
   sold: false
   for_sale: true
   label: New Jazz
@@ -664,7 +664,7 @@
   condition_vinyl: EX
   condition_cover: VG(+)
   price: 6000
-  sold: false
+  sold: true
   for_sale: false
   label: Blue Note
   catalog: BLP 1572
@@ -729,7 +729,7 @@
   description:
   condition_vinyl: EX
   condition_cover: EX
-  price: 7000
+  price: 8500
   sold: false
   for_sale: false
   label: Strata-East
@@ -2747,7 +2747,7 @@
   condition_vinyl: VG(+)
   condition_cover: VG+
   price: 4000
-  sold: false
+  sold: true
   for_sale: false
   label: Blue Note
   catalog: BLP 5044
@@ -3540,7 +3540,7 @@
   condition_vinyl: VG+
   condition_cover: VG+
   price: 2500
-  sold: false
+  sold: true
   for_sale: false
   label: Prestige
   catalog: PRLP 7166
@@ -3595,7 +3595,7 @@
   condition_vinyl: VG(+)
   condition_cover: EX
   price: 2000
-  sold: false
+  sold: true
   for_sale: false
   label: Prestige, Prestige
   catalog: 7094, PRLP 7094

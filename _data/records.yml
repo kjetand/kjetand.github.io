@@ -2,7 +2,7 @@
   description:
   condition_vinyl: NM
   condition_cover: NM
-  price: 9999
+  price: 500
   sold: false
   for_sale: true
   label: Blue Note, Blue Note, Blue Note, Blue Note
@@ -17,7 +17,7 @@
   description:
   condition_vinyl: VG
   condition_cover: VG
-  price: 9999
+  price: 350
   sold: false
   for_sale: true
   label: Columbia
@@ -32,7 +32,7 @@
   description:
   condition_vinyl: EX
   condition_cover: EX
-  price: 9999
+  price: 300
   sold: false
   for_sale: true
   label: Blue Note
@@ -47,7 +47,7 @@
   description:
   condition_vinyl: VG
   condition_cover: VG+
-  price: 9999
+  price: 450
   sold: false
   for_sale: true
   label: New Jazz, New Jazz
@@ -62,7 +62,7 @@
   description:
   condition_vinyl: VG+
   condition_cover: VG
-  price: 9999
+  price: 1000
   sold: false
   for_sale: true
   label: Blue Note
@@ -80,7 +80,7 @@
   description:
   condition_vinyl: EX
   condition_cover: EX
-  price: 9999
+  price: 600
   sold: false
   for_sale: true
   label: Atlantic
@@ -98,7 +98,7 @@
   description:
   condition_vinyl: EX
   condition_cover: EX
-  price: 500
+  price: 650
   sold: false
   for_sale: true
   label: Classic Records, Blue Note
@@ -109,14 +109,11 @@
   other_images:
   - /assets/img/3097177/2.jpg
 
-# ---- Added 2026-11-15 from the Discogs collection export.
-# ---- Placeholder photos from Discogs and price 9999: replace with own photos and real prices.
-
 - title: Andrew Hill - Black Fire
   description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 9999
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 5000
   sold: false
   for_sale: true
   label: Blue Note
@@ -133,10 +130,10 @@
   - /assets/img/1114174/7.jpg
 
 - title: Bent Axen/Bent Jædig 6-5-4-3 - Let's Keep The Message
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 9999
+  description: Signed by Allan Botschinsky back top left.
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 12000
   sold: false
   for_sale: true
   label: Debut Records
@@ -153,8 +150,8 @@
 - title: Billy Harper - Black Saint
   description:
   condition_vinyl: NM
-  condition_cover: VG+
-  price: 9999
+  condition_cover: EX
+  price: 1500
   sold: false
   for_sale: true
   label: Black Saint
@@ -172,7 +169,7 @@
   description:
   condition_vinyl: NM
   condition_cover: NM
-  price: 9999
+  price: 750
   sold: false
   for_sale: true
   label: Denon
@@ -193,7 +190,7 @@
   description:
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 9999
+  price: 650
   sold: false
   for_sale: true
   label: Denon Jazz
@@ -212,9 +209,9 @@
 
 - title: Chick Corea - Now He Sings, Now He Sobs
   description:
-  condition_vinyl: VG+
+  condition_vinyl: EX
   condition_cover: VG+
-  price: 9999
+  price: 500
   sold: false
   for_sale: true
   label: Solid State Records
@@ -234,7 +231,7 @@
   description:
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 9999
+  price: 750
   sold: false
   for_sale: true
   label: Prestige
@@ -251,9 +248,9 @@
 
 - title: Hank Mobley - Le Message De Hank Mobley
   description:
-  condition_vinyl: VG+
+  condition_vinyl: VG(+)
   condition_cover: VG
-  price: 9999
+  price: 1800
   sold: false
   for_sale: true
   label: Barclay
@@ -269,10 +266,10 @@
   - /assets/img/6663948/6.jpg
 
 - title: Horace Silver And Art Blakey & The Jazz Messengers - Horace Silver And The Jazz Messengers
-  description:
+  description: Repaired some small seam/spine split and touched up with paint (almost not visible).
   condition_vinyl: VG+
-  condition_cover: VG+
-  price: 9999
+  condition_cover: VG(+)
+  price: 3500
   sold: false
   for_sale: true
   label: Blue Note
@@ -290,7 +287,7 @@
   description:
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 9999
+  price: 350
   sold: false
   for_sale: true
   label: Blue Note
@@ -308,7 +305,7 @@
   description:
   condition_vinyl: NM
   condition_cover: NM
-  price: 9999
+  price: 850
   sold: false
   for_sale: true
   label: Impulse!
@@ -330,7 +327,7 @@
   description:
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 9999
+  price: 1250
   sold: false
   for_sale: true
   label: Impulse!
@@ -350,10 +347,10 @@
   - /assets/img/2007863/10.jpg
 
 - title: Johnny Coles - Little Johnny C
-  description:
-  condition_vinyl: NM
-  condition_cover: VG+
-  price: 9999
+  description: Found sealed in 2026. Beautiful cover, only faint crease lower left on front.
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 6000
   sold: false
   for_sale: true
   label: Blue Note
@@ -373,7 +370,7 @@
   description:
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 9999
+  price: 18000
   sold: false
   for_sale: true
   label: Blue Note
@@ -390,9 +387,9 @@
 
 - title: Nathan Davis - Happy Girl
   description:
-  condition_vinyl: VG+
+  condition_vinyl: EX
   condition_cover: VG+
-  price: 9999
+  price: 6000
   sold: false
   for_sale: true
   label: SABA
@@ -413,8 +410,8 @@
 - title: Sahib Shihab - Sentiments
   description:
   condition_vinyl: NM
-  condition_cover: VG+
-  price: 9999
+  condition_cover: EX
+  price: 5000
   sold: false
   for_sale: true
   label: Storyville
@@ -432,7 +429,7 @@
   description:
   condition_vinyl: VG
   condition_cover: VG
-  price: 9999
+  price: 350
   sold: false
   for_sale: true
   label: Sonet
@@ -447,9 +444,9 @@
 
 - title: Thelonious Monk - The Unique Thelonious Monk
   description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 9999
+  condition_vinyl: VG++
+  condition_cover: VG++
+  price: 5000
   sold: false
   for_sale: true
   label: Riverside Records
@@ -467,7 +464,7 @@
   description:
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 9999
+  price: 850
   sold: false
   for_sale: true
   label: New Jazz
@@ -484,8 +481,8 @@
 - title: Edvard Grieg, Øivin Fjeldstad, London Symphony Orchestra - Peer Gynt (Incidental Music To Ibsen's Play)
   description:
   condition_vinyl: VG
-  condition_cover: VG
-  price: 9999
+  condition_cover: G+
+  price: 250
   sold: false
   for_sale: true
   label: Decca
@@ -502,7 +499,7 @@
   description:
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 9999
+  price: 4500
   sold: false
   for_sale: true
   label: Decca
@@ -3848,7 +3845,7 @@
   description:
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 9999
+  price: 8000
   sold: false
   for_sale: true
   label: Brunswick
@@ -3868,7 +3865,7 @@
   description:
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 9999
+  price: 1250
   sold: false
   for_sale: true
   label: Barclay, Prestige
@@ -3886,7 +3883,7 @@
   description:
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 9999
+  price: 1250
   sold: false
   for_sale: true
   label: Brunswick
@@ -3905,7 +3902,7 @@
   description:
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 9999
+  price: 2250
   sold: false
   for_sale: true
   label: Blue Note

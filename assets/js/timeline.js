@@ -162,7 +162,7 @@
     });
   });
 
-  // ---- Drag the chart sideways, or the window in the strip below ----
+  // ---- Drag the chart sideways, or the window in the strip above ----
   let dragged = false;
   function drag(el, move) {
     el.addEventListener('pointerdown', e => {
@@ -185,7 +185,7 @@
   }
   drag($('tl-chart'), (dx, a, b) => { const d = -dx / stage.clientWidth * (b - a); view(a + d, b + d); });
   drag($('tl-window'), (dx, a, b, edge) => {
-    const d = dx / $('tl-map').firstElementChild.clientWidth * (MAX - MIN);
+    const d = dx / root.querySelector('.tl__track').clientWidth * (MAX - MIN);
     if (edge === 'from') view(Math.min(Math.max(MIN, a + d), b - SHORTEST), b);
     else if (edge === 'to') view(a, Math.max(Math.min(MAX, b + d), a + SHORTEST));
     else view(a + d, b + d);

@@ -1,133 +1,59 @@
-- title: Bobby Hutcherson - The Kicker
-  description:
-  condition_vinyl: NM
-  condition_cover: NM
-  price: 500
-  sold: false
-  for_sale: true
-  label: Blue Note, Blue Note, Blue Note, Blue Note
-  catalog: B0031654-01, BST 21437, ST-21437, 21437
-  year: 2020
-  discogs_url: https://www.discogs.com/release/15797945
-  front_image: /assets/img/15797945/1.jpg
-  other_images:
-  - /assets/img/15797945/2.jpg
-
-- title: Miles Davis - Milestones
-  description:
-  condition_vinyl: VG
-  condition_cover: VG
-  price: 350
-  sold: false
-  for_sale: true
-  label: Columbia
-  catalog: CL 1193
-  year: 1958
-  discogs_url: https://www.discogs.com/release/10772385
-  front_image: /assets/img/10772385/1.jpg
-  other_images:
-  - /assets/img/10772385/2.jpg
-
-- title: Donald Byrd - Chant
-  description:
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 300
-  sold: false
-  for_sale: true
-  label: Blue Note
-  catalog: LT-991
-  year: 1979
-  discogs_url: https://www.discogs.com/release/1140179
-  front_image: /assets/img/1140179/1.jpg
-  other_images:
-  - /assets/img/1140179/2.jpg
-
-- title: Don Ellis - New Ideas
-  description:
-  condition_vinyl: VG
-  condition_cover: VG+
-  price: 450
-  sold: false
-  for_sale: true
-  label: New Jazz, New Jazz
-  catalog: NJ 8257, NJLP 8257
-  year: 1961
-  discogs_url: https://www.discogs.com/release/3592429
-  front_image: /assets/img/3592429/1.jpg
-  other_images:
-  - /assets/img/3592429/2.jpg
-
-- title: Miles Davis - Volume 1
+- title: Johnny Griffin - A Blowing Session
   description:
   condition_vinyl: VG+
+  condition_cover: VG+
+  price: 18000
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 1559
+  year: 1957
+  discogs_url: https://www.discogs.com/release/3382315
+  front_image: /assets/img/3382315/1.jpg
+  other_images:
+  - /assets/img/3382315/2.jpg
+  - /assets/img/3382315/3.jpg
+  - /assets/img/3382315/4.jpg
+  - /assets/img/3382315/5.jpg
+  - /assets/img/3382315/6.jpg
+
+- title: Thad Jones - The Magnificent Thad Jones
+  description: ''
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 16000
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 1527
+  year: 1956
+  discogs_url: https://www.discogs.com/release/3366345
+  front_image: /assets/img/3366345/1.jpg
+  other_images:
+  - /assets/img/3366345/2.jpg
+  - /assets/img/3366345/3.jpg
+  - /assets/img/3366345/4.jpg
+  - /assets/img/3366345/5.jpg
+
+- title: Kenny Dorham - 'Round About Midnight At The Cafe Bohemia
+  description: 2nd press from 1957 with beaded rim and non-framed cover. Really clean vinyl with just some small surface marks, and faint spindle wear. Cover is really nice on front, seams and spine are fixed at some point due to heavy seam wear, and back cover has pen marking.
+  condition_vinyl: VG+
   condition_cover: VG
-  price: 1000
+  price: 15000
   sold: false
   for_sale: true
   label: Blue Note
-  catalog: BLP 1501
-  year: 1959
-  discogs_url: https://www.discogs.com/release/12122237
-  front_image: /assets/img/12122237/1.jpg
+  catalog: BLP 1524
+  year: 1957
+  discogs_url: https://www.discogs.com/release/11656264
+  front_image: /assets/img/11656264/1.jpg
   other_images:
-  - /assets/img/12122237/2.jpg
-  - /assets/img/12122237/3.jpg
-  - /assets/img/12122237/4.jpg
-  - /assets/img/12122237/5.jpg
-
-- title: Ornette Coleman - The Shape Of Jazz To Come
-  description:
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 600
-  sold: false
-  for_sale: true
-  label: Atlantic
-  catalog: '1317'
-  year:
-  discogs_url: https://www.discogs.com/release/5963584
-  front_image: /assets/img/5963584/1.jpg
-  other_images:
-  - /assets/img/5963584/2.jpg
-  - /assets/img/5963584/3.jpg
-  - /assets/img/5963584/4.jpg
-  - /assets/img/5963584/5.jpg
-
-- title: Freddie Redd Quintet - Shades Of Redd
-  description:
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 650
-  sold: false
-  for_sale: true
-  label: Classic Records, Blue Note
-  catalog: BN 4045-MONO-200G, BLP 4045
-  year: 2005
-  discogs_url: https://www.discogs.com/release/3097177
-  front_image: /assets/img/3097177/1.jpg
-  other_images:
-  - /assets/img/3097177/2.jpg
-
-- title: Andrew Hill - Black Fire
-  description:
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 5000
-  sold: false
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 4151
-  year: 1964
-  discogs_url: https://www.discogs.com/release/1114174
-  front_image: /assets/img/1114174/1.jpg
-  other_images:
-  - /assets/img/1114174/2.jpg
-  - /assets/img/1114174/3.jpg
-  - /assets/img/1114174/4.jpg
-  - /assets/img/1114174/5.jpg
-  - /assets/img/1114174/6.jpg
-  - /assets/img/1114174/7.jpg
+  - /assets/img/11656264/2.jpg
+  - /assets/img/11656264/3.jpg
+  - /assets/img/11656264/4.jpg
+  - /assets/img/11656264/5.jpg
+  - /assets/img/11656264/6.jpg
+  - /assets/img/11656264/7.jpg
 
 - title: Bent Axen/Bent Jædig 6-5-4-3 - Let's Keep The Message
   description: Signed by Allan Botschinsky back top left.
@@ -147,204 +73,105 @@
   - /assets/img/5550170/4.jpg
   - /assets/img/5550170/5.jpg
 
-- title: Billy Harper - Black Saint
-  description:
-  condition_vinyl: NM
+- title: Eric Dolphy – In Europe
+  description: Almost perfect copy, just one surface line that doesn't affect playback.
+  condition_vinyl: EX
   condition_cover: EX
-  price: 1500
+  price: 12000
   sold: false
   for_sale: true
-  label: Black Saint
-  catalog: BSR 0001
-  year: 1975
-  discogs_url: https://www.discogs.com/release/12148892
-  front_image: /assets/img/12148892/1.jpg
+  label: Debut Records
+  catalog: DEB-136
+  year: 1962
+  discogs_url: https://www.discogs.com/release/3039966
+  front_image: /assets/img/3039966/1.jpg
   other_images:
-  - /assets/img/12148892/2.jpg
-  - /assets/img/12148892/3.jpg
-  - /assets/img/12148892/4.jpg
-  - /assets/img/12148892/5.jpg
+  - /assets/img/3039966/2.jpg
+  - /assets/img/3039966/3.jpg
+  - /assets/img/3039966/4.jpg
+  - /assets/img/3039966/5.jpg
+  - /assets/img/3039966/6.jpg
+  - /assets/img/3039966/7.jpg
+  - /assets/img/3039966/8.jpg
 
-- title: Billy Harper - Soran-Bushi, B.H.
+- title: Nathan Davis Sextet – Peace Treaty
   description:
   condition_vinyl: NM
-  condition_cover: NM
-  price: 750
-  sold: false
-  for_sale: true
-  label: Denon
-  catalog: YX-7522-ND
-  year: 1978
-  discogs_url: https://www.discogs.com/release/4590406
-  front_image: /assets/img/4590406/1.jpg
-  other_images:
-  - /assets/img/4590406/2.jpg
-  - /assets/img/4590406/3.jpg
-  - /assets/img/4590406/4.jpg
-  - /assets/img/4590406/5.jpg
-  - /assets/img/4590406/6.jpg
-  - /assets/img/4590406/7.jpg
-  - /assets/img/4590406/8.jpg
-
-- title: Billy Harper Quintet - Love On The Sudan
-  description:
-  condition_vinyl: VG+
   condition_cover: VG+
-  price: 650
+  price: 9000
   sold: false
   for_sale: true
-  label: Denon Jazz
-  catalog: YX-7568-ND
-  year: 1977
-  discogs_url: https://www.discogs.com/release/2330903
-  front_image: /assets/img/2330903/1.jpg
+  label: SFP
+  catalog: SFP 10.003
+  year: 1965
+  discogs_url: https://www.discogs.com/release/2596709
+  front_image: /assets/img/2596709/1.jpg
   other_images:
-  - /assets/img/2330903/2.jpg
-  - /assets/img/2330903/3.jpg
-  - /assets/img/2330903/4.jpg
-  - /assets/img/2330903/5.jpg
-  - /assets/img/2330903/6.jpg
-  - /assets/img/2330903/7.jpg
-  - /assets/img/2330903/8.jpg
+  - /assets/img/2596709/2.jpg
+  - /assets/img/2596709/3.jpg
+  - /assets/img/2596709/4.jpg
+  - /assets/img/2596709/5.jpg
 
-- title: Chick Corea - Now He Sings, Now He Sobs
+- title: Clifford Jordan - Glass Bead Games
   description:
   condition_vinyl: EX
-  condition_cover: VG+
-  price: 500
+  condition_cover: EX
+  price: 8500
   sold: false
   for_sale: true
-  label: Solid State Records
-  catalog: SS18039
-  year: 1968
-  discogs_url: https://www.discogs.com/release/12133853
-  front_image: /assets/img/12133853/1.jpg
+  label: Strata-East
+  catalog: SES 19737/8
+  year: 1974
+  discogs_url: https://www.discogs.com/release/488867
+  front_image: /assets/img/488867/1.jpg
   other_images:
-  - /assets/img/12133853/2.jpg
-  - /assets/img/12133853/3.jpg
-  - /assets/img/12133853/4.jpg
-  - /assets/img/12133853/5.jpg
-  - /assets/img/12133853/6.jpg
-  - /assets/img/12133853/7.jpg
+    - /assets/img/488867/2.jpg
+    - /assets/img/488867/3.jpg
+    - /assets/img/488867/4.jpg
+    - /assets/img/488867/5.jpg
+    - /assets/img/488867/6.jpg
+    - /assets/img/488867/7.jpg
+    - /assets/img/488867/8.jpg
+    - /assets/img/488867/9.jpg
+    - /assets/img/488867/10.jpg
 
-- title: Eric Dolphy - In Europe, Vol. 2
+- title: The Donald Byrd Quintet - Byrd In Paris
   description:
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 750
+  price: 8000
   sold: false
   for_sale: true
-  label: Prestige
-  catalog: PR 7350
-  year: 1965
-  discogs_url: https://www.discogs.com/release/3400211
-  front_image: /assets/img/3400211/1.jpg
+  label: Brunswick
+  catalog: 87 903
+  year: 1958
+  discogs_url: https://www.discogs.com/release/3761438
+  front_image: /assets/img/3761438/1.jpg
   other_images:
-  - /assets/img/3400211/2.jpg
-  - /assets/img/3400211/3.jpg
-  - /assets/img/3400211/4.jpg
-  - /assets/img/3400211/5.jpg
-  - /assets/img/3400211/6.jpg
+  - /assets/img/3761438/2.jpg
+  - /assets/img/3761438/3.jpg
+  - /assets/img/3761438/4.jpg
+  - /assets/img/3761438/5.jpg
+  - /assets/img/3761438/6.jpg
+  - /assets/img/3761438/7.jpg
 
-- title: Hank Mobley - Le Message De Hank Mobley
-  description:
-  condition_vinyl: VG(+)
-  condition_cover: VG
-  price: 1800
-  sold: false
-  for_sale: true
-  label: Barclay
-  catalog: "84.056"
-  year: 1959
-  discogs_url: https://www.discogs.com/release/6663948
-  front_image: /assets/img/6663948/1.jpg
-  other_images:
-  - /assets/img/6663948/2.jpg
-  - /assets/img/6663948/3.jpg
-  - /assets/img/6663948/4.jpg
-  - /assets/img/6663948/5.jpg
-  - /assets/img/6663948/6.jpg
-
-- title: Horace Silver And Art Blakey & The Jazz Messengers - Horace Silver And The Jazz Messengers
-  description: Repaired some small seam/spine split and touched up with paint (almost not visible).
+- title: Introducing Johnny Griffin
+  description: 2nd press from 1958 with non-frame cover and beaded rim. Beautiful sounding VG+ vinyl  with some thin hairlines that doesn't. No skips or repetetive clicks. Some spindle wear on side 1. Cover has seams repaired very nicely, but originally a G+ grade.
   condition_vinyl: VG+
-  condition_cover: VG(+)
-  price: 3500
+  condition_cover: G+
+  price: 6500
   sold: false
   for_sale: true
   label: Blue Note
-  catalog: BLP 1518
-  year: 1956
-  discogs_url: https://www.discogs.com/release/2301336
-  front_image: /assets/img/2301336/1.jpg
+  catalog: BLP 1533
+  year: 1958
+  discogs_url: https://www.discogs.com/release/16974390
+  front_image: /assets/img/16974390/1.jpg
   other_images:
-  - /assets/img/2301336/2.jpg
-  - /assets/img/2301336/3.jpg
-  - /assets/img/2301336/4.jpg
-  - /assets/img/2301336/5.jpg
-
-- title: Jimmy Smith - Crazy! Baby
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 350
-  sold: false
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 4030
-  year: 1962
-  discogs_url: https://www.discogs.com/release/23275340
-  front_image: /assets/img/23275340/1.jpg
-  other_images:
-  - /assets/img/23275340/2.jpg
-  - /assets/img/23275340/3.jpg
-  - /assets/img/23275340/4.jpg
-  - /assets/img/23275340/5.jpg
-
-- title: John Coltrane - "Live" At The Village Vanguard
-  description:
-  condition_vinyl: NM
-  condition_cover: NM
-  price: 850
-  sold: false
-  for_sale: true
-  label: Impulse!
-  catalog: AS-10
-  year: 1967
-  discogs_url: https://www.discogs.com/release/7085686
-  front_image: /assets/img/7085686/1.jpg
-  other_images:
-  - /assets/img/7085686/2.jpg
-  - /assets/img/7085686/3.jpg
-  - /assets/img/7085686/4.jpg
-  - /assets/img/7085686/5.jpg
-  - /assets/img/7085686/6.jpg
-  - /assets/img/7085686/7.jpg
-  - /assets/img/7085686/8.jpg
-  - /assets/img/7085686/9.jpg
-
-- title: The John Coltrane Quartet - The John Coltrane Quartet Plays
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 1250
-  sold: false
-  for_sale: true
-  label: Impulse!
-  catalog: AS-85
-  year: 1965
-  discogs_url: https://www.discogs.com/release/2007863
-  front_image: /assets/img/2007863/1.jpg
-  other_images:
-  - /assets/img/2007863/2.jpg
-  - /assets/img/2007863/3.jpg
-  - /assets/img/2007863/4.jpg
-  - /assets/img/2007863/5.jpg
-  - /assets/img/2007863/6.jpg
-  - /assets/img/2007863/7.jpg
-  - /assets/img/2007863/8.jpg
-  - /assets/img/2007863/9.jpg
-  - /assets/img/2007863/10.jpg
+  - /assets/img/16974390/2.jpg
+  - /assets/img/16974390/3.jpg
+  - /assets/img/16974390/4.jpg
+  - /assets/img/16974390/5.jpg
 
 - title: Johnny Coles - Little Johnny C
   description: Found sealed in 2026. Beautiful cover, only faint crease lower left on front.
@@ -365,25 +192,6 @@
   - /assets/img/15597081/5.jpg
   - /assets/img/15597081/6.jpg
   - /assets/img/15597081/7.jpg
-
-- title: Johnny Griffin - A Blowing Session
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 18000
-  sold: false
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 1559
-  year: 1957
-  discogs_url: https://www.discogs.com/release/3382315
-  front_image: /assets/img/3382315/1.jpg
-  other_images:
-  - /assets/img/3382315/2.jpg
-  - /assets/img/3382315/3.jpg
-  - /assets/img/3382315/4.jpg
-  - /assets/img/3382315/5.jpg
-  - /assets/img/3382315/6.jpg
 
 - title: Nathan Davis - Happy Girl
   description:
@@ -407,6 +215,64 @@
   - /assets/img/3362967/8.jpg
   - /assets/img/3362967/9.jpg
 
+- title: Hank Mobley – Hank Mobley And His All Stars
+  description: US second pressing from '58 with no-framed cover and beaded rim.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 6000
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 1544
+  year: 1958
+  discogs_url: https://www.discogs.com/release/16694598
+  front_image: /assets/img/16694598/1.jpg
+  other_images:
+  - /assets/img/16694598/2.jpg
+  - /assets/img/16694598/3.jpg
+  - /assets/img/16694598/4.jpg
+  - /assets/img/16694598/5.jpg
+  - /assets/img/16694598/6.jpg
+  - /assets/img/16694598/7.jpg
+
+- title: Eric Dolphy With Booker Little - Far Cry
+  description: 1st press '62 mono. RVG. Fantastic copy of this extremely rare gem. Wide deep groove, inner abbey pressing ring and textured cover.
+  condition_vinyl: EX
+  condition_cover: NM
+  price: 6000
+  sold: false
+  for_sale: true
+  label: New Jazz, New Jazz
+  catalog: NJ 8270, NJLP 8270
+  year: 1962
+  discogs_url: https://www.discogs.com/release/4232992
+  front_image: /assets/img/4232992/1.jpg
+  other_images:
+  - /assets/img/4232992/2.jpg
+  - /assets/img/4232992/3.jpg
+  - /assets/img/4232992/4.jpg
+  - /assets/img/4232992/5.jpg
+
+- title: Andrew Hill - Black Fire
+  description:
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 5000
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 4151
+  year: 1964
+  discogs_url: https://www.discogs.com/release/1114174
+  front_image: /assets/img/1114174/1.jpg
+  other_images:
+  - /assets/img/1114174/2.jpg
+  - /assets/img/1114174/3.jpg
+  - /assets/img/1114174/4.jpg
+  - /assets/img/1114174/5.jpg
+  - /assets/img/1114174/6.jpg
+  - /assets/img/1114174/7.jpg
+
 - title: Sahib Shihab - Sentiments
   description:
   condition_vinyl: NM
@@ -424,23 +290,6 @@
   - /assets/img/1942088/3.jpg
   - /assets/img/1942088/4.jpg
   - /assets/img/1942088/5.jpg
-
-- title: The Bud Powell Trio - Bouncing With Bud
-  description:
-  condition_vinyl: VG
-  condition_cover: VG
-  price: 350
-  sold: false
-  for_sale: true
-  label: Sonet
-  catalog: SLP 31
-  year: 1962
-  discogs_url: https://www.discogs.com/release/3815570
-  front_image: /assets/img/3815570/1.jpg
-  other_images:
-  - /assets/img/3815570/2.jpg
-  - /assets/img/3815570/3.jpg
-  - /assets/img/3815570/4.jpg
 
 - title: Thelonious Monk - The Unique Thelonious Monk
   description:
@@ -460,40 +309,60 @@
   - /assets/img/4869746/4.jpg
   - /assets/img/4869746/5.jpg
 
-- title: Walt Dickerson - Relativity
-  description: Light repetitive tick track 1 side B, rest of record is VG+.
-  condition_vinyl: VG(+)
-  condition_cover: VG+
-  price: 1250
+- title: Dizzy Reece – Asia Minor
+  description: 1st UK press from 1963. Immaculate condition vinyl. Cover very clean for a thin flipback UK sleeve. Musically one of my favourites.
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 5000
   sold: false
   for_sale: true
-  label: New Jazz
-  catalog: NJ 8275
-  year: 1962
-  discogs_url: https://www.discogs.com/release/2155251
-  front_image: /assets/img/2155251/1.jpg
+  label: Esquire
+  catalog: 32-185
+  year: 1963
+  discogs_url: https://www.discogs.com/release/3800973
+  front_image: /assets/img/3800973/1.jpg
   other_images:
-  - /assets/img/2155251/2.jpg
-  - /assets/img/2155251/3.jpg
-  - /assets/img/2155251/4.jpg
-  - /assets/img/2155251/5.jpg
+  - /assets/img/3800973/2.jpg
+  - /assets/img/3800973/3.jpg
+  - /assets/img/3800973/4.jpg
+  - /assets/img/3800973/5.jpg
 
-- title: Edvard Grieg, Øivin Fjeldstad, London Symphony Orchestra - Peer Gynt (Incidental Music To Ibsen's Play)
+- title: Tubby Hayes Quartet – Tubby's Groove
   description:
-  condition_vinyl: VG
-  condition_cover: G+
-  price: 250
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 5000
   sold: false
   for_sale: true
-  label: Decca
-  catalog: SXL 2012
-  year: 1959
-  discogs_url: https://www.discogs.com/release/4045676
-  front_image: /assets/img/4045676/1.jpg
+  label: Tempo Records
+  catalog: TAP 29
+  year: 1960
+  discogs_url: https://www.discogs.com/release/4369138
+  front_image: /assets/img/4369138/1.jpg
   other_images:
-  - /assets/img/4045676/2.jpg
-  - /assets/img/4045676/3.jpg
-  - /assets/img/4045676/4.jpg
+  - /assets/img/4369138/2.jpg
+  - /assets/img/4369138/3.jpg
+  - /assets/img/4369138/4.jpg
+  - /assets/img/4369138/5.jpg
+  - /assets/img/4369138/6.jpg
+
+- title: Sam Rivers - Fuchsia Swing Song
+  description: ''
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 5000
+  sold: false
+  for_sale: true
+  label: Blue Note, Blue Note
+  catalog: 4184, BLP 4184
+  year: 1965
+  discogs_url: https://www.discogs.com/release/3032543
+  front_image: /assets/img/3032543/1.jpg
+  other_images:
+  - /assets/img/3032543/2.jpg
+  - /assets/img/3032543/3.jpg
+  - /assets/img/3032543/4.jpg
+  - /assets/img/3032543/5.jpg
 
 - title: Pyotr Ilyich Tchaikovsky, Alfredo Campoli With London Symphony Orchestra Conducted By Ataúlfo Argenta - Concerto In D Major For Violin And Orchestra, Op. 35
   description:
@@ -514,173 +383,46 @@
   - /assets/img/2855761/5.jpg
   - /assets/img/2855761/6.jpg
 
-- title: Introducing Johnny Griffin
-  description: 2nd press from 1958 with non-frame cover and beaded rim. Beautiful sounding VG+ vinyl  with some thin hairlines that doesn't. No skips or repetetive clicks. Some spindle wear on side 1. Cover has seams repaired very nicely, but originally a G+ grade.
-  condition_vinyl: VG+
-  condition_cover: G+
-  price: 6500
-  sold: false
-  for_sale: false
-  label: Blue Note
-  catalog: BLP 1533
-  year: 1958
-  discogs_url: https://www.discogs.com/release/16974390
-  front_image: /assets/img/16974390/1.jpg
-  other_images:
-  - /assets/img/16974390/2.jpg
-  - /assets/img/16974390/3.jpg
-  - /assets/img/16974390/4.jpg
-  - /assets/img/16974390/5.jpg
-
-- title: Horace Parlan Quintet - On the Spur of the Moment
-  description: 2nd press from 1962. Very nice sounding vinyl and solid cover. Some hairlines on this, but doesn't affect sound much, so solid VG+.
-  condition_vinyl: VG+
+- title: John Coltrane – Blue Train
+  description: Repress '59 mono. 47 west 63rd NYC labels with deep groove both sides. Backcover reads 47 West 63rd St., New York 23. Vinyl is in pretty good shape, but it has been used, so some hairlines and spindle wear. Playback is clear and really nice, with a few places that has some ticks.
+  condition_vinyl: VG(+)
   condition_cover: VG+
-  price: 3500
+  price: 4500
   sold: false
-  for_sale: false
+  for_sale: true
   label: Blue Note
-  catalog: BLP 4074
-  year: 1962
-  discogs_url: https://www.discogs.com/release/27132327
-  front_image: /assets/img/27132327/1.jpg
+  catalog: BLP 1577
+  year: 1959
+  discogs_url: https://www.discogs.com/release/22374112
+  front_image: /assets/img/22374112/1.jpg
   other_images:
-  - /assets/img/27132327/2.jpg
-  - /assets/img/27132327/3.jpg
-  - /assets/img/27132327/4.jpg
-  - /assets/img/27132327/5.jpg
-  - /assets/img/27132327/6.jpg
-  - /assets/img/27132327/7.jpg
+  - /assets/img/22374112/2.jpg
+  - /assets/img/22374112/3.jpg
+  - /assets/img/22374112/4.jpg
+  - /assets/img/22374112/5.jpg
+  - /assets/img/22374112/6.jpg
+  - /assets/img/22374112/7.jpg
 
-- title: Duke Ellington & John Coltrane
+- title: The Don Rendell / Ian Carr Quintet – Dusk Fire 
   description:
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 1250
+  price: 4500
   sold: false
-  for_sale: false
-  label: Impulse!
-  catalog: AS-30
-  year: 1963
-  discogs_url: https://www.discogs.com/release/13112127
-  front_image: /assets/img/13112127/1.jpg
+  for_sale: true
+  label: Columbia
+  catalog: SX 6064
+  year: 1969
+  discogs_url: https://www.discogs.com/release/13387104
+  front_image: /assets/img/13387104/1.jpg
   other_images:
-  - /assets/img/13112127/2.jpg
-  - /assets/img/13112127/3.jpg
-  - /assets/img/13112127/4.jpg
-  - /assets/img/13112127/5.jpg
-  - /assets/img/13112127/6.jpg
-  - /assets/img/13112127/7.jpg
-  - /assets/img/13112127/8.jpg
-  - /assets/img/13112127/9.jpg
-  - /assets/img/13112127/10.jpg
-  - /assets/img/13112127/11.jpg
-
-- title: Eric Dolphy - Out There
-  description:
-  condition_vinyl: EX
-  condition_cover: VG+
-  price: 3000
-  sold: false
-  for_sale: false
-  label: Esquire
-  catalog: 32-153
-  year: 1961
-  discogs_url: https://www.discogs.com/release/2648659
-  front_image: /assets/img/2648659/1.jpg
-  other_images:
-  - /assets/img/2648659/2.jpg
-  - /assets/img/2648659/3.jpg
-  - /assets/img/2648659/4.jpg
-  - /assets/img/2648659/5.jpg
-  - /assets/img/2648659/6.jpg
-  - /assets/img/2648659/7.jpg
-
-- title:  Art Blakey Quintet ‎– A Night At Birdland, Volume 1
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 800
-  sold: false
-  for_sale: false
-  label: Blue Note
-  catalog: BLP 1521
-  year: 1960
-  discogs_url: https://www.discogs.com/release/4293538
-  front_image: /assets/img/4293538/1.jpg
-  other_images:
-  - /assets/img/4293538/2.jpg
-  - /assets/img/4293538/3.jpg
-  - /assets/img/4293538/4.jpg
-  - /assets/img/4293538/5.jpg
-  - /assets/img/4293538/6.jpg
-  - /assets/img/4293538/7.jpg
-
-- title: John Coltrane - Giant Steps
-  description:
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 3000
-  sold: false
-  for_sale: false
-  label: Atlantic
-  catalog: 1311
-  year: 1960
-  discogs_url: https://www.discogs.com/release/10628465
-  front_image: /assets/img/10628465/1.jpg
-  other_images:
-  - /assets/img/10628465/2.jpg
-  - /assets/img/10628465/3.jpg
-  - /assets/img/10628465/4.jpg
-  - /assets/img/10628465/5.jpg
-  - /assets/img/10628465/6.jpg
-  - /assets/img/10628465/7.jpg
-  - /assets/img/10628465/8.jpg
-  - /assets/img/10628465/9.jpg
-  - /assets/img/10628465/10.jpg
-
-- title: Hank Mobley – Hank Mobley And His All Stars
-  description: US second pressing from '58 with no-framed cover and beaded rim.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 6000
-  sold: false
-  for_sale: false
-  label: Blue Note
-  catalog: BLP 1544
-  year: 1958
-  discogs_url: https://www.discogs.com/release/16694598
-  front_image: /assets/img/16694598/1.jpg
-  other_images:
-  - /assets/img/16694598/2.jpg
-  - /assets/img/16694598/3.jpg
-  - /assets/img/16694598/4.jpg
-  - /assets/img/16694598/5.jpg
-  - /assets/img/16694598/6.jpg
-  - /assets/img/16694598/7.jpg
-
-- title: Curtis Fuller – Bone & Bari
-  description: US first pressing from '57. Only inperfection worth mentioning on this is seam repair top right with faint crease (see pictures).
-  condition_vinyl: EX
-  condition_cover: VG(+)
-  price: 6000
-  sold: true
-  for_sale: false
-  label: Blue Note
-  catalog: BLP 1572
-  year: 1957
-  discogs_url: https://www.discogs.com/release/3366212
-  front_image: /assets/img/3366212/1.jpg
-  other_images:
-  - /assets/img/3366212/2.jpg
-  - /assets/img/3366212/3.jpg
-  - /assets/img/3366212/4.jpg
-  - /assets/img/3366212/5.jpg
-  - /assets/img/3366212/6.jpg
-  - /assets/img/3366212/7.jpg
-  - /assets/img/3366212/8.jpg
-  - /assets/img/3366212/9.jpg
-  - /assets/img/3366212/10.jpg
+  - /assets/img/13387104/2.jpg
+  - /assets/img/13387104/3.jpg
+  - /assets/img/13387104/4.jpg
+  - /assets/img/13387104/5.jpg
+  - /assets/img/13387104/6.jpg
+  - /assets/img/13387104/7.jpg
+  - /assets/img/13387104/8.jpg
 
 - title: Sonny Rollins – Newk's Time
   description: US repress from 1960 with INC and ® on side 2.
@@ -688,7 +430,7 @@
   condition_cover: VG+
   price: 4000
   sold: false
-  for_sale: false
+  for_sale: true
   label: Blue Note
   catalog: BLP 4001
   year: 1960
@@ -705,257 +447,61 @@
   - /assets/img/25977544/9.jpg
   - /assets/img/25977544/10.jpg
 
-- title: Kenny Dorham - 'Round About Midnight At The Cafe Bohemia
-  description: 2nd press from 1957 with beaded rim and non-framed cover. Really clean vinyl with just some small surface marks, and faint spindle wear. Cover is really nice on front, seams and spine are fixed at some point due to heavy seam wear, and back cover has pen marking.
+- title: Erik Andresen Quartet - GIP
+  description: ''
   condition_vinyl: VG+
-  condition_cover: VG
-  price: 15000
-  sold: false
-  for_sale: false
-  label: Blue Note
-  catalog: BLP 1524
-  year: 1957
-  discogs_url: https://www.discogs.com/release/11656264
-  front_image: /assets/img/11656264/1.jpg
-  other_images:
-  - /assets/img/11656264/2.jpg
-  - /assets/img/11656264/3.jpg
-  - /assets/img/11656264/4.jpg
-  - /assets/img/11656264/5.jpg
-  - /assets/img/11656264/6.jpg
-  - /assets/img/11656264/7.jpg
-
-- title: Clifford Jordan - Glass Bead Games
-  description:
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 8500
-  sold: false
-  for_sale: false
-  label: Strata-East
-  catalog: SES 19737/8
-  year: 1974
-  discogs_url: https://www.discogs.com/release/488867
-  front_image: /assets/img/488867/1.jpg
-  other_images:
-    - /assets/img/488867/2.jpg
-    - /assets/img/488867/3.jpg
-    - /assets/img/488867/4.jpg
-    - /assets/img/488867/5.jpg
-    - /assets/img/488867/6.jpg
-    - /assets/img/488867/7.jpg
-    - /assets/img/488867/8.jpg
-    - /assets/img/488867/9.jpg
-    - /assets/img/488867/10.jpg
-
-- title: Freddie Hubbard – The Artistry Of Freddie Hubbard
-  description: 1st press '63 mono. VAN GELDER stamp in dead-wax.
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 1500
-  sold: false
-  for_sale: false
-  label: Impulse!
-  catalog: A-27
-  year: 1963
-  discogs_url: https://www.discogs.com/release/1227081
-  front_image: /assets/img/1227081/1.jpg
-  other_images:
-  - /assets/img/1227081/2.jpg
-  - /assets/img/1227081/3.jpg
-  - /assets/img/1227081/4.jpg
-  - /assets/img/1227081/5.jpg
-
-- title: John Coltrane – Blue Train
-  description: Repress '59 mono. 47 west 63rd NYC labels with deep groove both sides. Backcover reads 47 West 63rd St., New York 23. Vinyl is in pretty good shape, but it has been used, so some hairlines and spindle wear. Playback is clear and really nice, with a few places that has some ticks.
-  condition_vinyl: VG(+)
   condition_cover: VG+
-  price: 4500
-  sold: false
-  for_sale: false
-  label: Blue Note
-  catalog: BLP 1577
-  year: 1959
-  discogs_url: https://www.discogs.com/release/22374112
-  front_image: /assets/img/22374112/1.jpg
-  other_images:
-  - /assets/img/22374112/2.jpg
-  - /assets/img/22374112/3.jpg
-  - /assets/img/22374112/4.jpg
-  - /assets/img/22374112/5.jpg
-  - /assets/img/22374112/6.jpg
-  - /assets/img/22374112/7.jpg
-
-- title: Curtis Fuller Quintet – Blues-ette
-  description: French reissue in mono. Fantastic sounding!
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 400
+  price: 4000
   sold: false
   for_sale: true
-  label: Savoy-Musidisc
-  catalog: SA 6022
-  year: 1965 # 1965-1967
-  discogs_url: https://www.discogs.com/release/5519793
-  front_image: /assets/img/5519793/1.jpg
+  label: Flower (2)
+  catalog: TNLP 40
+  year: 1971
+  discogs_url: https://www.discogs.com/release/9447646
+  front_image: /assets/img/9447646/1.jpg
   other_images:
-  - /assets/img/5519793/2.jpg
-  - /assets/img/5519793/3.jpg
-  - /assets/img/5519793/4.jpg
-  - /assets/img/5519793/5.jpg
+  - /assets/img/9447646/2.jpg
+  - /assets/img/9447646/3.jpg
+  - /assets/img/9447646/4.jpg
+  - /assets/img/9447646/5.jpg
 
-- title: Dizzy Reece – Asia Minor
-  description: 1st UK press from 1963. Immaculate condition vinyl. Cover very clean for a thin flipback UK sleeve. Musically one of my favourites.
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 5000
+- title: Horace Silver And Art Blakey & The Jazz Messengers - Horace Silver And The Jazz Messengers
+  description: Repaired some small seam/spine split and touched up with paint (almost not visible).
+  condition_vinyl: VG+
+  condition_cover: VG(+)
+  price: 3500
   sold: false
-  for_sale: false
-  label: Esquire
-  catalog: 32-185
-  year: 1963
-  discogs_url: https://www.discogs.com/release/3800973
-  front_image: /assets/img/3800973/1.jpg
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 1518
+  year: 1956
+  discogs_url: https://www.discogs.com/release/2301336
+  front_image: /assets/img/2301336/1.jpg
   other_images:
-  - /assets/img/3800973/2.jpg
-  - /assets/img/3800973/3.jpg
-  - /assets/img/3800973/4.jpg
-  - /assets/img/3800973/5.jpg
+  - /assets/img/2301336/2.jpg
+  - /assets/img/2301336/3.jpg
+  - /assets/img/2301336/4.jpg
+  - /assets/img/2301336/5.jpg
 
-- title: Eric Dolphy – At The Five Spot, Volume 1.
-  description:
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 1000
+- title: Horace Parlan Quintet - On the Spur of the Moment
+  description: 2nd press from 1962. Very nice sounding vinyl and solid cover. Some hairlines on this, but doesn't affect sound much, so solid VG+.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 3500
   sold: false
-  for_sale: false
-  label: Prestige
-  catalog: 2 C 054-10135
-  year: 1969
-  discogs_url: https://www.discogs.com/release/7474080
-  front_image: /assets/img/7474080/1.jpg
-  other_images:
-  - /assets/img/7474080/2.jpg
-  - /assets/img/7474080/3.jpg
-  - /assets/img/7474080/4.jpg
-  - /assets/img/7474080/5.jpg
-
-- title: Eric Dolphy – In Europe
-  description: Almost perfect copy, just one surface line that doesn't affect playback.
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 12000
-  sold: false
-  for_sale: false
-  label: Debut Records
-  catalog: DEB-136
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 4074
   year: 1962
-  discogs_url: https://www.discogs.com/release/3039966
-  front_image: /assets/img/3039966/1.jpg
+  discogs_url: https://www.discogs.com/release/27132327
+  front_image: /assets/img/27132327/1.jpg
   other_images:
-  - /assets/img/3039966/2.jpg
-  - /assets/img/3039966/3.jpg
-  - /assets/img/3039966/4.jpg
-  - /assets/img/3039966/5.jpg
-  - /assets/img/3039966/6.jpg
-  - /assets/img/3039966/7.jpg
-  - /assets/img/3039966/8.jpg
-
-- title: Jon Eardley / Zoot Sims / Phil Woods – Down East
-  description:
-  condition_vinyl: VG(+)
-  condition_cover: VG+
-  price: 800
-  sold: false
-  for_sale: false
-  label: Esquire
-  catalog: 32-040
-  year: 1958
-  discogs_url: https://www.discogs.com/release/3819918
-  front_image: /assets/img/3819918/1.jpg
-  other_images:
-  - /assets/img/3819918/2.jpg
-  - /assets/img/3819918/3.jpg
-  - /assets/img/3819918/4.jpg
-  - /assets/img/3819918/5.jpg
-
-- title: The Don Rendell / Ian Carr Quintet – Dusk Fire 
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 4500
-  sold: false
-  for_sale: false
-  label: Columbia
-  catalog: SX 6064
-  year: 1969
-  discogs_url: https://www.discogs.com/release/13387104
-  front_image: /assets/img/13387104/1.jpg
-  other_images:
-  - /assets/img/13387104/2.jpg
-  - /assets/img/13387104/3.jpg
-  - /assets/img/13387104/4.jpg
-  - /assets/img/13387104/5.jpg
-  - /assets/img/13387104/6.jpg
-  - /assets/img/13387104/7.jpg
-  - /assets/img/13387104/8.jpg
-
-- title: Sonny Rollins – East Broadway Run Down
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 700
-  sold: false
-  for_sale: false
-  label: Impulse!
-  catalog: A-9121
-  year: 1960
-  discogs_url: https://www.discogs.com/release/5254982
-  front_image: /assets/img/5254982/1.jpg
-  other_images:
-  - /assets/img/5254982/2.jpg
-  - /assets/img/5254982/3.jpg
-  - /assets/img/5254982/4.jpg
-  - /assets/img/5254982/5.jpg
-  - /assets/img/5254982/6.jpg
-  - /assets/img/5254982/7.jpg
-
-- title: Howard McGhee – Howard McGhee Et Milt Jackson
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 150
-  sold: false
-  for_sale: true
-  label: Savoy-Musidisc
-  catalog: SA 6017
-  year: 1965 # 1965-1967
-  discogs_url: https://www.discogs.com/release/2760338
-  front_image: /assets/img/2760338/1.jpg
-  other_images:
-  - /assets/img/2760338/2.jpg
-  - /assets/img/2760338/3.jpg
-  - /assets/img/2760338/4.jpg
-  - /assets/img/2760338/5.jpg
-
-- title: Brown And Roach Incorporated
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 2000
-  sold: false
-  for_sale: false
-  label: EmArcy
-  catalog: MG 36008
-  year: 1955
-  discogs_url: https://www.discogs.com/release/2370629
-  front_image: /assets/img/2370629/1.jpg
-  other_images:
-  - /assets/img/2370629/2.jpg
-  - /assets/img/2370629/3.jpg
-  - /assets/img/2370629/4.jpg
-  - /assets/img/2370629/5.jpg
-  - /assets/img/2370629/6.jpg
+  - /assets/img/27132327/2.jpg
+  - /assets/img/27132327/3.jpg
+  - /assets/img/27132327/4.jpg
+  - /assets/img/27132327/5.jpg
+  - /assets/img/27132327/6.jpg
+  - /assets/img/27132327/7.jpg
 
 - title: The Jazz Couriers – The Last Word
   description:
@@ -963,7 +509,7 @@
   condition_cover: VG+
   price: 3500
   sold: false
-  for_sale: false
+  for_sale: true
   label: Tempo Records
   catalog: TAP 26
   year: 1959
@@ -976,23 +522,65 @@
   - /assets/img/5254753/5.jpg
   - /assets/img/5254753/6.jpg
 
-- title: Eje Thelin Quintet* – Jazz Jamboree 62 Vol. 2
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 700
+- title: Nathan Davis Quartet - Rules Of Freedom
+  description: 1st press '69 stereo. Beautiful vinyl. Some faint glue residue on cover that probably can be removed.
+  condition_vinyl: NM
+  condition_cover: EX
+  price: 3500
   sold: false
   for_sale: true
-  label: Polskie Nagrania Muza
-  catalog: L 0395
-  year: 1962
-  discogs_url: https://www.discogs.com/release/5190374
-  front_image: /assets/img/5190374/1.jpg
+  label: Polydor
+  catalog: 623 275
+  year: 1969
+  discogs_url: https://www.discogs.com/release/2683357
+  front_image: /assets/img/2683357/1.jpg
   other_images:
-  - /assets/img/5190374/2.jpg
-  - /assets/img/5190374/3.jpg
-  - /assets/img/5190374/4.jpg
-  - /assets/img/5190374/5.jpg
+  - /assets/img/2683357/2.jpg
+  - /assets/img/2683357/3.jpg
+  - /assets/img/2683357/4.jpg
+
+- title: Eric Dolphy - Out There
+  description:
+  condition_vinyl: EX
+  condition_cover: VG+
+  price: 3000
+  sold: false
+  for_sale: true
+  label: Esquire
+  catalog: 32-153
+  year: 1961
+  discogs_url: https://www.discogs.com/release/2648659
+  front_image: /assets/img/2648659/1.jpg
+  other_images:
+  - /assets/img/2648659/2.jpg
+  - /assets/img/2648659/3.jpg
+  - /assets/img/2648659/4.jpg
+  - /assets/img/2648659/5.jpg
+  - /assets/img/2648659/6.jpg
+  - /assets/img/2648659/7.jpg
+
+- title: John Coltrane - Giant Steps
+  description:
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 3000
+  sold: false
+  for_sale: true
+  label: Atlantic
+  catalog: 1311
+  year: 1960
+  discogs_url: https://www.discogs.com/release/10628465
+  front_image: /assets/img/10628465/1.jpg
+  other_images:
+  - /assets/img/10628465/2.jpg
+  - /assets/img/10628465/3.jpg
+  - /assets/img/10628465/4.jpg
+  - /assets/img/10628465/5.jpg
+  - /assets/img/10628465/6.jpg
+  - /assets/img/10628465/7.jpg
+  - /assets/img/10628465/8.jpg
+  - /assets/img/10628465/9.jpg
+  - /assets/img/10628465/10.jpg
 
 - title: John Coltrane – Lush Life
   description:
@@ -1000,7 +588,7 @@
   condition_cover: VG+
   price: 3000
   sold: false
-  for_sale: false
+  for_sale: true
   label: Prestige
   catalog: PRLP 7188
   year: 1961
@@ -1013,409 +601,13 @@
   - /assets/img/4941040/5.jpg
   - /assets/img/4941040/6.jpg
 
-- title: Nathan Davis Sextet – Peace Treaty
-  description:
-  condition_vinyl: NM
-  condition_cover: VG+
-  price: 9000
-  sold: false
-  for_sale: false
-  label: SFP
-  catalog: SFP 10.003
-  year: 1965
-  discogs_url: https://www.discogs.com/release/2596709
-  front_image: /assets/img/2596709/1.jpg
-  other_images:
-  - /assets/img/2596709/2.jpg
-  - /assets/img/2596709/3.jpg
-  - /assets/img/2596709/4.jpg
-  - /assets/img/2596709/5.jpg
-
-- title: Phil Woods/Gene Quill Quintet – Phil And Quill
-  description: VG+ vinyl except track 1 side A that has two scuffs that ticks.
-  condition_vinyl: VG(+)
-  condition_cover: VG+
-  price: 700
-  sold: false
-  for_sale: false
-  label: Esquire
-  catalog: 32-050
-  year: 1957
-  discogs_url: https://www.discogs.com/release/7096897
-  front_image: /assets/img/7096897/1.jpg
-  other_images:
-  - /assets/img/7096897/2.jpg
-  - /assets/img/7096897/3.jpg
-  - /assets/img/7096897/4.jpg
-  - /assets/img/7096897/5.jpg
-
-- title: Clifford Brown And Max Roach – Study In Brown
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 2500
-  sold: false
-  for_sale: false
-  label: EmArcy
-  catalog: MG-36037
-  year: 1955
-  discogs_url: https://www.discogs.com/release/1146247
-  front_image: /assets/img/1146247/1.jpg
-  other_images:
-  - /assets/img/1146247/2.jpg
-  - /assets/img/1146247/3.jpg
-  - /assets/img/1146247/4.jpg
-  - /assets/img/1146247/5.jpg
-
-- title: Tubby Hayes – Tubbs In N.Y.
-  description:
-  condition_vinyl: EX
-  condition_cover: VG+
-  price: 1250
-  sold: false
-  for_sale: false
-  label: Fontana
-  catalog: STFL 595
-  year: 1962
-  discogs_url: https://www.discogs.com/release/1505038
-  front_image: /assets/img/1505038/1.jpg
-  other_images:
-  - /assets/img/1505038/2.jpg
-  - /assets/img/1505038/3.jpg
-  - /assets/img/1505038/4.jpg
-  - /assets/img/1505038/5.jpg
-  - /assets/img/1505038/6.jpg
-
-- title: Tubby Hayes Quartet – Tubby's Groove
-  description:
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 5000
-  sold: false
-  for_sale: false
-  label: Tempo Records
-  catalog: TAP 29
-  year: 1960
-  discogs_url: https://www.discogs.com/release/4369138
-  front_image: /assets/img/4369138/1.jpg
-  other_images:
-  - /assets/img/4369138/2.jpg
-  - /assets/img/4369138/3.jpg
-  - /assets/img/4369138/4.jpg
-  - /assets/img/4369138/5.jpg
-  - /assets/img/4369138/6.jpg
-
-- title: Angelo Debarre, Serge Camps, Frank Anastasio - Gypsy Guitars
-  description: Almost a perfect copy of this masterpiece.
-  condition_vinyl: NM
-  condition_cover: EX
-  price: 1000
-  sold: false
-  for_sale: false
-  label: Hot Club Records
-  catalog: HCR 56
-  year: 1989
-  discogs_url: https://www.discogs.com/release/5770103
-  front_image: /assets/img/5770103/1.jpg
-  other_images:
-  - /assets/img/5770103/2.jpg
-  - /assets/img/5770103/3.jpg
-  - /assets/img/5770103/4.jpg
-  - /assets/img/5770103/5.jpg
-
-- title: Erik Andresen Quartet - GIP
-  description: ''
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 4000
-  sold: false
-  for_sale: false
-  label: Flower (2)
-  catalog: TNLP 40
-  year: 1971
-  discogs_url: https://www.discogs.com/release/9447646
-  front_image: /assets/img/9447646/1.jpg
-  other_images:
-  - /assets/img/9447646/2.jpg
-  - /assets/img/9447646/3.jpg
-  - /assets/img/9447646/4.jpg
-  - /assets/img/9447646/5.jpg
-
-- title: Sonny Rollins Quintet - Rollins Plays For Bird
-  description: 1st UK pressing. Plays great, but one skip which is reflected in the value. Fading around cover.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 800
-  sold: false
-  for_sale: false
-  label: Esquire
-  catalog: 32-075
-  year: 1956
-  discogs_url: https://www.discogs.com/release/10645640
-  front_image: /assets/img/10645640/1.jpg
-  other_images:
-  - /assets/img/10645640/2.jpg
-  - /assets/img/10645640/3.jpg
-  - /assets/img/10645640/4.jpg
-  - /assets/img/10645640/5.jpg
-
-
-- title: Herbie Hancock - Speak Like A Child
-  description: ''
-  condition_vinyl: NM
-  condition_cover: VG+
-  price: 800
-  sold: false
-  for_sale: false
-  label: Blue Note
-  catalog: BST 84279
-  year: 1968
-  discogs_url: https://www.discogs.com/release/395084
-  front_image: /assets/img/395084/1.jpg
-  other_images:
-  - /assets/img/395084/2.jpg
-  - /assets/img/395084/3.jpg
-  - /assets/img/395084/4.jpg
-
-- title: Thad Jones - The Magnificent Thad Jones
-  description: ''
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 16000
-  sold: false
-  for_sale: false
-  label: Blue Note
-  catalog: BLP 1527
-  year: 1956
-  discogs_url: https://www.discogs.com/release/3366345
-  front_image: /assets/img/3366345/1.jpg
-  other_images:
-  - /assets/img/3366345/2.jpg
-  - /assets/img/3366345/3.jpg
-  - /assets/img/3366345/4.jpg
-  - /assets/img/3366345/5.jpg
-
-- title: Eric Dolphy with The Oliver Nelson Sextet - Screamin' The Blues
-  description: UK '67. Strong VG+ vinyl. Few hairlines.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 600
-  sold: false
-  for_sale: false
-  label: Xtra
-  catalog: XTRA 5039
-  year: 1967
-  discogs_url: https://www.discogs.com/release/3786882
-  front_image: /assets/img/3786882/1.jpg
-  other_images:
-  - /assets/img/3786882/2.jpg
-  - /assets/img/3786882/3.jpg
-  - /assets/img/3786882/4.jpg
-  - /assets/img/3786882/5.jpg
-
-
-- title: Sonny Rollins Quartet With Earl Coleman - Tour De Force
-  description: UK '59 Esquire pressing in great shape. Crease upper left cover and some lamination peel back cover top right.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 1500
-  sold: false
-  for_sale: false
-  label: Esquire
-  catalog: 32-085
-  year: 1959
-  discogs_url: https://www.discogs.com/release/7027001
-  front_image: /assets/img/7027001/1.jpg
-  other_images:
-  - /assets/img/7027001/2.jpg
-  - /assets/img/7027001/3.jpg
-  - /assets/img/7027001/4.jpg
-
-
-- title: Eric Dolphy - Iron Man
-  description: 1st press '68 stereo. Time machine copy. Close to near mint vinyl.
-  condition_vinyl: EX
-  condition_cover: NM
-  price: 1000
-  sold: false
-  for_sale: false
-  label: Douglas
-  catalog: SD 785
-  year: 1968
-  discogs_url: https://www.discogs.com/release/10959660
-  front_image: /assets/img/10959660/1.jpg
-  other_images:
-  - /assets/img/10959660/2.jpg
-  - /assets/img/10959660/3.jpg
-  - /assets/img/10959660/4.jpg
-  - /assets/img/10959660/5.jpg
-
-- title: Eric Dolphy With Booker Little - Far Cry
-  description: 1st press '62 mono. RVG. Fantastic copy of this extremely rare gem. Wide deep groove, inner abbey pressing ring and textured cover.
-  condition_vinyl: EX
-  condition_cover: NM
-  price: 6000
-  sold: false
-  for_sale: false
-  label: New Jazz, New Jazz
-  catalog: NJ 8270, NJLP 8270
-  year: 1962
-  discogs_url: https://www.discogs.com/release/4232992
-  front_image: /assets/img/4232992/1.jpg
-  other_images:
-  - /assets/img/4232992/2.jpg
-  - /assets/img/4232992/3.jpg
-  - /assets/img/4232992/4.jpg
-  - /assets/img/4232992/5.jpg
-
-- title: Music Inc - Live At Slugs' Volume 1
-  description: 1st press '72. Amazing copy overall, no special remarks.
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 600
-  sold: false
-  for_sale: false
-  label: Strata-East
-  catalog: SES-1972
-  year: 1972
-  discogs_url: https://www.discogs.com/release/1397557
-  front_image: /assets/img/1397557/1.jpg
-  other_images:
-  - /assets/img/1397557/2.jpg
-  - /assets/img/1397557/3.jpg
-  - /assets/img/1397557/4.jpg
-  - /assets/img/1397557/5.jpg
-
-- title: Music Inc - Live At Slugs' Volume II
-  description: ''
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 800
-  sold: false
-  for_sale: false
-  label: Strata-East
-  catalog: SES-19720
-  year: 1973
-  discogs_url: https://www.discogs.com/release/1117126
-  front_image: /assets/img/1117126/1.jpg
-  other_images:
-  - /assets/img/1117126/2.jpg
-  - /assets/img/1117126/3.jpg
-  - /assets/img/1117126/4.jpg
-
-- title: Nathan Davis Quartet - Rules Of Freedom
-  description: 1st press '69 stereo. Beautiful vinyl. Some faint glue residue on cover that probably can be removed.
-  condition_vinyl: NM
-  condition_cover: EX
-  price: 3500
-  sold: false
-  for_sale: false
-  label: Polydor
-  catalog: 623 275
-  year: 1969
-  discogs_url: https://www.discogs.com/release/2683357
-  front_image: /assets/img/2683357/1.jpg
-  other_images:
-  - /assets/img/2683357/2.jpg
-  - /assets/img/2683357/3.jpg
-  - /assets/img/2683357/4.jpg
-
-- title: Sam Rivers - Fuchsia Swing Song
-  description: ''
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 5000
-  sold: false
-  for_sale: false
-  label: Blue Note, Blue Note
-  catalog: 4184, BLP 4184
-  year: 1965
-  discogs_url: https://www.discogs.com/release/3032543
-  front_image: /assets/img/3032543/1.jpg
-  other_images:
-  - /assets/img/3032543/2.jpg
-  - /assets/img/3032543/3.jpg
-  - /assets/img/3032543/4.jpg
-  - /assets/img/3032543/5.jpg
-
-- title: Noah Howard - At Judson Hall
-  description: ''
-  condition_vinyl: NM
-  condition_cover: NM
-  price: 2500
-  sold: false
-  for_sale: false
-  label: ESP-Disk'
-  catalog: ESP 1064
-  year: 1968
-  discogs_url: https://www.discogs.com/release/2917453
-  front_image: /assets/img/2917453/1.jpg
-  other_images:
-  - /assets/img/2917453/2.jpg
-  - /assets/img/2917453/3.jpg
-  - /assets/img/2917453/4.jpg
-  - /assets/img/2917453/5.jpg
-
-- title: Erik Andresen Quartet - Cointreau
-  description: ''
-  condition_vinyl: M
-  condition_cover: M
-  price: 200
-  sold: false
-  for_sale: false
-  label: Jazzaggression Records
-  catalog: JA1014SJU
-  year: 2018
-  discogs_url: https://www.discogs.com/release/12748950
-  front_image: /assets/img/12748950/1.jpg
-  other_images:
-  - /assets/img/12748950/2.jpg
-  - /assets/img/12748950/3.jpg
-  - /assets/img/12748950/4.jpg
-  - /assets/img/12748950/5.jpg
-
-# - title: Erik Andresen Quartet - GIP
-#   description: ''
-#   condition_vinyl: M
-#   condition_cover: M
-#   price: 199
-#   sold: false
-#   for_sale: true
-#   label: Jazzaggression Records
-#   catalog: JALP714
-#   year: 2018
-#   discogs_url: https://www.discogs.com/release/12748933
-#   front_image: /assets/img/9447646/1.jpg
-#   other_images:
-#   - /assets/img/9447646/2.jpg
-#   - /assets/img/9447646/3.jpg
-#   - /assets/img/9447646/4.jpg
-#   - /assets/img/9447646/5.jpg
-
-- title: The Bill Evans Trio Featuring Scott LaFaro - Sunday At The Village Vanguard
-  description: Beautiful shiny vinyl. Tear on back cover.
-  condition_vinyl: EX
-  condition_cover: VG+
-  price: 2000
-  sold: false
-  for_sale: false
-  label: Riverside Records
-  catalog: RLP 376
-  year: 1965
-  discogs_url: https://www.discogs.com/release/9155228
-  front_image: /assets/img/9155228/1.jpg
-  other_images:
-  - /assets/img/9155228/2.jpg
-  - /assets/img/9155228/3.jpg
-  - /assets/img/9155228/4.jpg
-
 - title: Nathan Davis Quintet Featuring Carmell Jones - The Hip Walk
   description: ''
   condition_vinyl: EX
   condition_cover: VG
   price: 3000
   sold: false
-  for_sale: false
+  for_sale: true
   label: SABA
   catalog: SB 15 063
   year: 1965
@@ -1443,13 +635,592 @@
 #   - /assets/img/charlie_parker_memorial_vol/4.jpg
 #   - /assets/img/charlie_parker_memorial_vol/5.jpg
 
+- title: Clifford Brown And Max Roach – Study In Brown
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 2500
+  sold: false
+  for_sale: true
+  label: EmArcy
+  catalog: MG-36037
+  year: 1955
+  discogs_url: https://www.discogs.com/release/1146247
+  front_image: /assets/img/1146247/1.jpg
+  other_images:
+  - /assets/img/1146247/2.jpg
+  - /assets/img/1146247/3.jpg
+  - /assets/img/1146247/4.jpg
+  - /assets/img/1146247/5.jpg
+
+- title: Noah Howard - At Judson Hall
+  description: ''
+  condition_vinyl: NM
+  condition_cover: NM
+  price: 2500
+  sold: false
+  for_sale: true
+  label: ESP-Disk'
+  catalog: ESP 1064
+  year: 1968
+  discogs_url: https://www.discogs.com/release/2917453
+  front_image: /assets/img/2917453/1.jpg
+  other_images:
+  - /assets/img/2917453/2.jpg
+  - /assets/img/2917453/3.jpg
+  - /assets/img/2917453/4.jpg
+  - /assets/img/2917453/5.jpg
+
+- title: George Wallington Quintet - Jazz For The Carriage Trade
+  description: 1st press '56 mono. RVG hand-etched in dead-wax. Nice VG+ copy. Cover has some seam wear and light creasing front cover.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 2500
+  sold: false
+  for_sale: true
+  label: Prestige, Prestige
+  catalog: 7032, PRLP 7032
+  year: 1956
+  discogs_url: https://www.discogs.com/release/2186328
+  front_image: /assets/img/2186328/1.jpg
+  other_images:
+  - /assets/img/2186328/2.jpg
+  - /assets/img/2186328/3.jpg
+  - /assets/img/2186328/4.jpg
+  - /assets/img/2186328/5.jpg
+
+- title: Miles Davis - Volume 2
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 2250
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 1502
+  year: 1956
+  discogs_url: https://www.discogs.com/release/2108054
+  front_image: /assets/img/2108054/1.jpg
+  other_images:
+  - /assets/img/2108054/2.jpg
+  - /assets/img/2108054/3.jpg
+  - /assets/img/2108054/4.jpg
+  - /assets/img/2108054/5.jpg
+  - /assets/img/2108054/6.jpg
+  - /assets/img/2108054/7.jpg
+
+- title: Brown And Roach Incorporated
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 2000
+  sold: false
+  for_sale: true
+  label: EmArcy
+  catalog: MG 36008
+  year: 1955
+  discogs_url: https://www.discogs.com/release/2370629
+  front_image: /assets/img/2370629/1.jpg
+  other_images:
+  - /assets/img/2370629/2.jpg
+  - /assets/img/2370629/3.jpg
+  - /assets/img/2370629/4.jpg
+  - /assets/img/2370629/5.jpg
+  - /assets/img/2370629/6.jpg
+
+- title: The Bill Evans Trio Featuring Scott LaFaro - Sunday At The Village Vanguard
+  description: Beautiful shiny vinyl. Tear on back cover.
+  condition_vinyl: EX
+  condition_cover: VG+
+  price: 2000
+  sold: false
+  for_sale: true
+  label: Riverside Records
+  catalog: RLP 376
+  year: 1965
+  discogs_url: https://www.discogs.com/release/9155228
+  front_image: /assets/img/9155228/1.jpg
+  other_images:
+  - /assets/img/9155228/2.jpg
+  - /assets/img/9155228/3.jpg
+  - /assets/img/9155228/4.jpg
+
+- title: Hank Mobley - Le Message De Hank Mobley
+  description:
+  condition_vinyl: VG(+)
+  condition_cover: VG
+  price: 1800
+  sold: false
+  for_sale: true
+  label: Barclay
+  catalog: "84.056"
+  year: 1959
+  discogs_url: https://www.discogs.com/release/6663948
+  front_image: /assets/img/6663948/1.jpg
+  other_images:
+  - /assets/img/6663948/2.jpg
+  - /assets/img/6663948/3.jpg
+  - /assets/img/6663948/4.jpg
+  - /assets/img/6663948/5.jpg
+  - /assets/img/6663948/6.jpg
+
+- title: Billy Harper - Black Saint
+  description:
+  condition_vinyl: NM
+  condition_cover: EX
+  price: 1500
+  sold: false
+  for_sale: true
+  label: Black Saint
+  catalog: BSR 0001
+  year: 1975
+  discogs_url: https://www.discogs.com/release/12148892
+  front_image: /assets/img/12148892/1.jpg
+  other_images:
+  - /assets/img/12148892/2.jpg
+  - /assets/img/12148892/3.jpg
+  - /assets/img/12148892/4.jpg
+  - /assets/img/12148892/5.jpg
+
+- title: Freddie Hubbard – The Artistry Of Freddie Hubbard
+  description: 1st press '63 mono. VAN GELDER stamp in dead-wax.
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 1500
+  sold: false
+  for_sale: true
+  label: Impulse!
+  catalog: A-27
+  year: 1963
+  discogs_url: https://www.discogs.com/release/1227081
+  front_image: /assets/img/1227081/1.jpg
+  other_images:
+  - /assets/img/1227081/2.jpg
+  - /assets/img/1227081/3.jpg
+  - /assets/img/1227081/4.jpg
+  - /assets/img/1227081/5.jpg
+
+- title: Sonny Rollins Quartet With Earl Coleman - Tour De Force
+  description: UK '59 Esquire pressing in great shape. Crease upper left cover and some lamination peel back cover top right.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 1500
+  sold: false
+  for_sale: true
+  label: Esquire
+  catalog: 32-085
+  year: 1959
+  discogs_url: https://www.discogs.com/release/7027001
+  front_image: /assets/img/7027001/1.jpg
+  other_images:
+  - /assets/img/7027001/2.jpg
+  - /assets/img/7027001/3.jpg
+  - /assets/img/7027001/4.jpg
+
+- title: 'The Oliver Nelson Sextet Featuring: Eric Dolphy / Richard Williams - Screamin'' The Blues'
+  description: 1st press '61. RVG. Deep groove, inner abbey pressing ring. Faint paper wear on vinyl. Some brown spots back cover and store sticker.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 1500
+  sold: false
+  for_sale: true
+  label: New Jazz, New Jazz
+  catalog: 8243, NJLP 8243
+  year: 1961
+  discogs_url: https://www.discogs.com/release/4828163
+  front_image: /assets/img/4828163/1.jpg
+  other_images:
+  - /assets/img/4828163/2.jpg
+  - /assets/img/4828163/3.jpg
+  - /assets/img/4828163/4.jpg
+  - /assets/img/4828163/5.jpg
+
+- title: The Horace Silver Quintet & The Horace Silver Trio - Blowin' The Blues Away
+  description: 1st press '59 mono. P/"Ear" and RVG in dead-wax. Clean copy with no special remarks.
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 1350
+  sold: false
+  for_sale: true
+  label: Blue Note, Blue Note
+  catalog: 4017, BLP 4017
+  year: 1959
+  discogs_url: https://www.discogs.com/release/1186962
+  front_image: /assets/img/1186962/1.jpg
+  other_images:
+  - /assets/img/1186962/2.jpg
+  - /assets/img/1186962/3.jpg
+  - /assets/img/1186962/4.jpg
+  - /assets/img/1186962/5.jpg
+
+- title: The John Coltrane Quartet - The John Coltrane Quartet Plays
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 1250
+  sold: false
+  for_sale: true
+  label: Impulse!
+  catalog: AS-85
+  year: 1965
+  discogs_url: https://www.discogs.com/release/2007863
+  front_image: /assets/img/2007863/1.jpg
+  other_images:
+  - /assets/img/2007863/2.jpg
+  - /assets/img/2007863/3.jpg
+  - /assets/img/2007863/4.jpg
+  - /assets/img/2007863/5.jpg
+  - /assets/img/2007863/6.jpg
+  - /assets/img/2007863/7.jpg
+  - /assets/img/2007863/8.jpg
+  - /assets/img/2007863/9.jpg
+  - /assets/img/2007863/10.jpg
+
+- title: Walt Dickerson - Relativity
+  description: Light repetitive tick track 1 side B, rest of record is VG+.
+  condition_vinyl: VG(+)
+  condition_cover: VG+
+  price: 1250
+  sold: false
+  for_sale: true
+  label: New Jazz
+  catalog: NJ 8275
+  year: 1962
+  discogs_url: https://www.discogs.com/release/2155251
+  front_image: /assets/img/2155251/1.jpg
+  other_images:
+  - /assets/img/2155251/2.jpg
+  - /assets/img/2155251/3.jpg
+  - /assets/img/2155251/4.jpg
+  - /assets/img/2155251/5.jpg
+
+- title: Duke Ellington & John Coltrane
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 1250
+  sold: false
+  for_sale: true
+  label: Impulse!
+  catalog: AS-30
+  year: 1963
+  discogs_url: https://www.discogs.com/release/13112127
+  front_image: /assets/img/13112127/1.jpg
+  other_images:
+  - /assets/img/13112127/2.jpg
+  - /assets/img/13112127/3.jpg
+  - /assets/img/13112127/4.jpg
+  - /assets/img/13112127/5.jpg
+  - /assets/img/13112127/6.jpg
+  - /assets/img/13112127/7.jpg
+  - /assets/img/13112127/8.jpg
+  - /assets/img/13112127/9.jpg
+  - /assets/img/13112127/10.jpg
+  - /assets/img/13112127/11.jpg
+
+- title: Tubby Hayes – Tubbs In N.Y.
+  description:
+  condition_vinyl: EX
+  condition_cover: VG+
+  price: 1250
+  sold: false
+  for_sale: true
+  label: Fontana
+  catalog: STFL 595
+  year: 1962
+  discogs_url: https://www.discogs.com/release/1505038
+  front_image: /assets/img/1505038/1.jpg
+  other_images:
+  - /assets/img/1505038/2.jpg
+  - /assets/img/1505038/3.jpg
+  - /assets/img/1505038/4.jpg
+  - /assets/img/1505038/5.jpg
+  - /assets/img/1505038/6.jpg
+
+- title: Cecil Taylor - Unit Structures
+  description: 1st press '66 mono. VAN GELDER in dead-wax. Strong VG+ overall, no ringwear.
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 1250
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 4237
+  year: 1966
+  discogs_url: https://www.discogs.com/release/2467928
+  front_image: /assets/img/2467928/1.jpg
+  other_images:
+  - /assets/img/2467928/2.jpg
+  - /assets/img/2467928/3.jpg
+  - /assets/img/2467928/4.jpg
+  - /assets/img/2467928/5.jpg
+  - /assets/img/2467928/6.jpg
+  - /assets/img/2467928/7.jpg
+
+- title: Clifford Brown And Max Roach - Clifford Brown And Max Roach
+  description: 1st press '55 mono with deep groove drummer logo on labels. Black and white printing back cover. EX vinyl, and immaculate cover!
+  condition_vinyl: EX
+  condition_cover: NM
+  price: 1250
+  sold: false
+  for_sale: true
+  label: EmArcy, EmArcy
+  catalog: MG 36036, MG-36036
+  year: 1955
+  discogs_url: https://www.discogs.com/release/19125328
+  front_image: /assets/img/19125328/1.jpg
+  other_images:
+  - /assets/img/19125328/2.jpg
+  - /assets/img/19125328/3.jpg
+  - /assets/img/19125328/4.jpg
+  - /assets/img/19125328/5.jpg
+
+- title: The Miles Davis Quintet - Steamin' With The Miles Davis Quintet
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 1250
+  sold: false
+  for_sale: true
+  label: Barclay, Prestige
+  catalog: 84 087, PRLP 7200
+  year: 1962
+  discogs_url: https://www.discogs.com/release/7073526
+  front_image: /assets/img/7073526/1.jpg
+  other_images:
+  - /assets/img/7073526/2.jpg
+  - /assets/img/7073526/3.jpg
+  - /assets/img/7073526/4.jpg
+  - /assets/img/7073526/5.jpg
+
+- title: Sonny Criss - Mr Blues Pour Flirter
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 1250
+  sold: false
+  for_sale: true
+  label: Brunswick
+  catalog: 87 519
+  year: 1963
+  discogs_url: https://www.discogs.com/release/4799457
+  front_image: /assets/img/4799457/1.jpg
+  other_images:
+  - /assets/img/4799457/2.jpg
+  - /assets/img/4799457/3.jpg
+  - /assets/img/4799457/4.jpg
+  - /assets/img/4799457/5.jpg
+  - /assets/img/4799457/6.jpg
+
+- title: Miles Davis - Volume 1
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG
+  price: 1000
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 1501
+  year: 1959
+  discogs_url: https://www.discogs.com/release/12122237
+  front_image: /assets/img/12122237/1.jpg
+  other_images:
+  - /assets/img/12122237/2.jpg
+  - /assets/img/12122237/3.jpg
+  - /assets/img/12122237/4.jpg
+  - /assets/img/12122237/5.jpg
+
+- title: Eric Dolphy – At The Five Spot, Volume 1.
+  description:
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 1000
+  sold: false
+  for_sale: true
+  label: Prestige
+  catalog: 2 C 054-10135
+  year: 1969
+  discogs_url: https://www.discogs.com/release/7474080
+  front_image: /assets/img/7474080/1.jpg
+  other_images:
+  - /assets/img/7474080/2.jpg
+  - /assets/img/7474080/3.jpg
+  - /assets/img/7474080/4.jpg
+  - /assets/img/7474080/5.jpg
+
+- title: Angelo Debarre, Serge Camps, Frank Anastasio - Gypsy Guitars
+  description: Almost a perfect copy of this masterpiece.
+  condition_vinyl: NM
+  condition_cover: EX
+  price: 1000
+  sold: false
+  for_sale: true
+  label: Hot Club Records
+  catalog: HCR 56
+  year: 1989
+  discogs_url: https://www.discogs.com/release/5770103
+  front_image: /assets/img/5770103/1.jpg
+  other_images:
+  - /assets/img/5770103/2.jpg
+  - /assets/img/5770103/3.jpg
+  - /assets/img/5770103/4.jpg
+  - /assets/img/5770103/5.jpg
+
+- title: Eric Dolphy - Iron Man
+  description: 1st press '68 stereo. Time machine copy. Close to near mint vinyl.
+  condition_vinyl: EX
+  condition_cover: NM
+  price: 1000
+  sold: false
+  for_sale: true
+  label: Douglas
+  catalog: SD 785
+  year: 1968
+  discogs_url: https://www.discogs.com/release/10959660
+  front_image: /assets/img/10959660/1.jpg
+  other_images:
+  - /assets/img/10959660/2.jpg
+  - /assets/img/10959660/3.jpg
+  - /assets/img/10959660/4.jpg
+  - /assets/img/10959660/5.jpg
+
+- title: Svein Finnerud Trio - Thoughts
+  description: 1st pressing of this legendary norwegian free-jazz trio by the Svein Finnerud Trio. Great shape both vinyl and cover. Some ticks on vinyl, probably pressing quality as there are no significant marks.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 1000
+  sold: false
+  for_sale: true
+  label: Prisma Records
+  catalog: Prisma Records 185
+  year: 1986
+  discogs_url: https://www.discogs.com/release/7468371
+  front_image: /assets/img/7468371/1.jpg
+  other_images:
+  - /assets/img/7468371/2.jpg
+  - /assets/img/7468371/3.jpg
+  - /assets/img/7468371/4.jpg
+  - /assets/img/7468371/5.jpg
+
+- title: John Coltrane - "Live" At The Village Vanguard
+  description:
+  condition_vinyl: NM
+  condition_cover: NM
+  price: 850
+  sold: false
+  for_sale: true
+  label: Impulse!
+  catalog: AS-10
+  year: 1967
+  discogs_url: https://www.discogs.com/release/7085686
+  front_image: /assets/img/7085686/1.jpg
+  other_images:
+  - /assets/img/7085686/2.jpg
+  - /assets/img/7085686/3.jpg
+  - /assets/img/7085686/4.jpg
+  - /assets/img/7085686/5.jpg
+  - /assets/img/7085686/6.jpg
+  - /assets/img/7085686/7.jpg
+  - /assets/img/7085686/8.jpg
+  - /assets/img/7085686/9.jpg
+
+- title:  Art Blakey Quintet ‎– A Night At Birdland, Volume 1
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 800
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 1521
+  year: 1960
+  discogs_url: https://www.discogs.com/release/4293538
+  front_image: /assets/img/4293538/1.jpg
+  other_images:
+  - /assets/img/4293538/2.jpg
+  - /assets/img/4293538/3.jpg
+  - /assets/img/4293538/4.jpg
+  - /assets/img/4293538/5.jpg
+  - /assets/img/4293538/6.jpg
+  - /assets/img/4293538/7.jpg
+
+- title: Jon Eardley / Zoot Sims / Phil Woods – Down East
+  description:
+  condition_vinyl: VG(+)
+  condition_cover: VG+
+  price: 800
+  sold: false
+  for_sale: true
+  label: Esquire
+  catalog: 32-040
+  year: 1958
+  discogs_url: https://www.discogs.com/release/3819918
+  front_image: /assets/img/3819918/1.jpg
+  other_images:
+  - /assets/img/3819918/2.jpg
+  - /assets/img/3819918/3.jpg
+  - /assets/img/3819918/4.jpg
+  - /assets/img/3819918/5.jpg
+
+- title: Sonny Rollins Quintet - Rollins Plays For Bird
+  description: 1st UK pressing. Plays great, but one skip which is reflected in the value. Fading around cover.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 800
+  sold: false
+  for_sale: true
+  label: Esquire
+  catalog: 32-075
+  year: 1956
+  discogs_url: https://www.discogs.com/release/10645640
+  front_image: /assets/img/10645640/1.jpg
+  other_images:
+  - /assets/img/10645640/2.jpg
+  - /assets/img/10645640/3.jpg
+  - /assets/img/10645640/4.jpg
+  - /assets/img/10645640/5.jpg
+
+- title: Herbie Hancock - Speak Like A Child
+  description: ''
+  condition_vinyl: NM
+  condition_cover: VG+
+  price: 800
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: BST 84279
+  year: 1968
+  discogs_url: https://www.discogs.com/release/395084
+  front_image: /assets/img/395084/1.jpg
+  other_images:
+  - /assets/img/395084/2.jpg
+  - /assets/img/395084/3.jpg
+  - /assets/img/395084/4.jpg
+
+- title: Music Inc - Live At Slugs' Volume II
+  description: ''
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 800
+  sold: false
+  for_sale: true
+  label: Strata-East
+  catalog: SES-19720
+  year: 1973
+  discogs_url: https://www.discogs.com/release/1117126
+  front_image: /assets/img/1117126/1.jpg
+  other_images:
+  - /assets/img/1117126/2.jpg
+  - /assets/img/1117126/3.jpg
+  - /assets/img/1117126/4.jpg
+
 - title: René McLean Sextet - Watch Out
   description: 1st press '75 stereo. Very clean copy with shiny vinyl. Cover has very small corner bump right top and bottom. Some light seam wear.
   condition_vinyl: NM
   condition_cover: VG+
   price: 800
   sold: false
-  for_sale: false
+  for_sale: true
   label: SteepleChase
   catalog: SCS-1037
   year: 1975
@@ -1479,6 +1250,796 @@
 #   - /assets/img/glass_bead_games/4.jpg
 #   - /assets/img/glass_bead_games/5.jpg
 
+- title: Charles Mingus, Thad Jones - Jazz Collaborations, Vol. I
+  description: Actually a really nice player and presentable copy. No splits, but some marks from tape residue around seams.
+  condition_vinyl: VG
+  condition_cover: G+
+  price: 800
+  sold: false
+  for_sale: true
+  label: Debut Records
+  catalog: DLP-17
+  year: 1955
+  discogs_url: https://www.discogs.com/release/28164748
+  front_image: /assets/img/28164748/1.jpg
+  other_images:
+  - /assets/img/28164748/2.jpg
+  - /assets/img/28164748/3.jpg
+  - /assets/img/28164748/4.jpg
+  - /assets/img/28164748/5.jpg
+
+- title: Billy Harper - Soran-Bushi, B.H.
+  description:
+  condition_vinyl: NM
+  condition_cover: NM
+  price: 750
+  sold: false
+  for_sale: true
+  label: Denon
+  catalog: YX-7522-ND
+  year: 1978
+  discogs_url: https://www.discogs.com/release/4590406
+  front_image: /assets/img/4590406/1.jpg
+  other_images:
+  - /assets/img/4590406/2.jpg
+  - /assets/img/4590406/3.jpg
+  - /assets/img/4590406/4.jpg
+  - /assets/img/4590406/5.jpg
+  - /assets/img/4590406/6.jpg
+  - /assets/img/4590406/7.jpg
+  - /assets/img/4590406/8.jpg
+
+- title: Eric Dolphy - In Europe, Vol. 2
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 750
+  sold: false
+  for_sale: true
+  label: Prestige
+  catalog: PR 7350
+  year: 1965
+  discogs_url: https://www.discogs.com/release/3400211
+  front_image: /assets/img/3400211/1.jpg
+  other_images:
+  - /assets/img/3400211/2.jpg
+  - /assets/img/3400211/3.jpg
+  - /assets/img/3400211/4.jpg
+  - /assets/img/3400211/5.jpg
+  - /assets/img/3400211/6.jpg
+
+- title: Milt Jackson & John Coltrane - Bags & Trane
+  description: MGM custom pressing '61 stereo. Very clean copy overall with original inner sleeve.
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 750
+  sold: false
+  for_sale: true
+  label: Atlantic
+  catalog: SD 1368
+  year: 1961
+  discogs_url: https://www.discogs.com/release/20724349
+  front_image: /assets/img/20724349/1.jpg
+  other_images:
+  - /assets/img/20724349/2.jpg
+  - /assets/img/20724349/3.jpg
+  - /assets/img/20724349/4.jpg
+  - /assets/img/20724349/5.jpg
+  - /assets/img/20724349/6.jpg
+
+- title: Chick Corea - Tones For Joan's Bones
+  description: ''
+  condition_vinyl: EX
+  condition_cover: NM
+  price: 750
+  sold: false
+  for_sale: true
+  label: Vortex Records (2)
+  catalog: '2004'
+  year: 1968
+  discogs_url: https://www.discogs.com/release/5417384
+  front_image: /assets/img/5417384/1.jpg
+  other_images:
+  - /assets/img/5417384/2.jpg
+  - /assets/img/5417384/3.jpg
+  - /assets/img/5417384/4.jpg
+
+- title: Sonny Rollins – East Broadway Run Down
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 700
+  sold: false
+  for_sale: true
+  label: Impulse!
+  catalog: A-9121
+  year: 1960
+  discogs_url: https://www.discogs.com/release/5254982
+  front_image: /assets/img/5254982/1.jpg
+  other_images:
+  - /assets/img/5254982/2.jpg
+  - /assets/img/5254982/3.jpg
+  - /assets/img/5254982/4.jpg
+  - /assets/img/5254982/5.jpg
+  - /assets/img/5254982/6.jpg
+  - /assets/img/5254982/7.jpg
+
+- title: Eje Thelin Quintet* – Jazz Jamboree 62 Vol. 2
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 700
+  sold: false
+  for_sale: true
+  label: Polskie Nagrania Muza
+  catalog: L 0395
+  year: 1962
+  discogs_url: https://www.discogs.com/release/5190374
+  front_image: /assets/img/5190374/1.jpg
+  other_images:
+  - /assets/img/5190374/2.jpg
+  - /assets/img/5190374/3.jpg
+  - /assets/img/5190374/4.jpg
+  - /assets/img/5190374/5.jpg
+
+- title: Phil Woods/Gene Quill Quintet – Phil And Quill
+  description: VG+ vinyl except track 1 side A that has two scuffs that ticks.
+  condition_vinyl: VG(+)
+  condition_cover: VG+
+  price: 700
+  sold: false
+  for_sale: true
+  label: Esquire
+  catalog: 32-050
+  year: 1957
+  discogs_url: https://www.discogs.com/release/7096897
+  front_image: /assets/img/7096897/1.jpg
+  other_images:
+  - /assets/img/7096897/2.jpg
+  - /assets/img/7096897/3.jpg
+  - /assets/img/7096897/4.jpg
+  - /assets/img/7096897/5.jpg
+
+- title: Music Inc - Live At The Loosdrecht Jazz Festival
+  description: 1st press '73 stereo.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 700
+  sold: false
+  for_sale: true
+  label: Strata-East
+  catalog: SES-19740/1
+  year: 1973
+  discogs_url: https://www.discogs.com/release/1476947
+  front_image: /assets/img/1476947/1.jpg
+  other_images:
+  - /assets/img/1476947/2.jpg
+  - /assets/img/1476947/3.jpg
+  - /assets/img/1476947/4.jpg
+  - /assets/img/1476947/5.jpg
+  - /assets/img/1476947/6.jpg
+  - /assets/img/1476947/7.jpg
+  - /assets/img/1476947/8.jpg
+
+- title: Freddie Redd Quintet - Shades Of Redd
+  description:
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 650
+  sold: false
+  for_sale: true
+  label: Classic Records, Blue Note
+  catalog: BN 4045-MONO-200G, BLP 4045
+  year: 2005
+  discogs_url: https://www.discogs.com/release/3097177
+  front_image: /assets/img/3097177/1.jpg
+  other_images:
+  - /assets/img/3097177/2.jpg
+
+- title: Billy Harper Quintet - Love On The Sudan
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 650
+  sold: false
+  for_sale: true
+  label: Denon Jazz
+  catalog: YX-7568-ND
+  year: 1977
+  discogs_url: https://www.discogs.com/release/2330903
+  front_image: /assets/img/2330903/1.jpg
+  other_images:
+  - /assets/img/2330903/2.jpg
+  - /assets/img/2330903/3.jpg
+  - /assets/img/2330903/4.jpg
+  - /assets/img/2330903/5.jpg
+  - /assets/img/2330903/6.jpg
+  - /assets/img/2330903/7.jpg
+  - /assets/img/2330903/8.jpg
+
+- title: Ornette Coleman - The Shape Of Jazz To Come
+  description:
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 600
+  sold: false
+  for_sale: true
+  label: Atlantic
+  catalog: '1317'
+  year:
+  discogs_url: https://www.discogs.com/release/5963584
+  front_image: /assets/img/5963584/1.jpg
+  other_images:
+  - /assets/img/5963584/2.jpg
+  - /assets/img/5963584/3.jpg
+  - /assets/img/5963584/4.jpg
+  - /assets/img/5963584/5.jpg
+
+- title: Eric Dolphy with The Oliver Nelson Sextet - Screamin' The Blues
+  description: UK '67. Strong VG+ vinyl. Few hairlines.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 600
+  sold: false
+  for_sale: true
+  label: Xtra
+  catalog: XTRA 5039
+  year: 1967
+  discogs_url: https://www.discogs.com/release/3786882
+  front_image: /assets/img/3786882/1.jpg
+  other_images:
+  - /assets/img/3786882/2.jpg
+  - /assets/img/3786882/3.jpg
+  - /assets/img/3786882/4.jpg
+  - /assets/img/3786882/5.jpg
+
+- title: Music Inc - Live At Slugs' Volume 1
+  description: 1st press '72. Amazing copy overall, no special remarks.
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 600
+  sold: false
+  for_sale: true
+  label: Strata-East
+  catalog: SES-1972
+  year: 1972
+  discogs_url: https://www.discogs.com/release/1397557
+  front_image: /assets/img/1397557/1.jpg
+  other_images:
+  - /assets/img/1397557/2.jpg
+  - /assets/img/1397557/3.jpg
+  - /assets/img/1397557/4.jpg
+  - /assets/img/1397557/5.jpg
+
+- title: Dexter Gordon - Dexter Blows Hot And Cool
+  description: Early 60s re-issue of this rare gem. Vinyl has lots of hairlines, but sounding quite good. Cover has a really nice front, but marks from tape removal on back.
+  condition_vinyl: VG
+  condition_cover: VG
+  price: 600
+  sold: false
+  for_sale: true
+  label: Dootone Records, Authentic Records (5)
+  catalog: DL-207, AUL-207
+  year: 1960
+  discogs_url: https://www.discogs.com/release/13402947
+  front_image: /assets/img/13402947/1.jpg
+  other_images:
+  - /assets/img/13402947/2.jpg
+  - /assets/img/13402947/3.jpg
+  - /assets/img/13402947/4.jpg
+  - /assets/img/13402947/5.jpg
+
+- title: Herbie Hancock - The Prisoner
+  description: ''
+  condition_vinyl: EX
+  condition_cover: VG
+  price: 600
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: BST 84321
+  year: 1970
+  discogs_url: https://www.discogs.com/release/8948441
+  front_image: /assets/img/8948441/1.jpg
+  other_images:
+  - /assets/img/8948441/2.jpg
+  - /assets/img/8948441/3.jpg
+  - /assets/img/8948441/4.jpg
+
+- title: Bobby Hutcherson - The Kicker
+  description:
+  condition_vinyl: NM
+  condition_cover: NM
+  price: 500
+  sold: false
+  for_sale: true
+  label: Blue Note, Blue Note, Blue Note, Blue Note
+  catalog: B0031654-01, BST 21437, ST-21437, 21437
+  year: 2020
+  discogs_url: https://www.discogs.com/release/15797945
+  front_image: /assets/img/15797945/1.jpg
+  other_images:
+  - /assets/img/15797945/2.jpg
+
+- title: Chick Corea - Now He Sings, Now He Sobs
+  description:
+  condition_vinyl: EX
+  condition_cover: VG+
+  price: 500
+  sold: false
+  for_sale: true
+  label: Solid State Records
+  catalog: SS18039
+  year: 1968
+  discogs_url: https://www.discogs.com/release/12133853
+  front_image: /assets/img/12133853/1.jpg
+  other_images:
+  - /assets/img/12133853/2.jpg
+  - /assets/img/12133853/3.jpg
+  - /assets/img/12133853/4.jpg
+  - /assets/img/12133853/5.jpg
+  - /assets/img/12133853/6.jpg
+  - /assets/img/12133853/7.jpg
+
+- title: The Prestige All Stars - All Night Long
+  description: 1st pressing '57 mono. Vinyl plays great (VG+ on both sides), but looks horrible on side A (some nasty surface marks, but not deep since the sound is good). No skips. Some flaking on spine and seams, and lamination peel on mouth, but nice cover overall.
+  condition_vinyl: VG
+  condition_cover: VG
+  price: 500
+  sold: false
+  for_sale: true
+  label: Prestige, Prestige
+  catalog: LP 7073, PRLP 7073
+  year: 1957
+  discogs_url: https://www.discogs.com/release/1603958
+  front_image: /assets/img/1603958/1.jpg
+  other_images:
+  - /assets/img/1603958/2.jpg
+  - /assets/img/1603958/3.jpg
+  - /assets/img/1603958/4.jpg
+  - /assets/img/1603958/5.jpg
+
+- title: Don Ellis - New Ideas
+  description:
+  condition_vinyl: VG
+  condition_cover: VG+
+  price: 450
+  sold: false
+  for_sale: true
+  label: New Jazz, New Jazz
+  catalog: NJ 8257, NJLP 8257
+  year: 1961
+  discogs_url: https://www.discogs.com/release/3592429
+  front_image: /assets/img/3592429/1.jpg
+  other_images:
+  - /assets/img/3592429/2.jpg
+
+- title: Curtis Fuller Quintet – Blues-ette
+  description: French reissue in mono. Fantastic sounding!
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 400
+  sold: false
+  for_sale: true
+  label: Savoy-Musidisc
+  catalog: SA 6022
+  year: 1965 # 1965-1967
+  discogs_url: https://www.discogs.com/release/5519793
+  front_image: /assets/img/5519793/1.jpg
+  other_images:
+  - /assets/img/5519793/2.jpg
+  - /assets/img/5519793/3.jpg
+  - /assets/img/5519793/4.jpg
+  - /assets/img/5519793/5.jpg
+
+- title: The Jazztet - At Birdhouse
+  description: 1st press '61 mono promo. Deep groove and white label. Strong VG+ vinyl, just greyish marks from paper inner sleeve.
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 400
+  sold: false
+  for_sale: true
+  label: Argo (6), Argo (6), Argo (6)
+  catalog: DJLP-688, LP 688, LP-688
+  year: 1961
+  discogs_url: https://www.discogs.com/release/6829198
+  front_image: /assets/img/6829198/1.jpg
+  other_images:
+  - /assets/img/6829198/2.jpg
+  - /assets/img/6829198/3.jpg
+  - /assets/img/6829198/4.jpg
+
+- title: Bobby Hutcherson - Total Eclipse
+  description: ''
+  condition_vinyl: VG+
+  condition_cover: VG
+  price: 400
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: BST 84291
+  year: 1968
+  discogs_url: https://www.discogs.com/release/15341000
+  front_image: /assets/img/15341000/1.jpg
+  other_images:
+  - /assets/img/15341000/2.jpg
+  - /assets/img/15341000/3.jpg
+  - /assets/img/15341000/4.jpg
+
+- title: Clifford Brown And Max Roach - At Basin Street
+  description: 1st press '56 mono. Deep groove blue drummer label.
+  condition_vinyl: VG+
+  condition_cover: NM
+  price: 400
+  sold: false
+  for_sale: true
+  label: EmArcy
+  catalog: MG 36070
+  year: 1956
+  discogs_url: https://www.discogs.com/release/6487881
+  front_image: /assets/img/6487881/1.jpg
+  other_images:
+  - /assets/img/6487881/2.jpg
+  - /assets/img/6487881/3.jpg
+  - /assets/img/6487881/4.jpg
+  - /assets/img/6487881/5.jpg
+
+- title: Miles Davis - Milestones
+  description:
+  condition_vinyl: VG
+  condition_cover: VG
+  price: 350
+  sold: false
+  for_sale: true
+  label: Columbia
+  catalog: CL 1193
+  year: 1958
+  discogs_url: https://www.discogs.com/release/10772385
+  front_image: /assets/img/10772385/1.jpg
+  other_images:
+  - /assets/img/10772385/2.jpg
+
+- title: Jimmy Smith - Crazy! Baby
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 350
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 4030
+  year: 1962
+  discogs_url: https://www.discogs.com/release/23275340
+  front_image: /assets/img/23275340/1.jpg
+  other_images:
+  - /assets/img/23275340/2.jpg
+  - /assets/img/23275340/3.jpg
+  - /assets/img/23275340/4.jpg
+  - /assets/img/23275340/5.jpg
+
+- title: The Bud Powell Trio - Bouncing With Bud
+  description:
+  condition_vinyl: VG
+  condition_cover: VG
+  price: 350
+  sold: false
+  for_sale: true
+  label: Sonet
+  catalog: SLP 31
+  year: 1962
+  discogs_url: https://www.discogs.com/release/3815570
+  front_image: /assets/img/3815570/1.jpg
+  other_images:
+  - /assets/img/3815570/2.jpg
+  - /assets/img/3815570/3.jpg
+  - /assets/img/3815570/4.jpg
+
+- title: Jacques Coursil - Black Suite
+  description: ''
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 350
+  sold: false
+  for_sale: true
+  label: BYG Records, BYG Records
+  catalog: 529.349, 529 349
+  year: 1971
+  discogs_url: https://www.discogs.com/release/514220
+  front_image: /assets/img/514220/1.jpg
+  other_images:
+  - /assets/img/514220/2.jpg
+  - /assets/img/514220/3.jpg
+  - /assets/img/514220/4.jpg
+  - /assets/img/514220/5.jpg
+
+- title: Donald Byrd - Chant
+  description:
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 300
+  sold: false
+  for_sale: true
+  label: Blue Note
+  catalog: LT-991
+  year: 1979
+  discogs_url: https://www.discogs.com/release/1140179
+  front_image: /assets/img/1140179/1.jpg
+  other_images:
+  - /assets/img/1140179/2.jpg
+
+- title: Archie Shepp - Life At The Donaueschingen Music Festival
+  description: Original stereo from '67. Nice cover with some corner wear. Vinyl have lots of hairlines, but maybe higher end VG.
+  condition_vinyl: VG
+  condition_cover: VG+
+  price: 300
+  sold: false
+  for_sale: true
+  label: SABA
+  catalog: SB 15 148 ST
+  year: 1967
+  discogs_url: https://www.discogs.com/release/23527211
+  front_image: /assets/img/23527211/1.jpg
+  other_images:
+  - /assets/img/23527211/2.jpg
+  - /assets/img/23527211/3.jpg
+  - /assets/img/23527211/4.jpg
+
+- title: Albert Mangelsdorff Quintet - One Tension
+  description: First press '65 mono. Underrated album I think. Great condition vinyl and cover. Cover has some bend upper right.
+  condition_vinyl: EX
+  condition_cover: VG+
+  price: 300
+  sold: false
+  for_sale: true
+  label: Amiga
+  catalog: 8 50 038
+  year: 1965
+  discogs_url: https://www.discogs.com/release/568156
+  front_image: /assets/img/568156/1.jpg
+  other_images:
+  - /assets/img/568156/2.jpg
+  - /assets/img/568156/3.jpg
+  - /assets/img/568156/4.jpg
+
+- title: Edvard Grieg, Øivin Fjeldstad, London Symphony Orchestra - Peer Gynt (Incidental Music To Ibsen's Play)
+  description:
+  condition_vinyl: VG
+  condition_cover: G+
+  price: 250
+  sold: false
+  for_sale: true
+  label: Decca
+  catalog: SXL 2012
+  year: 1959
+  discogs_url: https://www.discogs.com/release/4045676
+  front_image: /assets/img/4045676/1.jpg
+  other_images:
+  - /assets/img/4045676/2.jpg
+  - /assets/img/4045676/3.jpg
+  - /assets/img/4045676/4.jpg
+
+- title: Erik Andresen Quartet - Cointreau
+  description: ''
+  condition_vinyl: M
+  condition_cover: M
+  price: 200
+  sold: false
+  for_sale: true
+  label: Jazzaggression Records
+  catalog: JA1014SJU
+  year: 2018
+  discogs_url: https://www.discogs.com/release/12748950
+  front_image: /assets/img/12748950/1.jpg
+  other_images:
+  - /assets/img/12748950/2.jpg
+  - /assets/img/12748950/3.jpg
+  - /assets/img/12748950/4.jpg
+  - /assets/img/12748950/5.jpg
+
+# - title: Erik Andresen Quartet - GIP
+#   description: ''
+#   condition_vinyl: M
+#   condition_cover: M
+#   price: 199
+#   sold: false
+#   for_sale: true
+#   label: Jazzaggression Records
+#   catalog: JALP714
+#   year: 2018
+#   discogs_url: https://www.discogs.com/release/12748933
+#   front_image: /assets/img/9447646/1.jpg
+#   other_images:
+#   - /assets/img/9447646/2.jpg
+#   - /assets/img/9447646/3.jpg
+#   - /assets/img/9447646/4.jpg
+#   - /assets/img/9447646/5.jpg
+
+- title: Sonny Rollins - Brass / Trio
+  description: Re-issue '62 US mono. Great shape both cover and vinyl, would say strong VG+ vinyl. "A.J." written with marker on back cover. Just some glue residue on back of cover.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 200
+  sold: false
+  for_sale: true
+  label: Verve Records
+  catalog: V-8430
+  year: 1962
+  discogs_url: https://www.discogs.com/release/3012255
+  front_image: /assets/img/3012255/1.jpg
+  other_images:
+  - /assets/img/3012255/2.jpg
+  - /assets/img/3012255/3.jpg
+  - /assets/img/3012255/4.jpg
+
+- title: Shelly Manne - 2-3-4
+  description: ''
+  condition_vinyl: VG
+  condition_cover: VG
+  price: 200
+  sold: false
+  for_sale: true
+  label: Impulse!
+  catalog: A-20
+  year: 1962
+  discogs_url: https://www.discogs.com/release/735373
+  front_image: /assets/img/735373/1.jpg
+  other_images:
+  - /assets/img/735373/2.jpg
+  - /assets/img/735373/3.jpg
+  - /assets/img/735373/4.jpg
+  - /assets/img/735373/5.jpg
+
+- title: Howard McGhee – Howard McGhee Et Milt Jackson
+  description:
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 150
+  sold: false
+  for_sale: true
+  label: Savoy-Musidisc
+  catalog: SA 6017
+  year: 1965 # 1965-1967
+  discogs_url: https://www.discogs.com/release/2760338
+  front_image: /assets/img/2760338/1.jpg
+  other_images:
+  - /assets/img/2760338/2.jpg
+  - /assets/img/2760338/3.jpg
+  - /assets/img/2760338/4.jpg
+  - /assets/img/2760338/5.jpg
+
+- title: John Jenkins (2) / Clifford Jordan / Bobby Timmons - Jenkins, Jordan And Timmons
+  description: 1st press '60 mono. Wide deep groove with abbey small ring on side B. Plays EX mostly, with original wax inner sleeve. Old german price sticker on front that I haven't removed because it looks cool (says DM 9.80). Cover has little bit corner wear.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 8500
+  sold: true
+  for_sale: true
+  label: New Jazz
+  catalog: NJLP 8232
+  year: 1960
+  discogs_url: https://www.discogs.com/release/4656163
+  front_image: /assets/img/4656163/1.jpg
+  other_images:
+  - /assets/img/4656163/2.jpg
+  - /assets/img/4656163/3.jpg
+  - /assets/img/4656163/4.jpg
+  - /assets/img/4656163/5.jpg
+
+- title: Freddie Hubbard - Goin' Up
+  description: 1st press '61 mono. Very clean EX vinyl with P/"Ear" and RVG in dead-wax. Cover is very nice, just some brown spots on back and start of split middle bottom seam (almost not visible).
+  condition_vinyl: EX
+  condition_cover: VG+
+  price: 7000
+  sold: true
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 4056
+  year: 1961
+  discogs_url: https://www.discogs.com/release/3395209
+  front_image: /assets/img/3395209/1.jpg
+  other_images:
+  - /assets/img/3395209/2.jpg
+  - /assets/img/3395209/3.jpg
+  - /assets/img/3395209/4.jpg
+  - /assets/img/3395209/5.jpg
+
+- title: Jackie McLean - Swing, Swang, Swingin'
+  description: 1st press '60 mono. P/Ear and RVG in dead-wax. Deep groove both sides. Line side 1 that doesn't affect play. Vinyl plays EX throughout. Beautiful cover with original inner sleeve.
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 7000
+  sold: true
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 4024
+  year: 1960
+  discogs_url: https://www.discogs.com/release/1248488
+  front_image: /assets/img/1248488/1.jpg
+  other_images:
+  - /assets/img/1248488/2.jpg
+  - /assets/img/1248488/3.jpg
+  - /assets/img/1248488/4.jpg
+  - /assets/img/1248488/5.jpg
+
+- title: Freddie Hubbard - Hub Cap
+  description: 1st press '61 mono. P/"Ear" and RVG in dead-wax. Higher end VG+ both vinyl and cover.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 7000
+  sold: true
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 4073
+  year: 1961
+  discogs_url: https://www.discogs.com/release/3395220
+  front_image: /assets/img/3395220/1.jpg
+  other_images:
+  - /assets/img/3395220/2.jpg
+  - /assets/img/3395220/3.jpg
+  - /assets/img/3395220/4.jpg
+  - /assets/img/3395220/5.jpg
+  - /assets/img/3395220/6.jpg
+  - /assets/img/3395220/7.jpg
+
+- title: Curtis Fuller – Bone & Bari
+  description: US first pressing from '57. Only inperfection worth mentioning on this is seam repair top right with faint crease (see pictures).
+  condition_vinyl: EX
+  condition_cover: VG(+)
+  price: 6000
+  sold: true
+  for_sale: false
+  label: Blue Note
+  catalog: BLP 1572
+  year: 1957
+  discogs_url: https://www.discogs.com/release/3366212
+  front_image: /assets/img/3366212/1.jpg
+  other_images:
+  - /assets/img/3366212/2.jpg
+  - /assets/img/3366212/3.jpg
+  - /assets/img/3366212/4.jpg
+  - /assets/img/3366212/5.jpg
+  - /assets/img/3366212/6.jpg
+  - /assets/img/3366212/7.jpg
+  - /assets/img/3366212/8.jpg
+  - /assets/img/3366212/9.jpg
+  - /assets/img/3366212/10.jpg
+
+- title: Eric Dolphy - At The Five Spot, Volume 1.
+  description: 1st press '61 mono. RVG. Plays EX. Beautiful cover with just some light corner wear. Visually vinyl has some faint surface scuffs/hairlines, and greyish mark inner groove that doesn't affect play.
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 6000
+  sold: true
+  for_sale: true
+  label: Prestige, New Jazz, New Jazz
+  catalog: NJ 8260, NJLP 8260
+  year: 1961
+  discogs_url: https://www.discogs.com/release/2107807
+  front_image: /assets/img/2107807/1.jpg
+  other_images:
+  - /assets/img/2107807/2.jpg
+  - /assets/img/2107807/3.jpg
+  - /assets/img/2107807/4.jpg
+  - /assets/img/2107807/5.jpg
+
+- title: Grant Green - Idle Moments
+  description: 1st press '65 mono. VAN GELDER and P/Ear in dead-wax. Plays really nice, just some ticks at the very start of side 2. Cover looks nice on front and spine, but some seam wear top/bottom and paper tear back.
+  condition_vinyl: EX
+  condition_cover: VG(+)
+  price: 6000
+  sold: true
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 4154
+  year: 1965
+  discogs_url: https://www.discogs.com/release/3163215
+  front_image: /assets/img/3163215/1.jpg
+  other_images:
+  - /assets/img/3163215/2.jpg
+  - /assets/img/3163215/3.jpg
+  - /assets/img/3163215/4.jpg
+  - /assets/img/3163215/5.jpg
+
 - title: Thad Jones - Detroit-New York Junction
   description: 1st press '56 mono. Flat rim and framed cover. Vinyl is VG with random ticks, especially side 1, side 2 plays towards VG+. On mono cartridge probably plays really nice. Cover pretty clean with wear bottom right seam and small tear on back.
   condition_vinyl: VG
@@ -1496,7 +2057,63 @@
   - /assets/img/3366337/3.jpg
   - /assets/img/3366337/4.jpg
   - /assets/img/3366337/5.jpg
-  
+
+- title: Ike Quebec - It Might As Well Be Spring
+  description: 1st press '62 mono. P/"Ear" and VAN GELDER in dead-wax. Vinyl looks and plays EX, but last track on side 2 has a thin mark following the grooves that are bairly audible.
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 5000
+  sold: true
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 4105
+  year: 1962
+  discogs_url: https://www.discogs.com/release/2109718
+  front_image: /assets/img/2109718/1.jpg
+  other_images:
+  - /assets/img/2109718/2.jpg
+  - /assets/img/2109718/3.jpg
+  - /assets/img/2109718/4.jpg
+  - /assets/img/2109718/5.jpg
+  - /assets/img/2109718/6.jpg
+  - /assets/img/2109718/7.jpg
+
+- title: Eric Dolphy Quintet Featuring Freddie Hubbard - Outward Bound
+  description: 1st press '60 mono. RVG. Faint needle drag on track 1 and a small feelable mark on track 2 that make pops some revolutions. General hairlines, but nothing deep.
+  condition_vinyl: VG+
+  condition_cover: NM
+  price: 5000
+  sold: true
+  for_sale: true
+  label: New Jazz, New Jazz
+  catalog: 8236, NJLP 8236
+  year: 1960
+  discogs_url: https://www.discogs.com/release/2973552
+  front_image: /assets/img/2973552/1.jpg
+  other_images:
+  - /assets/img/2973552/2.jpg
+  - /assets/img/2973552/3.jpg
+  - /assets/img/2973552/4.jpg
+  - /assets/img/2973552/5.jpg
+
+- title: The Red Garland Trio With Paul Chambers (3) And Art Taylor - A Garland Of Red
+  description: 1st press '56 mono. Strong VG+ all around both cover and vinyl, really nice. Littlebit wear top spine.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 4500
+  sold: true
+  for_sale: true
+  label: Prestige
+  catalog: PRLP 7064
+  year: 1956
+  discogs_url: https://www.discogs.com/release/7273801
+  front_image: /assets/img/7273801/1.jpg
+  other_images:
+  - /assets/img/7273801/2.jpg
+  - /assets/img/7273801/3.jpg
+  - /assets/img/7273801/4.jpg
+  - /assets/img/7273801/5.jpg
+
 - title: Bobby Hutcherson - Dialogue
   description: Early press '65 mono with deep groove side 1 only. P/"Ear" and VAN GELDER in dead-wax. Strong VG+ vinyl. Clean non-laminated cover, just some light seam wear top and bottom.
   condition_vinyl: VG+
@@ -1535,58 +2152,77 @@
   - /assets/img/1102218/4.jpg
   - /assets/img/1102218/5.jpg
 
-- title: Freddie Hubbard - Goin' Up
-  description: 1st press '61 mono. Very clean EX vinyl with P/"Ear" and RVG in dead-wax. Cover is very nice, just some brown spots on back and start of split middle bottom seam (almost not visible).
-  condition_vinyl: EX
-  condition_cover: VG+
-  price: 7000
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 4056
-  year: 1961
-  discogs_url: https://www.discogs.com/release/3395209
-  front_image: /assets/img/3395209/1.jpg
-  other_images:
-  - /assets/img/3395209/2.jpg
-  - /assets/img/3395209/3.jpg
-  - /assets/img/3395209/4.jpg
-  - /assets/img/3395209/5.jpg
-
-- title: Dexter Gordon - Our Man In Paris
-  description: 2nd press '63 mono. P/Ear and vangelder in dead-wax. No deep groove. Super clean copy with original inner sleeve.
-  condition_vinyl: EX
-  condition_cover: NM
-  price: 3000
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 4146
-  year: 1963
-  discogs_url: https://www.discogs.com/release/15015675
-  front_image: /assets/img/15015675/1.jpg
-  other_images:
-  - /assets/img/15015675/2.jpg
-  - /assets/img/15015675/3.jpg
-  - /assets/img/15015675/4.jpg
-  - /assets/img/15015675/5.jpg
-
-- title: Miles Davis - Vol. 3
-  description: Original press 10" mono from '54. Great condition for age. Crease upper right and a littlebit seam wear.
+- title: Clifford Brown - Memorial Album
+  description: 1st press '56 mono compilation with Lexington ave. address on back cover and white border. P/Ear and 9M in deadwax. Vinyl is great, just visually a long hairline on side 1 that doesn't affect play. Cover has seam wear bottom.
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 2000
+  price: 4000
   sold: true
   for_sale: true
   label: Blue Note
-  catalog: BLP 5040
-  year: 1954
-  discogs_url: https://www.discogs.com/release/4462638
-  front_image: /assets/img/4462638/1.jpg
+  catalog: BLP 1526
+  year: 1956
+  discogs_url: https://www.discogs.com/release/24381488
+  front_image: /assets/img/24381488/1.jpg
   other_images:
-  - /assets/img/4462638/2.jpg
-  - /assets/img/4462638/3.jpg
-  - /assets/img/4462638/4.jpg
+  - /assets/img/24381488/2.jpg
+  - /assets/img/24381488/3.jpg
+  - /assets/img/24381488/4.jpg
+
+- title: Eric Dolphy - Out There
+  description: 1st press '61 mono. RVG. Very nice VG+ vinyl. Some spindle marks. Cover has tape marks in all four corners on back.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 4000
+  sold: true
+  for_sale: true
+  label: New Jazz, New Jazz
+  catalog: 8252, NJLP 8252
+  year: 1961
+  discogs_url: https://www.discogs.com/release/1930720
+  front_image: /assets/img/1930720/1.jpg
+  other_images:
+  - /assets/img/1930720/2.jpg
+  - /assets/img/1930720/3.jpg
+  - /assets/img/1930720/4.jpg
+  - /assets/img/1930720/5.jpg
+
+- title: Elmo Hope Quintet - Elmo Hope Quintet Volume 2
+  description: ''
+  condition_vinyl: VG(+)
+  condition_cover: VG+
+  price: 4000
+  sold: true
+  for_sale: false
+  label: Blue Note
+  catalog: BLP 5044
+  year: 1954
+  discogs_url: https://www.discogs.com/release/5627682
+  front_image: /assets/img/5627682/1.jpg
+  other_images:
+  - /assets/img/5627682/2.jpg
+  - /assets/img/5627682/3.jpg
+  - /assets/img/5627682/4.jpg
+  - /assets/img/5627682/5.jpg
+  - /assets/img/5627682/6.jpg
+
+- title: Art Blakey & The Jazz Messengers - Art Blakey And The Jazz Messengers
+  description: 1st press '58 mono. P/"Ear" and RVG in dead-wax. No R on label. Very clean cover. Vinyl has some short hairlines here and there, and faint marks probably from inner sleve.
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 4000
+  sold: true
+  for_sale: true
+  label: Blue Note, Blue Note
+  catalog: 4003, BLP 4003
+  year: 1958
+  discogs_url: https://www.discogs.com/release/757945
+  front_image: /assets/img/757945/1.jpg
+  other_images:
+  - /assets/img/757945/2.jpg
+  - /assets/img/757945/3.jpg
+  - /assets/img/757945/4.jpg
+  - /assets/img/757945/5.jpg
 
 - title: Dexter Gordon - Dexter Calling . . .
   description: 1st press '61 mono. P/"Ear" and RVG in dead-wax. Great VG+ copy overall. Some wear front cover mouth.
@@ -1608,44 +2244,6 @@
   - /assets/img/2187498/6.jpg
   - /assets/img/2187498/7.jpg
 
-- title: Ike Quebec - It Might As Well Be Spring
-  description: 1st press '62 mono. P/"Ear" and VAN GELDER in dead-wax. Vinyl looks and plays EX, but last track on side 2 has a thin mark following the grooves that are bairly audible.
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 5000
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 4105
-  year: 1962
-  discogs_url: https://www.discogs.com/release/2109718
-  front_image: /assets/img/2109718/1.jpg
-  other_images:
-  - /assets/img/2109718/2.jpg
-  - /assets/img/2109718/3.jpg
-  - /assets/img/2109718/4.jpg
-  - /assets/img/2109718/5.jpg
-  - /assets/img/2109718/6.jpg
-  - /assets/img/2109718/7.jpg
-
-- title: Thelonious Monk - Monk
-  description: Mono re-issue '58. Clean EX copy overall with RVG etching. Warhol cover. Bergenfield N.J. labels with abbey small pressing ring side B.
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 2000
-  sold: true
-  for_sale: true
-  label: Prestige
-  catalog: PRLP 7053
-  year: 1958
-  discogs_url: https://www.discogs.com/release/8765741
-  front_image: /assets/img/8765741/1.jpg
-  other_images:
-  - /assets/img/8765741/2.jpg
-  - /assets/img/8765741/3.jpg
-  - /assets/img/8765741/4.jpg
-  - /assets/img/8765741/5.jpg
-
 - title: Dexter Gordon - Go!
   description: 1st press '62 mono. VAN GELDER and P/"Ear" in dead-wax. VG+ vinyl, but plays EX. Very nice cover except a written name on back. Name written on labels.
   condition_vinyl: VG+
@@ -1666,95 +2264,99 @@
   - /assets/img/3380665/6.jpg
   - /assets/img/3380665/7.jpg
 
-- title: Jackie McLean - Swing, Swang, Swingin'
-  description: 1st press '60 mono. P/Ear and RVG in dead-wax. Deep groove both sides. Line side 1 that doesn't affect play. Vinyl plays EX throughout. Beautiful cover with original inner sleeve.
+- title: Jackie McLean - Let Freedom Ring
+  description: 1st press '63 mono. P/"Ear" and VAN GELDER in dead-wax. Very clean higher end VG+ vinyl and EX cover. Small neat writing on back.
   condition_vinyl: VG+
   condition_cover: EX
-  price: 7000
+  price: 3500
   sold: true
   for_sale: true
   label: Blue Note
-  catalog: BLP 4024
-  year: 1960
-  discogs_url: https://www.discogs.com/release/1248488
-  front_image: /assets/img/1248488/1.jpg
+  catalog: BLP 4106
+  year: 1963
+  discogs_url: https://www.discogs.com/release/3376711
+  front_image: /assets/img/3376711/1.jpg
   other_images:
-  - /assets/img/1248488/2.jpg
-  - /assets/img/1248488/3.jpg
-  - /assets/img/1248488/4.jpg
-  - /assets/img/1248488/5.jpg
+  - /assets/img/3376711/2.jpg
+  - /assets/img/3376711/3.jpg
+  - /assets/img/3376711/4.jpg
+  - /assets/img/3376711/5.jpg
+  - /assets/img/3376711/6.jpg
+  - /assets/img/3376711/7.jpg
 
-- title: Elvin Jones - Dear John C.
-  description: 1st press '65 mono. Amazing copy with original inner sleeve.
-  condition_vinyl: EX
-  condition_cover: NM
-  price: 1750
-  sold: true
-  for_sale: true
-  label: Impulse!
-  catalog: A-88
-  year: 1965
-  discogs_url: https://www.discogs.com/release/11798885
-  front_image: /assets/img/11798885/1.jpg
-  other_images:
-  - /assets/img/11798885/2.jpg
-  - /assets/img/11798885/3.jpg
-  - /assets/img/11798885/4.jpg
-  - /assets/img/11798885/5.jpg
-  - /assets/img/11798885/6.jpg
-
-- title: Donald Byrd - Fuego
-  description: 1st press '60 stereo. P/Ear and RVG in dead-wax. Deep grooves. Strong VG+ vinyl with no special remarks.
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 2250
-  sold: true
-  for_sale: true
-  label: Blue Note, Blue Note
-  catalog: 84026, BST 84026
-  year: 1960
-  discogs_url: https://www.discogs.com/release/464697
-  front_image: /assets/img/464697/1.jpg
-  other_images:
-  - /assets/img/464697/2.jpg
-  - /assets/img/464697/3.jpg
-  - /assets/img/464697/4.jpg
-  - /assets/img/464697/5.jpg
-
-- title: Sonny Rollins - Plus 4
-  description: Second edition '56 mono. Hand etched RVG in dead-wax. Small abbey pressing ring. 447 West 50th on back cover. Some corner wear, and a littlebit flaking on spine.
+- title: Jackie McLean - Destination... Out!
+  description: 1st press '64 mono. P/"Ear" and VAN GELDER in dead-wax. Lower end VG+ copy. Some ticking on vinyl here and there (maybe perfect on a mono cartridge?), and cover has some seam wear and a small split middle bottom. Spine is nice.
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 2000
+  price: 3500
   sold: true
   for_sale: true
-  label: Prestige
-  catalog: PRLP 7038
-  year: 1956
-  discogs_url: https://www.discogs.com/release/24184658
-  front_image: /assets/img/24184658/1.jpg
+  label: Blue Note
+  catalog: BLP 4165
+  year: 1964
+  discogs_url: https://www.discogs.com/release/1189824
+  front_image: /assets/img/1189824/1.jpg
   other_images:
-  - /assets/img/24184658/2.jpg
-  - /assets/img/24184658/3.jpg
-  - /assets/img/24184658/4.jpg
+  - /assets/img/1189824/2.jpg
+  - /assets/img/1189824/3.jpg
+  - /assets/img/1189824/4.jpg
+  - /assets/img/1189824/5.jpg
+  - /assets/img/1189824/6.jpg
+  - /assets/img/1189824/7.jpg
 
-- title: Miles Davis All Stars - Walkin'
-  description: 1st press '57 mono. Nice vinyl, but there are some very tiny pressing bubbles here and there. Immaculate cover.
-  condition_vinyl: VG+
-  condition_cover: NM
-  price: 2500
+- title: Dexter Gordon - Gettin' Around
+  description: 1st press '66 mono. VAN GELDER in dead-wax. Close to near mint vinyl, amazing sounding. Clean cover.
+  condition_vinyl: EX
+  condition_cover: VG+
+  price: 3500
   sold: true
   for_sale: true
-  label: Prestige
-  catalog: PRLP 7076
-  year: 1957
-  discogs_url: https://www.discogs.com/release/17719096
-  front_image: /assets/img/17719096/1.jpg
+  label: Blue Note
+  catalog: BLP 4204
+  year: 1966
+  discogs_url: https://www.discogs.com/release/3380709
+  front_image: /assets/img/3380709/1.jpg
   other_images:
-  - /assets/img/17719096/2.jpg
-  - /assets/img/17719096/3.jpg
-  - /assets/img/17719096/4.jpg
-  - /assets/img/17719096/5.jpg
+  - /assets/img/3380709/2.jpg
+  - /assets/img/3380709/3.jpg
+  - /assets/img/3380709/4.jpg
+  - /assets/img/3380709/5.jpg
+
+- title: Booker Little - Out Front
+  description: 1st press '61 mono. EX vinyl, plays amazing. Cover is very nice, but starting to split spine (not significant), and some small pen writing top left back.
+  condition_vinyl: EX
+  condition_cover: VG+
+  price: 3500
+  sold: true
+  for_sale: true
+  label: Candid
+  catalog: CJM 8027
+  year: 1961
+  discogs_url: https://www.discogs.com/release/4451013
+  front_image: /assets/img/4451013/1.jpg
+  other_images:
+  - /assets/img/4451013/2.jpg
+  - /assets/img/4451013/3.jpg
+  - /assets/img/4451013/4.jpg
+  - /assets/img/4451013/5.jpg
+
+- title: Dexter Gordon - Our Man In Paris
+  description: 2nd press '63 mono. P/Ear and vangelder in dead-wax. No deep groove. Super clean copy with original inner sleeve.
+  condition_vinyl: EX
+  condition_cover: NM
+  price: 3000
+  sold: true
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 4146
+  year: 1963
+  discogs_url: https://www.discogs.com/release/15015675
+  front_image: /assets/img/15015675/1.jpg
+  other_images:
+  - /assets/img/15015675/2.jpg
+  - /assets/img/15015675/3.jpg
+  - /assets/img/15015675/4.jpg
+  - /assets/img/15015675/5.jpg
 
 - title: Miles Davis featuring Sonny Rollins - Dig
   description: 1st press '56 mono. Well kept copy with clean vinyl. Some seam and corner wear, but still in good shape.
@@ -1791,94 +2393,6 @@
   - /assets/img/6229419/4.jpg
   - /assets/img/6229419/5.jpg
 
-- title: Miles Davis and Milt Jackson - Quintet / Sextet
-  description: 1st press '56 mono compilation. RVG. Vinyl has lots of very thin hairlines (still VG+), but nothing deep that makes pops or skips. Plays great. Cover near EX, but littlebit wear top left.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 2000
-  sold: true
-  for_sale: true
-  label: Prestige
-  catalog: PRLP 7034
-  year: 1956
-  discogs_url: https://www.discogs.com/release/1966614
-  front_image: /assets/img/1966614/1.jpg
-  other_images:
-  - /assets/img/1966614/2.jpg
-  - /assets/img/1966614/3.jpg
-  - /assets/img/1966614/4.jpg
- 
-- title: Clifford Brown - Memorial Album
-  description: 1st press '56 mono compilation with Lexington ave. address on back cover and white border. P/Ear and 9M in deadwax. Vinyl is great, just visually a long hairline on side 1 that doesn't affect play. Cover has seam wear bottom.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 4000
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 1526
-  year: 1956
-  discogs_url: https://www.discogs.com/release/24381488
-  front_image: /assets/img/24381488/1.jpg
-  other_images:
-  - /assets/img/24381488/2.jpg
-  - /assets/img/24381488/3.jpg
-  - /assets/img/24381488/4.jpg
-
-- title: Eric Dolphy Quintet Featuring Freddie Hubbard - Outward Bound
-  description: 1st press '60 mono. RVG. Faint needle drag on track 1 and a small feelable mark on track 2 that make pops some revolutions. General hairlines, but nothing deep.
-  condition_vinyl: VG+
-  condition_cover: NM
-  price: 5000
-  sold: true
-  for_sale: true
-  label: New Jazz, New Jazz
-  catalog: 8236, NJLP 8236
-  year: 1960
-  discogs_url: https://www.discogs.com/release/2973552
-  front_image: /assets/img/2973552/1.jpg
-  other_images:
-  - /assets/img/2973552/2.jpg
-  - /assets/img/2973552/3.jpg
-  - /assets/img/2973552/4.jpg
-  - /assets/img/2973552/5.jpg
-
-- title: Eric Dolphy - Out There
-  description: 1st press '61 mono. RVG. Very nice VG+ vinyl. Some spindle marks. Cover has tape marks in all four corners on back.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 4000
-  sold: true
-  for_sale: true
-  label: New Jazz, New Jazz
-  catalog: 8252, NJLP 8252
-  year: 1961
-  discogs_url: https://www.discogs.com/release/1930720
-  front_image: /assets/img/1930720/1.jpg
-  other_images:
-  - /assets/img/1930720/2.jpg
-  - /assets/img/1930720/3.jpg
-  - /assets/img/1930720/4.jpg
-  - /assets/img/1930720/5.jpg
-
-- title: Eric Dolphy - At The Five Spot, Volume 1.
-  description: 1st press '61 mono. RVG. Plays EX. Beautiful cover with just some light corner wear. Visually vinyl has some faint surface scuffs/hairlines, and greyish mark inner groove that doesn't affect play.
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 6000
-  sold: true
-  for_sale: true
-  label: Prestige, New Jazz, New Jazz
-  catalog: NJ 8260, NJLP 8260
-  year: 1961
-  discogs_url: https://www.discogs.com/release/2107807
-  front_image: /assets/img/2107807/1.jpg
-  other_images:
-  - /assets/img/2107807/2.jpg
-  - /assets/img/2107807/3.jpg
-  - /assets/img/2107807/4.jpg
-  - /assets/img/2107807/5.jpg
-
 - title: Eric Dolphy - At The Five Spot Volume 2
   description: 1st press '63 mono. RVG. Really clean copy.
   condition_vinyl: EX
@@ -1899,57 +2413,23 @@
   - /assets/img/4229856/6.jpg
   - /assets/img/4229856/7.jpg
 
-- title: 'The Oliver Nelson Sextet Featuring: Eric Dolphy / Richard Williams - Screamin'' The Blues'
-  description: 1st press '61. RVG. Deep groove, inner abbey pressing ring. Faint paper wear on vinyl. Some brown spots back cover and store sticker.
+- title: Miles Davis All Stars - Walkin'
+  description: 1st press '57 mono. Nice vinyl, but there are some very tiny pressing bubbles here and there. Immaculate cover.
   condition_vinyl: VG+
-  condition_cover: VG+
-  price: 1500
-  sold: false
-  for_sale: false
-  label: New Jazz, New Jazz
-  catalog: 8243, NJLP 8243
-  year: 1961
-  discogs_url: https://www.discogs.com/release/4828163
-  front_image: /assets/img/4828163/1.jpg
-  other_images:
-  - /assets/img/4828163/2.jpg
-  - /assets/img/4828163/3.jpg
-  - /assets/img/4828163/4.jpg
-  - /assets/img/4828163/5.jpg
-
-- title: Billy Harper - Capra Black
-  description: 1st press. Vinyl has faint grey pattern that doesn't affect audio. Cover has some seam wear on top.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 1250
+  condition_cover: NM
+  price: 2500
   sold: true
   for_sale: true
-  label: Strata-East
-  catalog: SES-19739
-  year: 1973
-  discogs_url: https://www.discogs.com/release/16262744
-  front_image: /assets/img/16262744/1.jpg
+  label: Prestige
+  catalog: PRLP 7076
+  year: 1957
+  discogs_url: https://www.discogs.com/release/17719096
+  front_image: /assets/img/17719096/1.jpg
   other_images:
-  - /assets/img/16262744/2.jpg
-  - /assets/img/16262744/3.jpg
-  - /assets/img/16262744/4.jpg
-
-- title: The Young Lions
-  description: 1st press '61 mono. Plain VG+ copy. Name on back cover.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 1000
-  sold: true
-  for_sale: true
-  label: Vee Jay Records
-  catalog: LP 3013
-  year: 1961
-  discogs_url: https://www.discogs.com/release/4257250
-  front_image: /assets/img/4257250/1.jpg
-  other_images:
-  - /assets/img/4257250/2.jpg
-  - /assets/img/4257250/3.jpg
-  - /assets/img/4257250/4.jpg
+  - /assets/img/17719096/2.jpg
+  - /assets/img/17719096/3.jpg
+  - /assets/img/17719096/4.jpg
+  - /assets/img/17719096/5.jpg
 
 - title: Steve Lacy - The Straight Horn Of Steve Lacy
   description: 1st press '62 mono. Clean vinyl. Sticker removal label side 1.
@@ -1969,6 +2449,329 @@
   - /assets/img/6465828/4.jpg
   - /assets/img/6465828/5.jpg
 
+- title: Art Farmer / Donald Byrd - 2 Trumpets
+  description: 1st press '56 mono. Abbey small pressing ring side B. RVG hand etched. Small name stamp on back cover upper right and label side A. Cover has some wear to corners, and some flaking on spine.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 2500
+  sold: true
+  for_sale: true
+  label: Prestige
+  catalog: PRLP 7062
+  year: 1956
+  discogs_url: https://www.discogs.com/release/4976202
+  front_image: /assets/img/4976202/1.jpg
+  other_images:
+  - /assets/img/4976202/2.jpg
+  - /assets/img/4976202/3.jpg
+  - /assets/img/4976202/4.jpg
+  - /assets/img/4976202/5.jpg
+
+- title: The Miles Davis Quintet - Workin' With The Miles Davis Quintet
+  description: 1st press '59 promo mono. Small abbey pressing ring on side B. "Preview copy"-stamp on back. "Jazz"-stamp on label side A. Vinyl plays nice, but some ticks and with faint background. Marker on labels, and back cover.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 2500
+  sold: true
+  for_sale: false
+  label: Prestige
+  catalog: PRLP 7166
+  year: 1959
+  discogs_url: https://www.discogs.com/release/1966591
+  front_image: /assets/img/1966591/1.jpg
+  other_images:
+  - /assets/img/1966591/2.jpg
+  - /assets/img/1966591/3.jpg
+  - /assets/img/1966591/4.jpg
+  - /assets/img/1966591/5.jpg
+
+- title: Phil Woods Septet - Pairing Off
+  description: 1st abbey press '56 mono. Plain VG+ all-around. Some warp to cover, but not to vinyl. "Not for sale"-stamp on back cover.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 2500
+  sold: true
+  for_sale: true
+  label: Prestige
+  catalog: PRLP-7046
+  year: 1956
+  discogs_url: https://www.discogs.com/release/2747092
+  front_image: /assets/img/2747092/1.jpg
+  other_images:
+  - /assets/img/2747092/2.jpg
+  - /assets/img/2747092/3.jpg
+  - /assets/img/2747092/4.jpg
+  - /assets/img/2747092/5.jpg
+  - /assets/img/2747092/6.jpg
+
+- title: Donald Byrd - Fuego
+  description: 1st press '60 stereo. P/Ear and RVG in dead-wax. Deep grooves. Strong VG+ vinyl with no special remarks.
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 2250
+  sold: true
+  for_sale: true
+  label: Blue Note, Blue Note
+  catalog: 84026, BST 84026
+  year: 1960
+  discogs_url: https://www.discogs.com/release/464697
+  front_image: /assets/img/464697/1.jpg
+  other_images:
+  - /assets/img/464697/2.jpg
+  - /assets/img/464697/3.jpg
+  - /assets/img/464697/4.jpg
+  - /assets/img/464697/5.jpg
+
+- title: Booker Little - Booker Little
+  description: First pressing mono '60. Great condition, but split top right (can be fixed easily).
+  condition_vinyl: EX
+  condition_cover: VG+
+  price: 2250
+  sold: true
+  for_sale: true
+  label: Time Records (3)
+  catalog: '52011'
+  year: 1960
+  discogs_url: https://www.discogs.com/release/4204393
+  front_image: /assets/img/4204393/1.jpg
+  other_images:
+  - /assets/img/4204393/2.jpg
+  - /assets/img/4204393/3.jpg
+  - /assets/img/4204393/4.jpg
+  - /assets/img/4204393/5.jpg
+
+- title: Miles Davis - Vol. 3
+  description: Original press 10" mono from '54. Great condition for age. Crease upper right and a littlebit seam wear.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 2000
+  sold: true
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 5040
+  year: 1954
+  discogs_url: https://www.discogs.com/release/4462638
+  front_image: /assets/img/4462638/1.jpg
+  other_images:
+  - /assets/img/4462638/2.jpg
+  - /assets/img/4462638/3.jpg
+  - /assets/img/4462638/4.jpg
+
+- title: Thelonious Monk - Monk
+  description: Mono re-issue '58. Clean EX copy overall with RVG etching. Warhol cover. Bergenfield N.J. labels with abbey small pressing ring side B.
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 2000
+  sold: true
+  for_sale: true
+  label: Prestige
+  catalog: PRLP 7053
+  year: 1958
+  discogs_url: https://www.discogs.com/release/8765741
+  front_image: /assets/img/8765741/1.jpg
+  other_images:
+  - /assets/img/8765741/2.jpg
+  - /assets/img/8765741/3.jpg
+  - /assets/img/8765741/4.jpg
+  - /assets/img/8765741/5.jpg
+
+- title: Sonny Rollins - Plus 4
+  description: Second edition '56 mono. Hand etched RVG in dead-wax. Small abbey pressing ring. 447 West 50th on back cover. Some corner wear, and a littlebit flaking on spine.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 2000
+  sold: true
+  for_sale: true
+  label: Prestige
+  catalog: PRLP 7038
+  year: 1956
+  discogs_url: https://www.discogs.com/release/24184658
+  front_image: /assets/img/24184658/1.jpg
+  other_images:
+  - /assets/img/24184658/2.jpg
+  - /assets/img/24184658/3.jpg
+  - /assets/img/24184658/4.jpg
+
+- title: Miles Davis and Milt Jackson - Quintet / Sextet
+  description: 1st press '56 mono compilation. RVG. Vinyl has lots of very thin hairlines (still VG+), but nothing deep that makes pops or skips. Plays great. Cover near EX, but littlebit wear top left.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 2000
+  sold: true
+  for_sale: true
+  label: Prestige
+  catalog: PRLP 7034
+  year: 1956
+  discogs_url: https://www.discogs.com/release/1966614
+  front_image: /assets/img/1966614/1.jpg
+  other_images:
+  - /assets/img/1966614/2.jpg
+  - /assets/img/1966614/3.jpg
+  - /assets/img/1966614/4.jpg
+
+- title: George Wallington And His Band - George Wallington Showcase
+  description: ''
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 2000
+  sold: true
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 5045
+  year: 1954
+  discogs_url: https://www.discogs.com/release/7397614
+  front_image: /assets/img/7397614/1.jpg
+  other_images:
+  - /assets/img/7397614/2.jpg
+  - /assets/img/7397614/3.jpg
+  - /assets/img/7397614/4.jpg
+  - /assets/img/7397614/5.jpg
+
+- title: The Horace Silver Quintet - Horace Silver Quintet Vol. 4
+  description: ''
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 2000
+  sold: true
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 5062
+  year: 1955
+  discogs_url: https://www.discogs.com/release/8632474
+  front_image: /assets/img/8632474/1.jpg
+  other_images:
+  - /assets/img/8632474/2.jpg
+  - /assets/img/8632474/3.jpg
+  - /assets/img/8632474/4.jpg
+  - /assets/img/8632474/5.jpg
+
+- title: The Horace Silver Quintet - The Stylings Of Silver
+  description: 1st press '57 mono. P/"Ear", RVG and 9M in dead-wax. Small split middle top and spine, but not that visible. Small name written with pen on top left back.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 2000
+  sold: true
+  for_sale: true
+  label: Blue Note, Blue Note
+  catalog: 1562, BLP 1562
+  year: 1957
+  discogs_url: https://www.discogs.com/release/8476532
+  front_image: /assets/img/8476532/1.jpg
+  other_images:
+  - /assets/img/8476532/2.jpg
+  - /assets/img/8476532/3.jpg
+  - /assets/img/8476532/4.jpg
+  - /assets/img/8476532/5.jpg
+
+- title: Clifford Jordan Quartet - Bearcat
+  description: 1st press '62 mono. Immaculate copy, just little wear bottom left corner of cover.
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 2000
+  sold: true
+  for_sale: true
+  label: Jazzland
+  catalog: JLP 69
+  year: 1962
+  discogs_url: https://www.discogs.com/release/10072263
+  front_image: /assets/img/10072263/1.jpg
+  other_images:
+  - /assets/img/10072263/2.jpg
+  - /assets/img/10072263/3.jpg
+  - /assets/img/10072263/4.jpg
+  - /assets/img/10072263/5.jpg
+
+- title: The Miles Davis Quintet - Cookin' With The Miles Davis Quintet
+  description: 1st press '57 mono. Deep groove fireworks label with no Abbey small pressing ring (i.e. first press). Vinyl plays VG+ or better, but looks VG-. Bergenfield N.J. cover variant.
+  condition_vinyl: VG(+)
+  condition_cover: EX
+  price: 2000
+  sold: true
+  for_sale: false
+  label: Prestige, Prestige
+  catalog: 7094, PRLP 7094
+  year: 1957
+  discogs_url: https://www.discogs.com/release/1599431
+  front_image: /assets/img/1599431/1.jpg
+  other_images:
+  - /assets/img/1599431/2.jpg
+  - /assets/img/1599431/3.jpg
+  - /assets/img/1599431/4.jpg
+  - /assets/img/1599431/5.jpg
+
+- title: Yusef Lateef / A.K. Salim - Stable Mates
+  description: 1st press '57 mono. As clean as it gets.
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 2000
+  sold: true
+  for_sale: true
+  label: Savoy Records, Savoy Records
+  catalog: MG 1211J, MG-12115
+  year: 1957
+  discogs_url: https://www.discogs.com/release/4987613
+  front_image: /assets/img/4987613/1.jpg
+  other_images:
+  - /assets/img/4987613/2.jpg
+  - /assets/img/4987613/3.jpg
+  - /assets/img/4987613/4.jpg
+  - /assets/img/4987613/5.jpg
+
+# - title: Howard McGhee - Milt Jackson - Howard McGhee Et Milt Jackson
+#   description: ''
+#   condition_vinyl: VG+
+#   condition_cover: VG+
+#   price: 199
+#   sold: false
+#   for_sale: true
+#   label: Savoy-Musidisc, Savoy-Musidisc, Savoy-Musidisc
+#   catalog: SA 6017, 30 SA 6017, 6017
+#   year: 0
+#   discogs_url: https://www.discogs.com/release/2760338
+#   front_image: /assets/img/howard_mcghee_et_milt_jackson/1.jpg
+#   other_images:
+#   - /assets/img/howard_mcghee_et_milt_jackson/2.jpg
+#   - /assets/img/howard_mcghee_et_milt_jackson/3.jpg
+#   - /assets/img/howard_mcghee_et_milt_jackson/4.jpg
+#   - /assets/img/howard_mcghee_et_milt_jackson/5.jpg
+
+# - title: Curtis Fuller's Quintet - Blues-ette
+#   description: ''
+#   condition_vinyl: VG+
+#   condition_cover: VG+
+#   price: 199
+#   sold: false
+#   for_sale: true
+#   label: Savoy-Musidisc, Savoy-Musidisc, Savoy-Musidisc
+#   catalog: SA 6022, 30 SA 6022, 6022
+#   year: 0
+#   discogs_url: https://www.discogs.com/release/5519793
+#   front_image: /assets/img/5519793/1.jpg
+#   other_images:
+#   - /assets/img/5519793/2.jpg
+#   - /assets/img/5519793/3.jpg
+#   - /assets/img/5519793/4.jpg
+#   - /assets/img/5519793/5.jpg
+
+- title: Elvin Jones - Dear John C.
+  description: 1st press '65 mono. Amazing copy with original inner sleeve.
+  condition_vinyl: EX
+  condition_cover: NM
+  price: 1750
+  sold: true
+  for_sale: true
+  label: Impulse!
+  catalog: A-88
+  year: 1965
+  discogs_url: https://www.discogs.com/release/11798885
+  front_image: /assets/img/11798885/1.jpg
+  other_images:
+  - /assets/img/11798885/2.jpg
+  - /assets/img/11798885/3.jpg
+  - /assets/img/11798885/4.jpg
+  - /assets/img/11798885/5.jpg
+  - /assets/img/11798885/6.jpg
+
 - title: Hank Mobley - Workout
   description: 3rd press '66 mono. RVG in dead-wax. Very clean vinyl and cover, except writing on back of cover (signature of original owner).
   condition_vinyl: EX
@@ -1987,61 +2790,294 @@
   - /assets/img/10542346/4.jpg
   - /assets/img/10542346/5.jpg
 
-- title: Grant Green - Idle Moments
-  description: 1st press '65 mono. VAN GELDER and P/Ear in dead-wax. Plays really nice, just some ticks at the very start of side 2. Cover looks nice on front and spine, but some seam wear top/bottom and paper tear back.
+- title: Harold Land Quintet - The Peace-Maker
+  description: 1st pressing '68. Clean vinyl with great luster in excellent condition. Ring wear cover front and some fading on edges, otherwise VG+.
   condition_vinyl: EX
-  condition_cover: VG(+)
-  price: 6000
+  condition_cover: VG
+  price: 1500
+  sold: true
+  for_sale: true
+  label: Cadet, Cadet
+  catalog: LPS 813, LPS-813
+  year: 1968
+  discogs_url: https://www.discogs.com/release/1059287
+  front_image: /assets/img/1059287/1.jpg
+  other_images:
+  - /assets/img/1059287/2.jpg
+  - /assets/img/1059287/3.jpg
+  - /assets/img/1059287/4.jpg
+  - /assets/img/1059287/5.jpg
+
+- title: Charles Mingus - Mingus Ah Um
+  description: 1st press '59 stereo. Strong VG+ overall. No ring wear on cover.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 1500
+  sold: true
+  for_sale: true
+  label: Columbia
+  catalog: CS 8171
+  year: 1959
+  discogs_url: https://www.discogs.com/release/10486052
+  front_image: /assets/img/10486052/1.jpg
+  other_images:
+  - /assets/img/10486052/2.jpg
+  - /assets/img/10486052/3.jpg
+  - /assets/img/10486052/4.jpg
+  - /assets/img/10486052/5.jpg
+
+# - title: Stan Getz Quartet - Pure Getz
+#   description: ''
+#   condition_vinyl: NM
+#   condition_cover: VG+
+#   price: 199
+#   sold: false
+#   for_sale: true
+#   label: Concord Records
+#   catalog: CJ-188
+#   year: 1982
+#   discogs_url: https://www.discogs.com/release/8385035
+#   front_image: /assets/img/pure_getz/1.jpg
+#   other_images:
+#   - /assets/img/pure_getz/2.jpg
+#   - /assets/img/pure_getz/3.jpg
+#   - /assets/img/pure_getz/4.jpg
+#   - /assets/img/pure_getz/5.jpg
+
+- title: Elvin Jones And Richard Davis (2) - Heavy Sounds
+  description: ''
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 1500
+  sold: true
+  for_sale: true
+  label: Impulse!, ABC Records
+  catalog: AS-9160
+  year: 1968
+  discogs_url: https://www.discogs.com/release/27120678
+  front_image: /assets/img/27120678/1.jpg
+  other_images:
+  - /assets/img/27120678/2.jpg
+  - /assets/img/27120678/3.jpg
+  - /assets/img/27120678/4.jpg
+  - /assets/img/27120678/5.jpg
+  - /assets/img/27120678/6.jpg
+  - /assets/img/27120678/7.jpg
+  - /assets/img/27120678/8.jpg
+
+# - title: John Coltrane - Impressions
+#   description: ''
+#   condition_vinyl: VG+
+#   condition_cover: VG+
+#   price: 199
+#   sold: false
+#   for_sale: true
+#   label: Impulse!, Impulse!
+#   catalog: A-42, AS-42
+#   year: 1963
+#   discogs_url: https://www.discogs.com/release/12226742
+#   front_image: /assets/img/impressions/1.jpg
+#   other_images:
+#   - /assets/img/impressions/2.jpg
+#   - /assets/img/impressions/3.jpg
+#   - /assets/img/impressions/4.jpg
+#   - /assets/img/impressions/5.jpg
+
+- title: Phil Woods / Donald Byrd - The Young Bloods
+  description: 1st press '56 mono. RVG in dead-wax. Strong VG copy. In reality plays VG+ all around, but track 3 side 1 plays VG the whole track due to a white'ish mark (plays better than it looks, no skips or loud pops). Cover is a bit worn on seams and spine and have little tape on corners, but presentable for sure.
+  condition_vinyl: VG(+)
+  condition_cover: VG
+  price: 1500
+  sold: true
+  for_sale: true
+  label: Prestige
+  catalog: LP 7080
+  year: 1956
+  discogs_url: https://www.discogs.com/release/4814406
+  front_image: /assets/img/4814406/1.jpg
+  other_images:
+  - /assets/img/4814406/2.jpg
+  - /assets/img/4814406/3.jpg
+  - /assets/img/4814406/4.jpg
+  - /assets/img/4814406/5.jpg
+
+- title: The Miles Davis Quintet - Steamin' With The Miles Davis Quintet
+  description: 1st press '61 mono. Very clean copy both cover and vinyl.
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 1500
+  sold: true
+  for_sale: true
+  label: Prestige, Prestige
+  catalog: 7200, PRLP 7200
+  year: 1961
+  discogs_url: https://www.discogs.com/release/1488139
+  front_image: /assets/img/1488139/1.jpg
+  other_images:
+  - /assets/img/1488139/2.jpg
+  - /assets/img/1488139/3.jpg
+  - /assets/img/1488139/4.jpg
+  - /assets/img/1488139/5.jpg
+
+- title: Bud Powell - The Amazing Bud Powell, Vol. 4 - Time Waits
+  description: 1st press '58 mono. P/"Ear", RVG and 9M in dead-wax. Lower end VG+ vinyl with some hairlines, but still nice. Cover has fading around front and some corner and seam wear.
+  condition_vinyl: VG+
+  condition_cover: VG
+  price: 1400
   sold: true
   for_sale: true
   label: Blue Note
-  catalog: BLP 4154
-  year: 1965
-  discogs_url: https://www.discogs.com/release/3163215
-  front_image: /assets/img/3163215/1.jpg
+  catalog: BLP 1598
+  year: 1958
+  discogs_url: https://www.discogs.com/release/3388029
+  front_image: /assets/img/3388029/1.jpg
   other_images:
-  - /assets/img/3163215/2.jpg
-  - /assets/img/3163215/3.jpg
-  - /assets/img/3163215/4.jpg
-  - /assets/img/3163215/5.jpg
+  - /assets/img/3388029/2.jpg
+  - /assets/img/3388029/3.jpg
+  - /assets/img/3388029/4.jpg
+  - /assets/img/3388029/5.jpg
 
-- title: Pepper Adams Quintet - Pepper Adams Quintet
-  description: 1st press '57 mono. Strong VG+ vinyl, no special remarks. Cover has age yellowing on back.
+- title: Billy Harper - Capra Black
+  description: 1st press. Vinyl has faint grey pattern that doesn't affect audio. Cover has some seam wear on top.
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 750
+  price: 1250
   sold: true
   for_sale: true
-  label: Mode Records
-  catalog: 'MOD LP #112'
-  year: 1957
-  discogs_url: https://www.discogs.com/release/3744810
-  front_image: /assets/img/3744810/1.jpg
+  label: Strata-East
+  catalog: SES-19739
+  year: 1973
+  discogs_url: https://www.discogs.com/release/16262744
+  front_image: /assets/img/16262744/1.jpg
   other_images:
-  - /assets/img/3744810/2.jpg
-  - /assets/img/3744810/3.jpg
-  - /assets/img/3744810/4.jpg
+  - /assets/img/16262744/2.jpg
+  - /assets/img/16262744/3.jpg
+  - /assets/img/16262744/4.jpg
 
-- title: Music Inc - Live At The Loosdrecht Jazz Festival
-  description: 1st press '73 stereo.
+- title: Howard McGhee - The Return Of Howard McGhee
+  description: 1st pressing '56 mono on Bethlehem. Plain VG+ copy with really nice cover in excellent condition. Some spindle wear, and some small hairlines.
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 1250
+  sold: true
+  for_sale: true
+  label: Bethlehem Records
+  catalog: BCP-42
+  year: 1956
+  discogs_url: https://www.discogs.com/release/8661864
+  front_image: /assets/img/8661864/1.jpg
+  other_images:
+  - /assets/img/8661864/2.jpg
+  - /assets/img/8661864/3.jpg
+  - /assets/img/8661864/4.jpg
+
+- title: McCoy Tyner Trio With Roy Haynes And Henry Grimes - Reaching Fourth
+  description: ''
+  condition_vinyl: EX
+  condition_cover: VG+
+  price: 1250
+  sold: true
+  for_sale: true
+  label: Impulse!
+  catalog: A-33
+  year: 1963
+  discogs_url: https://www.discogs.com/release/4237646
+  front_image: /assets/img/4237646/1.jpg
+  other_images:
+  - /assets/img/4237646/2.jpg
+  - /assets/img/4237646/3.jpg
+  - /assets/img/4237646/4.jpg
+  - /assets/img/4237646/5.jpg
+
+- title: Steve Lacy With Don Cherry - Evidence
+  description: 2nd press '63 mono with Textured cover (like the 1st pressing). VG+ overall with strong cover, just a brown stain lower left corner. Remember that these pressings has some hizz due to recycled vinyl.
   condition_vinyl: VG+
   condition_cover: VG+
-  price: 700
-  sold: false
-  for_sale: false
-  label: Strata-East
-  catalog: SES-19740/1
-  year: 1973
-  discogs_url: https://www.discogs.com/release/1476947
-  front_image: /assets/img/1476947/1.jpg
+  price: 1250
+  sold: true
+  for_sale: true
+  label: New Jazz, New Jazz
+  catalog: NJLP 8271, NJ 8271
+  year: 1963
+  discogs_url: https://www.discogs.com/release/519417
+  front_image: /assets/img/519417/1.jpg
   other_images:
-  - /assets/img/1476947/2.jpg
-  - /assets/img/1476947/3.jpg
-  - /assets/img/1476947/4.jpg
-  - /assets/img/1476947/5.jpg
-  - /assets/img/1476947/6.jpg
-  - /assets/img/1476947/7.jpg
-  - /assets/img/1476947/8.jpg
+  - /assets/img/519417/2.jpg
+  - /assets/img/519417/3.jpg
+  - /assets/img/519417/4.jpg
+  - /assets/img/519417/5.jpg
+  - /assets/img/519417/6.jpg
+
+- title: Cecil Payne - Zodiac (The Music Of Cecil Payne)
+  description: 1st press '73 stereo. Clean copy, just faint wear/creasing corners of cover.
+  condition_vinyl: EX
+  condition_cover: VG+
+  price: 1250
+  sold: true
+  for_sale: true
+  label: Strata-East
+  catalog: SES-19734
+  year: 1973
+  discogs_url: https://www.discogs.com/release/1013101
+  front_image: /assets/img/1013101/1.jpg
+  other_images:
+  - /assets/img/1013101/2.jpg
+  - /assets/img/1013101/3.jpg
+  - /assets/img/1013101/4.jpg
+  - /assets/img/1013101/5.jpg
+
+# - title: The Norwegian Big Band Conducted By Kjell Karlsen - Day In, Night Out
+#   description: ''
+#   condition_vinyl: VG+
+#   condition_cover: VG+
+#   price: 199
+#   sold: false
+#   for_sale: true
+#   label: Talent (2)
+#   catalog: TLS 4016
+#   year: 1976
+#   discogs_url: https://www.discogs.com/release/1027893
+#   front_image: /assets/img/day_in_night_out/1.jpg
+#   other_images:
+#   - /assets/img/day_in_night_out/2.jpg
+#   - /assets/img/day_in_night_out/3.jpg
+#   - /assets/img/day_in_night_out/4.jpg
+#   - /assets/img/day_in_night_out/5.jpg
+
+# - title: The Norwegian Big Band Conducted By Kjell Karlsen - Day In, Night Out
+#   description: ''
+#   condition_vinyl: VG+
+#   condition_cover: VG+
+#   price: 199
+#   sold: false
+#   for_sale: true
+#   label: Talent (2)
+#   catalog: TLS 4016
+#   year: 1976
+#   discogs_url: https://www.discogs.com/release/1027893
+#   front_image: /assets/img/day_in_night_out/1.jpg
+#   other_images:
+#   - /assets/img/day_in_night_out/2.jpg
+#   - /assets/img/day_in_night_out/3.jpg
+#   - /assets/img/day_in_night_out/4.jpg
+#   - /assets/img/day_in_night_out/5.jpg
+
+- title: The Young Lions
+  description: 1st press '61 mono. Plain VG+ copy. Name on back cover.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 1000
+  sold: true
+  for_sale: true
+  label: Vee Jay Records
+  catalog: LP 3013
+  year: 1961
+  discogs_url: https://www.discogs.com/release/4257250
+  front_image: /assets/img/4257250/1.jpg
+  other_images:
+  - /assets/img/4257250/2.jpg
+  - /assets/img/4257250/3.jpg
+  - /assets/img/4257250/4.jpg
 
 - title: John Coltrane - Kulu Sé Mama
   description: 1st press '66 stereo. VAN GELDER in dead-wax. Clean vinyl, strong VG+. Very clean cover.
@@ -2063,110 +3099,6 @@
   - /assets/img/4050167/6.jpg
   - /assets/img/4050167/7.jpg
 
-- title: The Jazztet - At Birdhouse
-  description: 1st press '61 mono promo. Deep groove and white label. Strong VG+ vinyl, just greyish marks from paper inner sleeve.
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 400
-  sold: false
-  for_sale: false
-  label: Argo (6), Argo (6), Argo (6)
-  catalog: DJLP-688, LP 688, LP-688
-  year: 1961
-  discogs_url: https://www.discogs.com/release/6829198
-  front_image: /assets/img/6829198/1.jpg
-  other_images:
-  - /assets/img/6829198/2.jpg
-  - /assets/img/6829198/3.jpg
-  - /assets/img/6829198/4.jpg
-
-- title: Archie Shepp - Life At The Donaueschingen Music Festival
-  description: Original stereo from '67. Nice cover with some corner wear. Vinyl have lots of hairlines, but maybe higher end VG.
-  condition_vinyl: VG
-  condition_cover: VG+
-  price: 300
-  sold: false
-  for_sale: true
-  label: SABA
-  catalog: SB 15 148 ST
-  year: 1967
-  discogs_url: https://www.discogs.com/release/23527211
-  front_image: /assets/img/23527211/1.jpg
-  other_images:
-  - /assets/img/23527211/2.jpg
-  - /assets/img/23527211/3.jpg
-  - /assets/img/23527211/4.jpg
-
-- title: Albert Mangelsdorff Quintet - One Tension
-  description: First press '65 mono. Underrated album I think. Great condition vinyl and cover. Cover has some bend upper right.
-  condition_vinyl: EX
-  condition_cover: VG+
-  price: 300
-  sold: false
-  for_sale: true
-  label: Amiga
-  catalog: 8 50 038
-  year: 1965
-  discogs_url: https://www.discogs.com/release/568156
-  front_image: /assets/img/568156/1.jpg
-  other_images:
-  - /assets/img/568156/2.jpg
-  - /assets/img/568156/3.jpg
-  - /assets/img/568156/4.jpg
-
-- title: Yusef Lateef - A Flat, G Flat And C
-  description: Early press '67 stereo. VAN GELDER on dead-wax. Strong VG+ vinyl, very clean both vinyl and cover.
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 750
-  sold: true
-  for_sale: true
-  label: Impulse!
-  catalog: AS-9117
-  year: 1967
-  discogs_url: https://www.discogs.com/release/26807132
-  front_image: /assets/img/26807132/1.jpg
-  other_images:
-  - /assets/img/26807132/2.jpg
-  - /assets/img/26807132/3.jpg
-  - /assets/img/26807132/4.jpg
-  - /assets/img/26807132/5.jpg
-
-- title: Marion Brown - Three For Shepp
-  description: US '68 pressing. Cover in great shape with original inner sleeve. Vinyl has some hairlines, but nothing deep. Hand-etched matrix numbers on dead-wax, no VAN GELDER stamp.
-  condition_vinyl: VG(+)
-  condition_cover: EX
-  price: 400
-  sold: true
-  for_sale: true
-  label: Impulse!, ABC Records
-  catalog: AS-9139
-  year: 1968
-  discogs_url: https://www.discogs.com/release/6178535
-  front_image: /assets/img/6178535/1.jpg
-  other_images:
-  - /assets/img/6178535/2.jpg
-  - /assets/img/6178535/3.jpg
-  - /assets/img/6178535/4.jpg
-  - /assets/img/6178535/5.jpg
-
-- title: Sun Ra - The Heliocentric Worlds Of Sun Ra, Vol. I
-  description: UK '69 re-issue on Fontana. Strong VG+ vinyl, no other special remarks.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 600
-  sold: true
-  for_sale: true
-  label: Fontana, Fontana
-  catalog: 888 813 TY, STL5514
-  year: 1969
-  discogs_url: https://www.discogs.com/release/2078156
-  front_image: /assets/img/2078156/1.jpg
-  other_images:
-  - /assets/img/2078156/2.jpg
-  - /assets/img/2078156/3.jpg
-  - /assets/img/2078156/4.jpg
-
 - title: grachan moncur iii - some other stuff
   description: Second US stereo pressing from '66. "VAN GELDER STEREO" in dead wax and no P/ear. Vinyl is in good shape, a few scuffs. Writing/marker on labels and back cover. Cover has seen better days... Some wear spine and seams, but it holds together fine. Some yellowing on front cover.
   condition_vinyl: VG+
@@ -2183,59 +3115,6 @@
   - /assets/img/13948686/2.jpg
   - /assets/img/13948686/3.jpg
   - /assets/img/13948686/4.jpg
-
-- title: Harold Land Quintet - The Peace-Maker
-  description: 1st pressing '68. Clean vinyl with great luster in excellent condition. Ring wear cover front and some fading on edges, otherwise VG+.
-  condition_vinyl: EX
-  condition_cover: VG
-  price: 1500
-  sold: true
-  for_sale: true
-  label: Cadet, Cadet
-  catalog: LPS 813, LPS-813
-  year: 1968
-  discogs_url: https://www.discogs.com/release/1059287
-  front_image: /assets/img/1059287/1.jpg
-  other_images:
-  - /assets/img/1059287/2.jpg
-  - /assets/img/1059287/3.jpg
-  - /assets/img/1059287/4.jpg
-  - /assets/img/1059287/5.jpg
-
-- title: Sonny Rollins - Brass / Trio
-  description: Re-issue '62 US mono. Great shape both cover and vinyl, would say strong VG+ vinyl. "A.J." written with marker on back cover. Just some glue residue on back of cover.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 200
-  sold: false
-  for_sale: true
-  label: Verve Records
-  catalog: V-8430
-  year: 1962
-  discogs_url: https://www.discogs.com/release/3012255
-  front_image: /assets/img/3012255/1.jpg
-  other_images:
-  - /assets/img/3012255/2.jpg
-  - /assets/img/3012255/3.jpg
-  - /assets/img/3012255/4.jpg
-
-- title: Dexter Gordon - Dexter Blows Hot And Cool
-  description: Early 60s re-issue of this rare gem. Vinyl has lots of hairlines, but sounding quite good. Cover has a really nice front, but marks from tape removal on back.
-  condition_vinyl: VG
-  condition_cover: VG
-  price: 600
-  sold: false
-  for_sale: true
-  label: Dootone Records, Authentic Records (5)
-  catalog: DL-207, AUL-207
-  year: 1960
-  discogs_url: https://www.discogs.com/release/13402947
-  front_image: /assets/img/13402947/1.jpg
-  other_images:
-  - /assets/img/13402947/2.jpg
-  - /assets/img/13402947/3.jpg
-  - /assets/img/13402947/4.jpg
-  - /assets/img/13402947/5.jpg
 
 - title: Dexter Gordon - A Swingin' Affair
   description: 1967 re-issue in very nice shape. "VAN GELDER STEREO" in dead-wax. Small scuff track 3 side 1, not deep. Cover looks amazing apart from lamination peeling front right, and tape on back.
@@ -2254,142 +3133,6 @@
   - /assets/img/23379581/3.jpg
   - /assets/img/23379581/4.jpg
   - /assets/img/23379581/5.jpg
-
-- title: Howard McGhee - The Return Of Howard McGhee
-  description: 1st pressing '56 mono on Bethlehem. Plain VG+ copy with really nice cover in excellent condition. Some spindle wear, and some small hairlines.
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 1250
-  sold: true
-  for_sale: true
-  label: Bethlehem Records
-  catalog: BCP-42
-  year: 1956
-  discogs_url: https://www.discogs.com/release/8661864
-  front_image: /assets/img/8661864/1.jpg
-  other_images:
-  - /assets/img/8661864/2.jpg
-  - /assets/img/8661864/3.jpg
-  - /assets/img/8661864/4.jpg
-
-- title: Svein Finnerud Trio - Thoughts
-  description: 1st pressing of this legendary norwegian free-jazz trio by the Svein Finnerud Trio. Great shape both vinyl and cover. Some ticks on vinyl, probably pressing quality as there are no significant marks.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 1000
-  sold: false
-  for_sale: true
-  label: Prisma Records
-  catalog: Prisma Records 185
-  year: 1986
-  discogs_url: https://www.discogs.com/release/7468371
-  front_image: /assets/img/7468371/1.jpg
-  other_images:
-  - /assets/img/7468371/2.jpg
-  - /assets/img/7468371/3.jpg
-  - /assets/img/7468371/4.jpg
-  - /assets/img/7468371/5.jpg
-
-- title: Steve Kuhn - The October Suite
-  description: 1967 re-press. Vinyl has hairlines, but nothing deep. Cover is immaculate with original inner sleeve.
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 500
-  sold: true
-  for_sale: true
-  label: Impulse!, Impulse!
-  catalog: A-9136, AS-9136
-  year: 1967
-  discogs_url: https://www.discogs.com/release/23440460
-  front_image: /assets/img/23440460/1.jpg
-  other_images:
-  - /assets/img/23440460/2.jpg
-  - /assets/img/23440460/3.jpg
-  - /assets/img/23440460/4.jpg
-  - /assets/img/23440460/5.jpg
-  - /assets/img/23440460/6.jpg
-  - /assets/img/23440460/7.jpg
-  - /assets/img/23440460/8.jpg
-  - /assets/img/23440460/9.jpg
-
-- title: John Coltrane - Expression
-  description: 1st stereo pressing from 1967. Clean copy with original inner sleeve. One significant pressing bubble on side 1 and one on side 2.
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 750
-  sold: true
-  for_sale: true
-  label: Impulse!, Impulse!
-  catalog: A-9120, AS-9120
-  year: 1967
-  discogs_url: https://www.discogs.com/release/24752975
-  front_image: /assets/img/24752975/1.jpg
-  other_images:
-  - /assets/img/24752975/2.jpg
-  - /assets/img/24752975/3.jpg
-  - /assets/img/24752975/4.jpg
-  - /assets/img/24752975/5.jpg
-  - /assets/img/24752975/6.jpg
-  - /assets/img/24752975/7.jpg
-  - /assets/img/24752975/8.jpg
-  - /assets/img/24752975/9.jpg
-
-- title: Milt Jackson & John Coltrane - Bags & Trane
-  description: MGM custom pressing '61 stereo. Very clean copy overall with original inner sleeve.
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 750
-  sold: false
-  for_sale: false
-  label: Atlantic
-  catalog: SD 1368
-  year: 1961
-  discogs_url: https://www.discogs.com/release/20724349
-  front_image: /assets/img/20724349/1.jpg
-  other_images:
-  - /assets/img/20724349/2.jpg
-  - /assets/img/20724349/3.jpg
-  - /assets/img/20724349/4.jpg
-  - /assets/img/20724349/5.jpg
-  - /assets/img/20724349/6.jpg
-
- 
-- title: Bud Powell - The Amazing Bud Powell, Vol. 4 - Time Waits
-  description: 1st press '58 mono. P/"Ear", RVG and 9M in dead-wax. Lower end VG+ vinyl with some hairlines, but still nice. Cover has fading around front and some corner and seam wear.
-  condition_vinyl: VG+
-  condition_cover: VG
-  price: 1400
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 1598
-  year: 1958
-  discogs_url: https://www.discogs.com/release/3388029
-  front_image: /assets/img/3388029/1.jpg
-  other_images:
-  - /assets/img/3388029/2.jpg
-  - /assets/img/3388029/3.jpg
-  - /assets/img/3388029/4.jpg
-  - /assets/img/3388029/5.jpg
-
-
-- title: Eric Dolphy - Here And There
-  description: 1st press '66 mono. VAN GELDER. Side 1 VG+. Some hairlines on side 2, not deep. Plays nice.
-  condition_vinyl: VG(+)
-  condition_cover: VG+
-  price: 400
-  sold: true
-  for_sale: true
-  label: Prestige
-  catalog: PR 7382
-  year: 1966
-  discogs_url: https://www.discogs.com/release/3174945
-  front_image: /assets/img/3174945/1.jpg
-  other_images:
-  - /assets/img/3174945/2.jpg
-  - /assets/img/3174945/3.jpg
-  - /assets/img/3174945/4.jpg
-  - /assets/img/3174945/5.jpg
 
 - title: Oliver Nelson With Eric Dolphy - Straight Ahead
   description: 1st press '61 mono. RVG. Nasty needle drag that makes loud pops just between track 1 and 2 for a short while. No skips. Rest plays VG+ to EX.
@@ -2428,6 +3171,129 @@
     - /assets/img/the_straight_horn_of_steve_lacy/4.jpg
     - /assets/img/the_straight_horn_of_steve_lacy/5.jpg
 
+- title: Sal Salvador Quintet - Sal Salvador Quintet
+  description: ''
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 1000
+  sold: true
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 5035
+  year: 1954
+  discogs_url: https://www.discogs.com/release/4825943
+  front_image: /assets/img/4825943/1.jpg
+  other_images:
+  - /assets/img/4825943/2.jpg
+  - /assets/img/4825943/3.jpg
+  - /assets/img/4825943/4.jpg
+  - /assets/img/4825943/5.jpg
+
+- title: Andrew Hill - Andrew!!!
+  description: ''
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 1000
+  sold: true
+  for_sale: true
+  label: Blue Note
+  catalog: BST 84203
+  year: 1968
+  discogs_url: https://www.discogs.com/release/22725161
+  front_image: /assets/img/22725161/1.jpg
+  other_images:
+  - /assets/img/22725161/2.jpg
+  - /assets/img/22725161/3.jpg
+
+- title: Maurice McIntyre - Humility In The Light Of Creator
+  description: 1st press '69 stereo. Immaculate cover and shiny vinyl.
+  condition_vinyl: EX
+  condition_cover: NM
+  price: 1000
+  sold: true
+  for_sale: true
+  label: Delmark Records
+  catalog: DS-419
+  year: 1969
+  discogs_url: https://www.discogs.com/release/11481783
+  front_image: /assets/img/11481783/1.jpg
+  other_images:
+  - /assets/img/11481783/2.jpg
+  - /assets/img/11481783/3.jpg
+  - /assets/img/11481783/4.jpg
+  - /assets/img/11481783/5.jpg
+
+- title: Gene Ammons - Blue Gene
+  description: 1st press '58 mono. Bergenfield labels with RVG in dead-wax.
+  condition_vinyl: VG+
+  condition_cover: NM
+  price: 1000
+  sold: true
+  for_sale: true
+  label: Prestige
+  catalog: PRLP 7146
+  year: 1958
+  discogs_url: https://www.discogs.com/release/2078516
+  front_image: /assets/img/2078516/1.jpg
+  other_images:
+  - /assets/img/2078516/2.jpg
+  - /assets/img/2078516/3.jpg
+  - /assets/img/2078516/4.jpg
+
+- title: The Eddie Davis-Johnny Griffin Quintet - The Tenor Scene (A Live Recording At Minton's Playhouse)
+  description: 1st press '61 mono. RVG in dead-wax. Plain VG+ copy. Start of a not very visible split middle of bottom seam.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 1000
+  sold: true
+  for_sale: true
+  label: Prestige, Prestige
+  catalog: PRLP 7191, Prestige 7191
+  year: 1961
+  discogs_url: https://www.discogs.com/release/2943978
+  front_image: /assets/img/2943978/1.jpg
+  other_images:
+  - /assets/img/2943978/2.jpg
+  - /assets/img/2943978/3.jpg
+  - /assets/img/2943978/4.jpg
+  - /assets/img/2943978/5.jpg
+
+# - title: Appaloosa Mainstream Ensemble - Andresen Songbook
+#   description: ''
+#   condition_vinyl: VG+
+#   condition_cover: G+
+#   price: 199
+#   sold: false
+#   for_sale: true
+#   label: RCA Victor
+#   catalog: PL 40 166
+#   year: 1979
+#   discogs_url: https://www.discogs.com/release/8991727
+#   front_image: /assets/img/andresen_songbook/1.jpg
+#   other_images:
+#   - /assets/img/andresen_songbook/2.jpg
+#   - /assets/img/andresen_songbook/3.jpg
+#   - /assets/img/andresen_songbook/4.jpg
+#   - /assets/img/andresen_songbook/5.jpg
+
+# - title: George Wallington Trio - The George Wallington Trio
+#   description: ''
+#   condition_vinyl: VG+
+#   condition_cover: VG+
+#   price: 199
+#   sold: false
+#   for_sale: true
+#   label: Savoy Records
+#   catalog: MG-12081
+#   year: 1956
+#   discogs_url: https://www.discogs.com/release/6941060
+#   front_image: /assets/img/the_george_wallington_trio/1.jpg
+#   other_images:
+#   - /assets/img/the_george_wallington_trio/2.jpg
+#   - /assets/img/the_george_wallington_trio/3.jpg
+#   - /assets/img/the_george_wallington_trio/4.jpg
+#   - /assets/img/the_george_wallington_trio/5.jpg
+
 - title: Charles Tyler Ensemble
   description: 1st press '66 mono. Amazing copy with EX vinyl. No ringwear on cover front.
   condition_vinyl: EX
@@ -2463,6 +3329,137 @@
   - /assets/img/4093799/3.jpg
   - /assets/img/4093799/4.jpg
   - /assets/img/4093799/5.jpg
+
+- title: Cannonball Adderley - Somethin' Else
+  description: ''
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 850
+  sold: true
+  for_sale: true
+  label: Blue Note, Blue Note
+  catalog: BST 1595, 1595
+  year: 1964
+  discogs_url: https://www.discogs.com/release/10594356
+  front_image: /assets/img/10594356/1.jpg
+  other_images:
+  - /assets/img/10594356/2.jpg
+  - /assets/img/10594356/3.jpg
+  - /assets/img/10594356/4.jpg
+  - /assets/img/10594356/5.jpg
+  - /assets/img/10594356/6.jpg
+  - /assets/img/10594356/7.jpg
+
+# - title: Bobby Hutcherson - The Kicker
+#   description: ''
+#   condition_vinyl: M
+#   condition_cover: M
+#   price: 199
+#   sold: false
+#   for_sale: true
+#   label: Blue Note, Blue Note, Blue Note, Blue Note
+#   catalog: B0031654-01, BST 21437, ST-21437, 21437
+#   year: 2020
+#   discogs_url: https://www.discogs.com/release/15797945
+#   front_image: /assets/img/the_kicker/1.jpg
+#   other_images:
+#   - /assets/img/the_kicker/2.jpg
+#   - /assets/img/the_kicker/3.jpg
+#   - /assets/img/the_kicker/4.jpg
+#   - /assets/img/the_kicker/5.jpg
+
+- title: The Urbie Green Septet - New Faces - New Sounds
+  description: ''
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 800
+  sold: true
+  for_sale: true
+  label: Blue Note
+  catalog: BLP 5036
+  year: 1953
+  discogs_url: https://www.discogs.com/release/6046019
+  front_image: /assets/img/6046019/1.jpg
+  other_images:
+  - /assets/img/6046019/2.jpg
+  - /assets/img/6046019/3.jpg
+  - /assets/img/6046019/4.jpg
+  - /assets/img/6046019/5.jpg
+
+- title: Oliver Nelson - The Blues And The Abstract Truth
+  description: Repress stereo.
+  condition_vinyl: EX
+  condition_cover: EX
+  price: 800
+  sold: true
+  for_sale: true
+  label: Impulse!
+  catalog: AS-5
+  year: 1965
+  discogs_url: https://www.discogs.com/release/1172029
+  front_image: /assets/img/1172029/1.jpg
+  other_images:
+  - /assets/img/1172029/2.jpg
+  - /assets/img/1172029/3.jpg
+  - /assets/img/1172029/4.jpg
+  - /assets/img/1172029/5.jpg
+
+- title: Pepper Adams Quintet - Pepper Adams Quintet
+  description: 1st press '57 mono. Strong VG+ vinyl, no special remarks. Cover has age yellowing on back.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 750
+  sold: true
+  for_sale: true
+  label: Mode Records
+  catalog: 'MOD LP #112'
+  year: 1957
+  discogs_url: https://www.discogs.com/release/3744810
+  front_image: /assets/img/3744810/1.jpg
+  other_images:
+  - /assets/img/3744810/2.jpg
+  - /assets/img/3744810/3.jpg
+  - /assets/img/3744810/4.jpg
+
+- title: Yusef Lateef - A Flat, G Flat And C
+  description: Early press '67 stereo. VAN GELDER on dead-wax. Strong VG+ vinyl, very clean both vinyl and cover.
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 750
+  sold: true
+  for_sale: true
+  label: Impulse!
+  catalog: AS-9117
+  year: 1967
+  discogs_url: https://www.discogs.com/release/26807132
+  front_image: /assets/img/26807132/1.jpg
+  other_images:
+  - /assets/img/26807132/2.jpg
+  - /assets/img/26807132/3.jpg
+  - /assets/img/26807132/4.jpg
+  - /assets/img/26807132/5.jpg
+
+- title: John Coltrane - Expression
+  description: 1st stereo pressing from 1967. Clean copy with original inner sleeve. One significant pressing bubble on side 1 and one on side 2.
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 750
+  sold: true
+  for_sale: true
+  label: Impulse!, Impulse!
+  catalog: A-9120, AS-9120
+  year: 1967
+  discogs_url: https://www.discogs.com/release/24752975
+  front_image: /assets/img/24752975/1.jpg
+  other_images:
+  - /assets/img/24752975/2.jpg
+  - /assets/img/24752975/3.jpg
+  - /assets/img/24752975/4.jpg
+  - /assets/img/24752975/5.jpg
+  - /assets/img/24752975/6.jpg
+  - /assets/img/24752975/7.jpg
+  - /assets/img/24752975/8.jpg
+  - /assets/img/24752975/9.jpg
 
 - title: Ornette Coleman - The Shape Of Jazz To Come
   description: ''
@@ -2608,427 +3605,6 @@
 #   - /assets/img/cookoo_fungi/4.jpg
 #   - /assets/img/cookoo_fungi/5.jpg
 
-- title: Freddie Hubbard - Hub Cap
-  description: 1st press '61 mono. P/"Ear" and RVG in dead-wax. Higher end VG+ both vinyl and cover.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 7000
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 4073
-  year: 1961
-  discogs_url: https://www.discogs.com/release/3395220
-  front_image: /assets/img/3395220/1.jpg
-  other_images:
-  - /assets/img/3395220/2.jpg
-  - /assets/img/3395220/3.jpg
-  - /assets/img/3395220/4.jpg
-  - /assets/img/3395220/5.jpg
-  - /assets/img/3395220/6.jpg
-  - /assets/img/3395220/7.jpg
-
-- title: Jackie McLean - Let Freedom Ring
-  description: 1st press '63 mono. P/"Ear" and VAN GELDER in dead-wax. Very clean higher end VG+ vinyl and EX cover. Small neat writing on back.
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 3500
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 4106
-  year: 1963
-  discogs_url: https://www.discogs.com/release/3376711
-  front_image: /assets/img/3376711/1.jpg
-  other_images:
-  - /assets/img/3376711/2.jpg
-  - /assets/img/3376711/3.jpg
-  - /assets/img/3376711/4.jpg
-  - /assets/img/3376711/5.jpg
-  - /assets/img/3376711/6.jpg
-  - /assets/img/3376711/7.jpg
-
-- title: Jackie McLean - Destination... Out!
-  description: 1st press '64 mono. P/"Ear" and VAN GELDER in dead-wax. Lower end VG+ copy. Some ticking on vinyl here and there (maybe perfect on a mono cartridge?), and cover has some seam wear and a small split middle bottom. Spine is nice.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 3500
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 4165
-  year: 1964
-  discogs_url: https://www.discogs.com/release/1189824
-  front_image: /assets/img/1189824/1.jpg
-  other_images:
-  - /assets/img/1189824/2.jpg
-  - /assets/img/1189824/3.jpg
-  - /assets/img/1189824/4.jpg
-  - /assets/img/1189824/5.jpg
-  - /assets/img/1189824/6.jpg
-  - /assets/img/1189824/7.jpg
-
-- title: Dexter Gordon - Gettin' Around
-  description: 1st press '66 mono. VAN GELDER in dead-wax. Close to near mint vinyl, amazing sounding. Clean cover.
-  condition_vinyl: EX
-  condition_cover: VG+
-  price: 3500
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 4204
-  year: 1966
-  discogs_url: https://www.discogs.com/release/3380709
-  front_image: /assets/img/3380709/1.jpg
-  other_images:
-  - /assets/img/3380709/2.jpg
-  - /assets/img/3380709/3.jpg
-  - /assets/img/3380709/4.jpg
-  - /assets/img/3380709/5.jpg
-
-- title: Cecil Taylor - Unit Structures
-  description: 1st press '66 mono. VAN GELDER in dead-wax. Strong VG+ overall, no ringwear.
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 1250
-  sold: false
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 4237
-  year: 1966
-  discogs_url: https://www.discogs.com/release/2467928
-  front_image: /assets/img/2467928/1.jpg
-  other_images:
-  - /assets/img/2467928/2.jpg
-  - /assets/img/2467928/3.jpg
-  - /assets/img/2467928/4.jpg
-  - /assets/img/2467928/5.jpg
-  - /assets/img/2467928/6.jpg
-  - /assets/img/2467928/7.jpg
-
-- title: Sal Salvador Quintet - Sal Salvador Quintet
-  description: ''
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 1000
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 5035
-  year: 1954
-  discogs_url: https://www.discogs.com/release/4825943
-  front_image: /assets/img/4825943/1.jpg
-  other_images:
-  - /assets/img/4825943/2.jpg
-  - /assets/img/4825943/3.jpg
-  - /assets/img/4825943/4.jpg
-  - /assets/img/4825943/5.jpg
-
-- title: The Urbie Green Septet - New Faces - New Sounds
-  description: ''
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 800
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 5036
-  year: 1953
-  discogs_url: https://www.discogs.com/release/6046019
-  front_image: /assets/img/6046019/1.jpg
-  other_images:
-  - /assets/img/6046019/2.jpg
-  - /assets/img/6046019/3.jpg
-  - /assets/img/6046019/4.jpg
-  - /assets/img/6046019/5.jpg
-
-- title: Elmo Hope Quintet - Elmo Hope Quintet Volume 2
-  description: ''
-  condition_vinyl: VG(+)
-  condition_cover: VG+
-  price: 4000
-  sold: true
-  for_sale: false
-  label: Blue Note
-  catalog: BLP 5044
-  year: 1954
-  discogs_url: https://www.discogs.com/release/5627682
-  front_image: /assets/img/5627682/1.jpg
-  other_images:
-  - /assets/img/5627682/2.jpg
-  - /assets/img/5627682/3.jpg
-  - /assets/img/5627682/4.jpg
-  - /assets/img/5627682/5.jpg
-  - /assets/img/5627682/6.jpg
-
-- title: George Wallington And His Band - George Wallington Showcase
-  description: ''
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 2000
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 5045
-  year: 1954
-  discogs_url: https://www.discogs.com/release/7397614
-  front_image: /assets/img/7397614/1.jpg
-  other_images:
-  - /assets/img/7397614/2.jpg
-  - /assets/img/7397614/3.jpg
-  - /assets/img/7397614/4.jpg
-  - /assets/img/7397614/5.jpg
-
-- title: The Horace Silver Quintet - Horace Silver Quintet Vol. 4
-  description: ''
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 2000
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 5062
-  year: 1955
-  discogs_url: https://www.discogs.com/release/8632474
-  front_image: /assets/img/8632474/1.jpg
-  other_images:
-  - /assets/img/8632474/2.jpg
-  - /assets/img/8632474/3.jpg
-  - /assets/img/8632474/4.jpg
-  - /assets/img/8632474/5.jpg
-
-- title: Andrew Hill - Andrew!!!
-  description: ''
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 1000
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BST 84203
-  year: 1968
-  discogs_url: https://www.discogs.com/release/22725161
-  front_image: /assets/img/22725161/1.jpg
-  other_images:
-  - /assets/img/22725161/2.jpg
-  - /assets/img/22725161/3.jpg
-
-- title: Jackie McLean - New And Old Gospel
-  description: ''
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 400
-  sold: true
-  for_sale: true
-  label: Blue Note
-  catalog: BST 84262
-  year: 1968
-  discogs_url: https://www.discogs.com/release/2344617
-  front_image: /assets/img/2344617/1.jpg
-  other_images:
-  - /assets/img/2344617/2.jpg
-  - /assets/img/2344617/3.jpg
-  - /assets/img/2344617/4.jpg
-  - /assets/img/2344617/5.jpg
-
-- title: Herbie Hancock - The Prisoner
-  description: ''
-  condition_vinyl: EX
-  condition_cover: VG
-  price: 600
-  sold: false
-  for_sale: false
-  label: Blue Note
-  catalog: BST 84321
-  year: 1970
-  discogs_url: https://www.discogs.com/release/8948441
-  front_image: /assets/img/8948441/1.jpg
-  other_images:
-  - /assets/img/8948441/2.jpg
-  - /assets/img/8948441/3.jpg
-  - /assets/img/8948441/4.jpg
-
-- title: Bobby Hutcherson - Total Eclipse
-  description: ''
-  condition_vinyl: VG+
-  condition_cover: VG
-  price: 400
-  sold: false
-  for_sale: false
-  label: Blue Note
-  catalog: BST 84291
-  year: 1968
-  discogs_url: https://www.discogs.com/release/15341000
-  front_image: /assets/img/15341000/1.jpg
-  other_images:
-  - /assets/img/15341000/2.jpg
-  - /assets/img/15341000/3.jpg
-  - /assets/img/15341000/4.jpg
-
-- title: The Horace Silver Quintet - The Stylings Of Silver
-  description: 1st press '57 mono. P/"Ear", RVG and 9M in dead-wax. Small split middle top and spine, but not that visible. Small name written with pen on top left back.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 2000
-  sold: true
-  for_sale: true
-  label: Blue Note, Blue Note
-  catalog: 1562, BLP 1562
-  year: 1957
-  discogs_url: https://www.discogs.com/release/8476532
-  front_image: /assets/img/8476532/1.jpg
-  other_images:
-  - /assets/img/8476532/2.jpg
-  - /assets/img/8476532/3.jpg
-  - /assets/img/8476532/4.jpg
-  - /assets/img/8476532/5.jpg
-
-- title: Art Blakey & The Jazz Messengers - Art Blakey And The Jazz Messengers
-  description: 1st press '58 mono. P/"Ear" and RVG in dead-wax. No R on label. Very clean cover. Vinyl has some short hairlines here and there, and faint marks probably from inner sleve.
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 4000
-  sold: true
-  for_sale: true
-  label: Blue Note, Blue Note
-  catalog: 4003, BLP 4003
-  year: 1958
-  discogs_url: https://www.discogs.com/release/757945
-  front_image: /assets/img/757945/1.jpg
-  other_images:
-  - /assets/img/757945/2.jpg
-  - /assets/img/757945/3.jpg
-  - /assets/img/757945/4.jpg
-  - /assets/img/757945/5.jpg
-
-- title: The Horace Silver Quintet & The Horace Silver Trio - Blowin' The Blues Away
-  description: 1st press '59 mono. P/"Ear" and RVG in dead-wax. Clean copy with no special remarks.
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 1350
-  sold: false
-  for_sale: false
-  label: Blue Note, Blue Note
-  catalog: 4017, BLP 4017
-  year: 1959
-  discogs_url: https://www.discogs.com/release/1186962
-  front_image: /assets/img/1186962/1.jpg
-  other_images:
-  - /assets/img/1186962/2.jpg
-  - /assets/img/1186962/3.jpg
-  - /assets/img/1186962/4.jpg
-  - /assets/img/1186962/5.jpg
-
-- title: Cannonball Adderley - Somethin' Else
-  description: ''
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 850
-  sold: true
-  for_sale: true
-  label: Blue Note, Blue Note
-  catalog: BST 1595, 1595
-  year: 1964
-  discogs_url: https://www.discogs.com/release/10594356
-  front_image: /assets/img/10594356/1.jpg
-  other_images:
-  - /assets/img/10594356/2.jpg
-  - /assets/img/10594356/3.jpg
-  - /assets/img/10594356/4.jpg
-  - /assets/img/10594356/5.jpg
-  - /assets/img/10594356/6.jpg
-  - /assets/img/10594356/7.jpg
-
-# - title: Bobby Hutcherson - The Kicker
-#   description: ''
-#   condition_vinyl: M
-#   condition_cover: M
-#   price: 199
-#   sold: false
-#   for_sale: true
-#   label: Blue Note, Blue Note, Blue Note, Blue Note
-#   catalog: B0031654-01, BST 21437, ST-21437, 21437
-#   year: 2020
-#   discogs_url: https://www.discogs.com/release/15797945
-#   front_image: /assets/img/the_kicker/1.jpg
-#   other_images:
-#   - /assets/img/the_kicker/2.jpg
-#   - /assets/img/the_kicker/3.jpg
-#   - /assets/img/the_kicker/4.jpg
-#   - /assets/img/the_kicker/5.jpg
-
-- title: Jacques Coursil - Black Suite
-  description: ''
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 350
-  sold: false
-  for_sale: false
-  label: BYG Records, BYG Records
-  catalog: 529.349, 529 349
-  year: 1971
-  discogs_url: https://www.discogs.com/release/514220
-  front_image: /assets/img/514220/1.jpg
-  other_images:
-  - /assets/img/514220/2.jpg
-  - /assets/img/514220/3.jpg
-  - /assets/img/514220/4.jpg
-  - /assets/img/514220/5.jpg
-
-- title: Booker Little - Out Front
-  description: 1st press '61 mono. EX vinyl, plays amazing. Cover is very nice, but starting to split spine (not significant), and some small pen writing top left back.
-  condition_vinyl: EX
-  condition_cover: VG+
-  price: 3500
-  sold: true
-  for_sale: true
-  label: Candid
-  catalog: CJM 8027
-  year: 1961
-  discogs_url: https://www.discogs.com/release/4451013
-  front_image: /assets/img/4451013/1.jpg
-  other_images:
-  - /assets/img/4451013/2.jpg
-  - /assets/img/4451013/3.jpg
-  - /assets/img/4451013/4.jpg
-  - /assets/img/4451013/5.jpg
-
-- title: Charles Mingus - Mingus Ah Um
-  description: 1st press '59 stereo. Strong VG+ overall. No ring wear on cover.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 1500
-  sold: true
-  for_sale: true
-  label: Columbia
-  catalog: CS 8171
-  year: 1959
-  discogs_url: https://www.discogs.com/release/10486052
-  front_image: /assets/img/10486052/1.jpg
-  other_images:
-  - /assets/img/10486052/2.jpg
-  - /assets/img/10486052/3.jpg
-  - /assets/img/10486052/4.jpg
-  - /assets/img/10486052/5.jpg
-
-# - title: Stan Getz Quartet - Pure Getz
-#   description: ''
-#   condition_vinyl: NM
-#   condition_cover: VG+
-#   price: 199
-#   sold: false
-#   for_sale: true
-#   label: Concord Records
-#   catalog: CJ-188
-#   year: 1982
-#   discogs_url: https://www.discogs.com/release/8385035
-#   front_image: /assets/img/pure_getz/1.jpg
-#   other_images:
-#   - /assets/img/pure_getz/2.jpg
-#   - /assets/img/pure_getz/3.jpg
-#   - /assets/img/pure_getz/4.jpg
-#   - /assets/img/pure_getz/5.jpg
-
 - title: Shelly Manne & His Men - At The Black Hawk Vol. 1
   description: ''
   condition_vinyl: VG+
@@ -3045,6 +3621,45 @@
   - /assets/img/4563892/2.jpg
   - /assets/img/4563892/3.jpg
   - /assets/img/4563892/4.jpg
+
+- title: Sun Ra - The Heliocentric Worlds Of Sun Ra, Vol. I
+  description: UK '69 re-issue on Fontana. Strong VG+ vinyl, no other special remarks.
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 600
+  sold: true
+  for_sale: true
+  label: Fontana, Fontana
+  catalog: 888 813 TY, STL5514
+  year: 1969
+  discogs_url: https://www.discogs.com/release/2078156
+  front_image: /assets/img/2078156/1.jpg
+  other_images:
+  - /assets/img/2078156/2.jpg
+  - /assets/img/2078156/3.jpg
+  - /assets/img/2078156/4.jpg
+
+- title: Steve Kuhn - The October Suite
+  description: 1967 re-press. Vinyl has hairlines, but nothing deep. Cover is immaculate with original inner sleeve.
+  condition_vinyl: VG+
+  condition_cover: EX
+  price: 500
+  sold: true
+  for_sale: true
+  label: Impulse!, Impulse!
+  catalog: A-9136, AS-9136
+  year: 1967
+  discogs_url: https://www.discogs.com/release/23440460
+  front_image: /assets/img/23440460/1.jpg
+  other_images:
+  - /assets/img/23440460/2.jpg
+  - /assets/img/23440460/3.jpg
+  - /assets/img/23440460/4.jpg
+  - /assets/img/23440460/5.jpg
+  - /assets/img/23440460/6.jpg
+  - /assets/img/23440460/7.jpg
+  - /assets/img/23440460/8.jpg
+  - /assets/img/23440460/9.jpg
 
 - title: Shelly Manne & His Men - At The Black Hawk, Vol. 2
   description: ''
@@ -3098,60 +3713,6 @@
   - /assets/img/4007847/4.jpg
   - /assets/img/4007847/5.jpg
 
-- title: Charles Mingus, Thad Jones - Jazz Collaborations, Vol. I
-  description: Actually a really nice player and presentable copy. No splits, but some marks from tape residue around seams.
-  condition_vinyl: VG
-  condition_cover: G+
-  price: 800
-  sold: false
-  for_sale: false
-  label: Debut Records
-  catalog: DLP-17
-  year: 1955
-  discogs_url: https://www.discogs.com/release/28164748
-  front_image: /assets/img/28164748/1.jpg
-  other_images:
-  - /assets/img/28164748/2.jpg
-  - /assets/img/28164748/3.jpg
-  - /assets/img/28164748/4.jpg
-  - /assets/img/28164748/5.jpg
-
-- title: Maurice McIntyre - Humility In The Light Of Creator
-  description: 1st press '69 stereo. Immaculate cover and shiny vinyl.
-  condition_vinyl: EX
-  condition_cover: NM
-  price: 1000
-  sold: true
-  for_sale: true
-  label: Delmark Records
-  catalog: DS-419
-  year: 1969
-  discogs_url: https://www.discogs.com/release/11481783
-  front_image: /assets/img/11481783/1.jpg
-  other_images:
-  - /assets/img/11481783/2.jpg
-  - /assets/img/11481783/3.jpg
-  - /assets/img/11481783/4.jpg
-  - /assets/img/11481783/5.jpg
-
-- title: Clifford Brown And Max Roach - At Basin Street
-  description: 1st press '56 mono. Deep groove blue drummer label.
-  condition_vinyl: VG+
-  condition_cover: NM
-  price: 400
-  sold: false
-  for_sale: false
-  label: EmArcy
-  catalog: MG 36070
-  year: 1956
-  discogs_url: https://www.discogs.com/release/6487881
-  front_image: /assets/img/6487881/1.jpg
-  other_images:
-  - /assets/img/6487881/2.jpg
-  - /assets/img/6487881/3.jpg
-  - /assets/img/6487881/4.jpg
-  - /assets/img/6487881/5.jpg
-
 - title: Max Roach Quintet - Max Roach + 4 On The Chicago Scene
   description: 1st press '58 mono. Deep groove drummer label. Clean EX vinyl.
   condition_vinyl: EX
@@ -3170,23 +3731,77 @@
   - /assets/img/4337783/4.jpg
   - /assets/img/4337783/5.jpg
 
-- title: Clifford Brown And Max Roach - Clifford Brown And Max Roach
-  description: 1st press '55 mono with deep groove drummer logo on labels. Black and white printing back cover. EX vinyl, and immaculate cover!
+- title: Oliver Nelson - More Blues And The Abstract Truth
+  description: Early US stereo pressing from '65.
   condition_vinyl: EX
-  condition_cover: NM
-  price: 1250
-  sold: false
-  for_sale: false
-  label: EmArcy, EmArcy
-  catalog: MG 36036, MG-36036
-  year: 1955
-  discogs_url: https://www.discogs.com/release/19125328
-  front_image: /assets/img/19125328/1.jpg
+  condition_cover: EX
+  price: 500
+  sold: true
+  for_sale: true
+  label: Impulse!
+  catalog: AS-75
+  year: 1965
+  discogs_url: https://www.discogs.com/release/16211381
+  front_image: /assets/img/16211381/1.jpg
   other_images:
-  - /assets/img/19125328/2.jpg
-  - /assets/img/19125328/3.jpg
-  - /assets/img/19125328/4.jpg
-  - /assets/img/19125328/5.jpg
+  - /assets/img/16211381/2.jpg
+  - /assets/img/16211381/3.jpg
+  - /assets/img/16211381/4.jpg
+  - /assets/img/16211381/5.jpg
+
+- title: Marion Brown - Three For Shepp
+  description: US '68 pressing. Cover in great shape with original inner sleeve. Vinyl has some hairlines, but nothing deep. Hand-etched matrix numbers on dead-wax, no VAN GELDER stamp.
+  condition_vinyl: VG(+)
+  condition_cover: EX
+  price: 400
+  sold: true
+  for_sale: true
+  label: Impulse!, ABC Records
+  catalog: AS-9139
+  year: 1968
+  discogs_url: https://www.discogs.com/release/6178535
+  front_image: /assets/img/6178535/1.jpg
+  other_images:
+  - /assets/img/6178535/2.jpg
+  - /assets/img/6178535/3.jpg
+  - /assets/img/6178535/4.jpg
+  - /assets/img/6178535/5.jpg
+
+- title: Eric Dolphy - Here And There
+  description: 1st press '66 mono. VAN GELDER. Side 1 VG+. Some hairlines on side 2, not deep. Plays nice.
+  condition_vinyl: VG(+)
+  condition_cover: VG+
+  price: 400
+  sold: true
+  for_sale: true
+  label: Prestige
+  catalog: PR 7382
+  year: 1966
+  discogs_url: https://www.discogs.com/release/3174945
+  front_image: /assets/img/3174945/1.jpg
+  other_images:
+  - /assets/img/3174945/2.jpg
+  - /assets/img/3174945/3.jpg
+  - /assets/img/3174945/4.jpg
+  - /assets/img/3174945/5.jpg
+
+- title: Jackie McLean - New And Old Gospel
+  description: ''
+  condition_vinyl: VG+
+  condition_cover: VG+
+  price: 400
+  sold: true
+  for_sale: true
+  label: Blue Note
+  catalog: BST 84262
+  year: 1968
+  discogs_url: https://www.discogs.com/release/2344617
+  front_image: /assets/img/2344617/1.jpg
+  other_images:
+  - /assets/img/2344617/2.jpg
+  - /assets/img/2344617/3.jpg
+  - /assets/img/2344617/4.jpg
+  - /assets/img/2344617/5.jpg
 
 - title: Max Roach Quintet - Max Roach + 4 At Newport
   description: 1st press '58 mono. Blue deep groove with big drummer label. No special remarks, strong copy.
@@ -3278,117 +3893,6 @@
 #   - /assets/img/new_york_art_quartet/4.jpg
 #   - /assets/img/new_york_art_quartet/5.jpg
 
-- title: Shelly Manne - 2-3-4
-  description: ''
-  condition_vinyl: VG
-  condition_cover: VG
-  price: 200
-  sold: false
-  for_sale: true
-  label: Impulse!
-  catalog: A-20
-  year: 1962
-  discogs_url: https://www.discogs.com/release/735373
-  front_image: /assets/img/735373/1.jpg
-  other_images:
-  - /assets/img/735373/2.jpg
-  - /assets/img/735373/3.jpg
-  - /assets/img/735373/4.jpg
-  - /assets/img/735373/5.jpg
-
-- title: McCoy Tyner Trio With Roy Haynes And Henry Grimes - Reaching Fourth
-  description: ''
-  condition_vinyl: EX
-  condition_cover: VG+
-  price: 1250
-  sold: true
-  for_sale: true
-  label: Impulse!
-  catalog: A-33
-  year: 1963
-  discogs_url: https://www.discogs.com/release/4237646
-  front_image: /assets/img/4237646/1.jpg
-  other_images:
-  - /assets/img/4237646/2.jpg
-  - /assets/img/4237646/3.jpg
-  - /assets/img/4237646/4.jpg
-  - /assets/img/4237646/5.jpg
-
-- title: Oliver Nelson - The Blues And The Abstract Truth
-  description: Repress stereo.
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 800
-  sold: true
-  for_sale: true
-  label: Impulse!
-  catalog: AS-5
-  year: 1965
-  discogs_url: https://www.discogs.com/release/1172029
-  front_image: /assets/img/1172029/1.jpg
-  other_images:
-  - /assets/img/1172029/2.jpg
-  - /assets/img/1172029/3.jpg
-  - /assets/img/1172029/4.jpg
-  - /assets/img/1172029/5.jpg
-
-- title: Oliver Nelson - More Blues And The Abstract Truth
-  description: Early US stereo pressing from '65.
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 500
-  sold: true
-  for_sale: true
-  label: Impulse!
-  catalog: AS-75
-  year: 1965
-  discogs_url: https://www.discogs.com/release/16211381
-  front_image: /assets/img/16211381/1.jpg
-  other_images:
-  - /assets/img/16211381/2.jpg
-  - /assets/img/16211381/3.jpg
-  - /assets/img/16211381/4.jpg
-  - /assets/img/16211381/5.jpg
-
-- title: Elvin Jones And Richard Davis (2) - Heavy Sounds
-  description: ''
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 1500
-  sold: true
-  for_sale: true
-  label: Impulse!, ABC Records
-  catalog: AS-9160
-  year: 1968
-  discogs_url: https://www.discogs.com/release/27120678
-  front_image: /assets/img/27120678/1.jpg
-  other_images:
-  - /assets/img/27120678/2.jpg
-  - /assets/img/27120678/3.jpg
-  - /assets/img/27120678/4.jpg
-  - /assets/img/27120678/5.jpg
-  - /assets/img/27120678/6.jpg
-  - /assets/img/27120678/7.jpg
-  - /assets/img/27120678/8.jpg
-
-# - title: John Coltrane - Impressions
-#   description: ''
-#   condition_vinyl: VG+
-#   condition_cover: VG+
-#   price: 199
-#   sold: false
-#   for_sale: true
-#   label: Impulse!, Impulse!
-#   catalog: A-42, AS-42
-#   year: 1963
-#   discogs_url: https://www.discogs.com/release/12226742
-#   front_image: /assets/img/impressions/1.jpg
-#   other_images:
-#   - /assets/img/impressions/2.jpg
-#   - /assets/img/impressions/3.jpg
-#   - /assets/img/impressions/4.jpg
-#   - /assets/img/impressions/5.jpg
-
 - title: Various - The New Wave In Jazz
   description: ''
   condition_vinyl: VG+
@@ -3407,513 +3911,3 @@
   - /assets/img/2015447/4.jpg
   - /assets/img/2015447/5.jpg
   - /assets/img/2015447/6.jpg
-
-
-- title: Clifford Jordan Quartet - Bearcat
-  description: 1st press '62 mono. Immaculate copy, just little wear bottom left corner of cover.
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 2000
-  sold: true
-  for_sale: true
-  label: Jazzland
-  catalog: JLP 69
-  year: 1962
-  discogs_url: https://www.discogs.com/release/10072263
-  front_image: /assets/img/10072263/1.jpg
-  other_images:
-  - /assets/img/10072263/2.jpg
-  - /assets/img/10072263/3.jpg
-  - /assets/img/10072263/4.jpg
-  - /assets/img/10072263/5.jpg
-
-- title: John Jenkins (2) / Clifford Jordan / Bobby Timmons - Jenkins, Jordan And Timmons
-  description: 1st press '60 mono. Wide deep groove with abbey small ring on side B. Plays EX mostly, with original wax inner sleeve. Old german price sticker on front that I haven't removed because it looks cool (says DM 9.80). Cover has little bit corner wear.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 8500
-  sold: true
-  for_sale: true
-  label: New Jazz
-  catalog: NJLP 8232
-  year: 1960
-  discogs_url: https://www.discogs.com/release/4656163
-  front_image: /assets/img/4656163/1.jpg
-  other_images:
-  - /assets/img/4656163/2.jpg
-  - /assets/img/4656163/3.jpg
-  - /assets/img/4656163/4.jpg
-  - /assets/img/4656163/5.jpg
-
-- title: Steve Lacy With Don Cherry - Evidence
-  description: 2nd press '63 mono with Textured cover (like the 1st pressing). VG+ overall with strong cover, just a brown stain lower left corner. Remember that these pressings has some hizz due to recycled vinyl.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 1250
-  sold: true
-  for_sale: true
-  label: New Jazz, New Jazz
-  catalog: NJLP 8271, NJ 8271
-  year: 1963
-  discogs_url: https://www.discogs.com/release/519417
-  front_image: /assets/img/519417/1.jpg
-  other_images:
-  - /assets/img/519417/2.jpg
-  - /assets/img/519417/3.jpg
-  - /assets/img/519417/4.jpg
-  - /assets/img/519417/5.jpg
-  - /assets/img/519417/6.jpg
-
-- title: Phil Woods / Donald Byrd - The Young Bloods
-  description: 1st press '56 mono. RVG in dead-wax. Strong VG copy. In reality plays VG+ all around, but track 3 side 1 plays VG the whole track due to a white'ish mark (plays better than it looks, no skips or loud pops). Cover is a bit worn on seams and spine and have little tape on corners, but presentable for sure.
-  condition_vinyl: VG(+)
-  condition_cover: VG
-  price: 1500
-  sold: true
-  for_sale: true
-  label: Prestige
-  catalog: LP 7080
-  year: 1956
-  discogs_url: https://www.discogs.com/release/4814406
-  front_image: /assets/img/4814406/1.jpg
-  other_images:
-  - /assets/img/4814406/2.jpg
-  - /assets/img/4814406/3.jpg
-  - /assets/img/4814406/4.jpg
-  - /assets/img/4814406/5.jpg
-
-- title: Art Farmer / Donald Byrd - 2 Trumpets
-  description: 1st press '56 mono. Abbey small pressing ring side B. RVG hand etched. Small name stamp on back cover upper right and label side A. Cover has some wear to corners, and some flaking on spine.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 2500
-  sold: true
-  for_sale: true
-  label: Prestige
-  catalog: PRLP 7062
-  year: 1956
-  discogs_url: https://www.discogs.com/release/4976202
-  front_image: /assets/img/4976202/1.jpg
-  other_images:
-  - /assets/img/4976202/2.jpg
-  - /assets/img/4976202/3.jpg
-  - /assets/img/4976202/4.jpg
-  - /assets/img/4976202/5.jpg
-
-- title: The Red Garland Trio With Paul Chambers (3) And Art Taylor - A Garland Of Red
-  description: 1st press '56 mono. Strong VG+ all around both cover and vinyl, really nice. Littlebit wear top spine.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 4500
-  sold: true
-  for_sale: true
-  label: Prestige
-  catalog: PRLP 7064
-  year: 1956
-  discogs_url: https://www.discogs.com/release/7273801
-  front_image: /assets/img/7273801/1.jpg
-  other_images:
-  - /assets/img/7273801/2.jpg
-  - /assets/img/7273801/3.jpg
-  - /assets/img/7273801/4.jpg
-  - /assets/img/7273801/5.jpg
-
-- title: Gene Ammons - Blue Gene
-  description: 1st press '58 mono. Bergenfield labels with RVG in dead-wax.
-  condition_vinyl: VG+
-  condition_cover: NM
-  price: 1000
-  sold: true
-  for_sale: true
-  label: Prestige
-  catalog: PRLP 7146
-  year: 1958
-  discogs_url: https://www.discogs.com/release/2078516
-  front_image: /assets/img/2078516/1.jpg
-  other_images:
-  - /assets/img/2078516/2.jpg
-  - /assets/img/2078516/3.jpg
-  - /assets/img/2078516/4.jpg
-
-- title: The Miles Davis Quintet - Workin' With The Miles Davis Quintet
-  description: 1st press '59 promo mono. Small abbey pressing ring on side B. "Preview copy"-stamp on back. "Jazz"-stamp on label side A. Vinyl plays nice, but some ticks and with faint background. Marker on labels, and back cover.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 2500
-  sold: true
-  for_sale: false
-  label: Prestige
-  catalog: PRLP 7166
-  year: 1959
-  discogs_url: https://www.discogs.com/release/1966591
-  front_image: /assets/img/1966591/1.jpg
-  other_images:
-  - /assets/img/1966591/2.jpg
-  - /assets/img/1966591/3.jpg
-  - /assets/img/1966591/4.jpg
-  - /assets/img/1966591/5.jpg
-
-- title: Phil Woods Septet - Pairing Off
-  description: 1st abbey press '56 mono. Plain VG+ all-around. Some warp to cover, but not to vinyl. "Not for sale"-stamp on back cover.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 2500
-  sold: true
-  for_sale: true
-  label: Prestige
-  catalog: PRLP-7046
-  year: 1956
-  discogs_url: https://www.discogs.com/release/2747092
-  front_image: /assets/img/2747092/1.jpg
-  other_images:
-  - /assets/img/2747092/2.jpg
-  - /assets/img/2747092/3.jpg
-  - /assets/img/2747092/4.jpg
-  - /assets/img/2747092/5.jpg
-  - /assets/img/2747092/6.jpg
-
-- title: George Wallington Quintet - Jazz For The Carriage Trade
-  description: 1st press '56 mono. RVG hand-etched in dead-wax. Nice VG+ copy. Cover has some seam wear and light creasing front cover.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 2500
-  sold: false
-  for_sale: false
-  label: Prestige, Prestige
-  catalog: 7032, PRLP 7032
-  year: 1956
-  discogs_url: https://www.discogs.com/release/2186328
-  front_image: /assets/img/2186328/1.jpg
-  other_images:
-  - /assets/img/2186328/2.jpg
-  - /assets/img/2186328/3.jpg
-  - /assets/img/2186328/4.jpg
-  - /assets/img/2186328/5.jpg
-
-- title: The Miles Davis Quintet - Cookin' With The Miles Davis Quintet
-  description: 1st press '57 mono. Deep groove fireworks label with no Abbey small pressing ring (i.e. first press). Vinyl plays VG+ or better, but looks VG-. Bergenfield N.J. cover variant.
-  condition_vinyl: VG(+)
-  condition_cover: EX
-  price: 2000
-  sold: true
-  for_sale: false
-  label: Prestige, Prestige
-  catalog: 7094, PRLP 7094
-  year: 1957
-  discogs_url: https://www.discogs.com/release/1599431
-  front_image: /assets/img/1599431/1.jpg
-  other_images:
-  - /assets/img/1599431/2.jpg
-  - /assets/img/1599431/3.jpg
-  - /assets/img/1599431/4.jpg
-  - /assets/img/1599431/5.jpg
-
-- title: The Miles Davis Quintet - Steamin' With The Miles Davis Quintet
-  description: 1st press '61 mono. Very clean copy both cover and vinyl.
-  condition_vinyl: VG+
-  condition_cover: EX
-  price: 1500
-  sold: true
-  for_sale: true
-  label: Prestige, Prestige
-  catalog: 7200, PRLP 7200
-  year: 1961
-  discogs_url: https://www.discogs.com/release/1488139
-  front_image: /assets/img/1488139/1.jpg
-  other_images:
-  - /assets/img/1488139/2.jpg
-  - /assets/img/1488139/3.jpg
-  - /assets/img/1488139/4.jpg
-  - /assets/img/1488139/5.jpg
-
-- title: The Eddie Davis-Johnny Griffin Quintet - The Tenor Scene (A Live Recording At Minton's Playhouse)
-  description: 1st press '61 mono. RVG in dead-wax. Plain VG+ copy. Start of a not very visible split middle of bottom seam.
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 1000
-  sold: true
-  for_sale: true
-  label: Prestige, Prestige
-  catalog: PRLP 7191, Prestige 7191
-  year: 1961
-  discogs_url: https://www.discogs.com/release/2943978
-  front_image: /assets/img/2943978/1.jpg
-  other_images:
-  - /assets/img/2943978/2.jpg
-  - /assets/img/2943978/3.jpg
-  - /assets/img/2943978/4.jpg
-  - /assets/img/2943978/5.jpg
-
-# - title: Appaloosa Mainstream Ensemble - Andresen Songbook
-#   description: ''
-#   condition_vinyl: VG+
-#   condition_cover: G+
-#   price: 199
-#   sold: false
-#   for_sale: true
-#   label: RCA Victor
-#   catalog: PL 40 166
-#   year: 1979
-#   discogs_url: https://www.discogs.com/release/8991727
-#   front_image: /assets/img/andresen_songbook/1.jpg
-#   other_images:
-#   - /assets/img/andresen_songbook/2.jpg
-#   - /assets/img/andresen_songbook/3.jpg
-#   - /assets/img/andresen_songbook/4.jpg
-#   - /assets/img/andresen_songbook/5.jpg
-
-# - title: George Wallington Trio - The George Wallington Trio
-#   description: ''
-#   condition_vinyl: VG+
-#   condition_cover: VG+
-#   price: 199
-#   sold: false
-#   for_sale: true
-#   label: Savoy Records
-#   catalog: MG-12081
-#   year: 1956
-#   discogs_url: https://www.discogs.com/release/6941060
-#   front_image: /assets/img/the_george_wallington_trio/1.jpg
-#   other_images:
-#   - /assets/img/the_george_wallington_trio/2.jpg
-#   - /assets/img/the_george_wallington_trio/3.jpg
-#   - /assets/img/the_george_wallington_trio/4.jpg
-#   - /assets/img/the_george_wallington_trio/5.jpg
-
-- title: Yusef Lateef / A.K. Salim - Stable Mates
-  description: 1st press '57 mono. As clean as it gets.
-  condition_vinyl: EX
-  condition_cover: EX
-  price: 2000
-  sold: true
-  for_sale: true
-  label: Savoy Records, Savoy Records
-  catalog: MG 1211J, MG-12115
-  year: 1957
-  discogs_url: https://www.discogs.com/release/4987613
-  front_image: /assets/img/4987613/1.jpg
-  other_images:
-  - /assets/img/4987613/2.jpg
-  - /assets/img/4987613/3.jpg
-  - /assets/img/4987613/4.jpg
-  - /assets/img/4987613/5.jpg
-
-# - title: Howard McGhee - Milt Jackson - Howard McGhee Et Milt Jackson
-#   description: ''
-#   condition_vinyl: VG+
-#   condition_cover: VG+
-#   price: 199
-#   sold: false
-#   for_sale: true
-#   label: Savoy-Musidisc, Savoy-Musidisc, Savoy-Musidisc
-#   catalog: SA 6017, 30 SA 6017, 6017
-#   year: 0
-#   discogs_url: https://www.discogs.com/release/2760338
-#   front_image: /assets/img/howard_mcghee_et_milt_jackson/1.jpg
-#   other_images:
-#   - /assets/img/howard_mcghee_et_milt_jackson/2.jpg
-#   - /assets/img/howard_mcghee_et_milt_jackson/3.jpg
-#   - /assets/img/howard_mcghee_et_milt_jackson/4.jpg
-#   - /assets/img/howard_mcghee_et_milt_jackson/5.jpg
-
-# - title: Curtis Fuller's Quintet - Blues-ette
-#   description: ''
-#   condition_vinyl: VG+
-#   condition_cover: VG+
-#   price: 199
-#   sold: false
-#   for_sale: true
-#   label: Savoy-Musidisc, Savoy-Musidisc, Savoy-Musidisc
-#   catalog: SA 6022, 30 SA 6022, 6022
-#   year: 0
-#   discogs_url: https://www.discogs.com/release/5519793
-#   front_image: /assets/img/5519793/1.jpg
-#   other_images:
-#   - /assets/img/5519793/2.jpg
-#   - /assets/img/5519793/3.jpg
-#   - /assets/img/5519793/4.jpg
-#   - /assets/img/5519793/5.jpg
-
-- title: Cecil Payne - Zodiac (The Music Of Cecil Payne)
-  description: 1st press '73 stereo. Clean copy, just faint wear/creasing corners of cover.
-  condition_vinyl: EX
-  condition_cover: VG+
-  price: 1250
-  sold: true
-  for_sale: true
-  label: Strata-East
-  catalog: SES-19734
-  year: 1973
-  discogs_url: https://www.discogs.com/release/1013101
-  front_image: /assets/img/1013101/1.jpg
-  other_images:
-  - /assets/img/1013101/2.jpg
-  - /assets/img/1013101/3.jpg
-  - /assets/img/1013101/4.jpg
-  - /assets/img/1013101/5.jpg
-
-# - title: The Norwegian Big Band Conducted By Kjell Karlsen - Day In, Night Out
-#   description: ''
-#   condition_vinyl: VG+
-#   condition_cover: VG+
-#   price: 199
-#   sold: false
-#   for_sale: true
-#   label: Talent (2)
-#   catalog: TLS 4016
-#   year: 1976
-#   discogs_url: https://www.discogs.com/release/1027893
-#   front_image: /assets/img/day_in_night_out/1.jpg
-#   other_images:
-#   - /assets/img/day_in_night_out/2.jpg
-#   - /assets/img/day_in_night_out/3.jpg
-#   - /assets/img/day_in_night_out/4.jpg
-#   - /assets/img/day_in_night_out/5.jpg
-
-# - title: The Norwegian Big Band Conducted By Kjell Karlsen - Day In, Night Out
-#   description: ''
-#   condition_vinyl: VG+
-#   condition_cover: VG+
-#   price: 199
-#   sold: false
-#   for_sale: true
-#   label: Talent (2)
-#   catalog: TLS 4016
-#   year: 1976
-#   discogs_url: https://www.discogs.com/release/1027893
-#   front_image: /assets/img/day_in_night_out/1.jpg
-#   other_images:
-#   - /assets/img/day_in_night_out/2.jpg
-#   - /assets/img/day_in_night_out/3.jpg
-#   - /assets/img/day_in_night_out/4.jpg
-#   - /assets/img/day_in_night_out/5.jpg
-
-- title: Booker Little - Booker Little
-  description: First pressing mono '60. Great condition, but split top right (can be fixed easily).
-  condition_vinyl: EX
-  condition_cover: VG+
-  price: 2250
-  sold: true
-  for_sale: true
-  label: Time Records (3)
-  catalog: '52011'
-  year: 1960
-  discogs_url: https://www.discogs.com/release/4204393
-  front_image: /assets/img/4204393/1.jpg
-  other_images:
-  - /assets/img/4204393/2.jpg
-  - /assets/img/4204393/3.jpg
-  - /assets/img/4204393/4.jpg
-  - /assets/img/4204393/5.jpg
-
-- title: Chick Corea - Tones For Joan's Bones
-  description: ''
-  condition_vinyl: EX
-  condition_cover: NM
-  price: 750
-  sold: false
-  for_sale: false
-  label: Vortex Records (2)
-  catalog: '2004'
-  year: 1968
-  discogs_url: https://www.discogs.com/release/5417384
-  front_image: /assets/img/5417384/1.jpg
-  other_images:
-  - /assets/img/5417384/2.jpg
-  - /assets/img/5417384/3.jpg
-  - /assets/img/5417384/4.jpg
-
-- title: The Prestige All Stars - All Night Long
-  description: 1st pressing '57 mono. Vinyl plays great (VG+ on both sides), but looks horrible on side A (some nasty surface marks, but not deep since the sound is good). No skips. Some flaking on spine and seams, and lamination peel on mouth, but nice cover overall.
-  condition_vinyl: VG
-  condition_cover: VG
-  price: 500
-  sold: false
-  for_sale: false
-  label: Prestige, Prestige
-  catalog: LP 7073, PRLP 7073
-  year: 1957
-  discogs_url: https://www.discogs.com/release/1603958
-  front_image: /assets/img/1603958/1.jpg
-  other_images:
-  - /assets/img/1603958/2.jpg
-  - /assets/img/1603958/3.jpg
-  - /assets/img/1603958/4.jpg
-  - /assets/img/1603958/5.jpg
-
-- title: The Donald Byrd Quintet - Byrd In Paris
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 8000
-  sold: false
-  for_sale: true
-  label: Brunswick
-  catalog: 87 903
-  year: 1958
-  discogs_url: https://www.discogs.com/release/3761438
-  front_image: /assets/img/3761438/1.jpg
-  other_images:
-  - /assets/img/3761438/2.jpg
-  - /assets/img/3761438/3.jpg
-  - /assets/img/3761438/4.jpg
-  - /assets/img/3761438/5.jpg
-  - /assets/img/3761438/6.jpg
-  - /assets/img/3761438/7.jpg
-
-- title: The Miles Davis Quintet - Steamin' With The Miles Davis Quintet
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 1250
-  sold: false
-  for_sale: true
-  label: Barclay, Prestige
-  catalog: 84 087, PRLP 7200
-  year: 1962
-  discogs_url: https://www.discogs.com/release/7073526
-  front_image: /assets/img/7073526/1.jpg
-  other_images:
-  - /assets/img/7073526/2.jpg
-  - /assets/img/7073526/3.jpg
-  - /assets/img/7073526/4.jpg
-  - /assets/img/7073526/5.jpg
-
-- title: Sonny Criss - Mr Blues Pour Flirter
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 1250
-  sold: false
-  for_sale: true
-  label: Brunswick
-  catalog: 87 519
-  year: 1963
-  discogs_url: https://www.discogs.com/release/4799457
-  front_image: /assets/img/4799457/1.jpg
-  other_images:
-  - /assets/img/4799457/2.jpg
-  - /assets/img/4799457/3.jpg
-  - /assets/img/4799457/4.jpg
-  - /assets/img/4799457/5.jpg
-  - /assets/img/4799457/6.jpg
-
-- title: Miles Davis - Volume 2
-  description:
-  condition_vinyl: VG+
-  condition_cover: VG+
-  price: 2250
-  sold: false
-  for_sale: true
-  label: Blue Note
-  catalog: BLP 1502
-  year: 1956
-  discogs_url: https://www.discogs.com/release/2108054
-  front_image: /assets/img/2108054/1.jpg
-  other_images:
-  - /assets/img/2108054/2.jpg
-  - /assets/img/2108054/3.jpg
-  - /assets/img/2108054/4.jpg
-  - /assets/img/2108054/5.jpg
-  - /assets/img/2108054/6.jpg
-  - /assets/img/2108054/7.jpg

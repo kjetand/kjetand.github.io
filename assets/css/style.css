@@ -210,6 +210,8 @@ main { padding: .6rem var(--gutter) 4rem; }
   background: var(--stock); color: #2b2019;
   box-shadow: 12px 12px 0 var(--mustard);
 }
+.detail:focus { outline: none; }
+.detail__close { -webkit-tap-highlight-color: transparent; }
 .detail::backdrop { background: rgba(30, 10, 25, .82); }
 .detail[open] { animation: drop .25s ease-out; }
 @keyframes drop { from { opacity: 0; transform: translateY(12px); } }

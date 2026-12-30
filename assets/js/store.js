@@ -147,7 +147,10 @@
     }
 
     document.title = `${r.title} · ${siteTitle}`;
-    if (!dlg.open) dlg.showModal();
+    if (!dlg.open) {
+      dlg.showModal();
+      dlg.focus();   // otherwise the browser focuses the X and draws a focus ring around it
+    }
   }
 
   const siteTitle = document.title;

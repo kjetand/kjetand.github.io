@@ -5,11 +5,13 @@ layout: default
 {%- assign tl = site.data.timelines[page.data_file] -%}
 {% include timeline-art.svg %}
 {% include {{ page.covers }} %}
-<article class="tl {{ page.palette }}" id="tl" data-from="{{ tl.range[0] }}" data-to="{{ tl.range[1] }}"{% if tl.phone %} data-phone="{{ tl.phone | join: ',' }}"{% endif %}>
+{% if page.more %}{% include {{ page.more }} %}{% endif %}
+{% for s in page.shared %}{% capture file %}shared-covers/{{ s }}.svg{% endcapture %}{% include {{ file }} %}{% endfor %}
+<article class="tl {{ page.palette }}" id="tl" data-from="{{ tl.range[0] }}" data-to="{{ tl.range[1] }}"{% if tl.start %} data-start="{{ tl.start | join: ',' }}"{% endif %}{% if tl.phone %} data-phone="{{ tl.phone | join: ',' }}"{% endif %}>
   <header class="tl__head">
     {% assign words = page.title | split: ' ' %}
     {% assign long = false %}{% for w in words %}{% if w.size > 6 %}{% assign long = true %}{% endif %}{% endfor %}
-    <h1 class="tl__title{% if long %} tl__title--long{% endif %}">{% for w in words %}<span>{{ w }}</span> {% endfor %}</h1>
+    <h1 class="tl__title{% if long %} tl__title--long{% elsif words[0].size > 5 %} tl__title--wide{% endif %}">{% for w in words %}<span>{{ w }}</span> {% endfor %}</h1>
     <p class="tl__sub">{{ page.subtitle }}</p>
     {% include {{ page.portrait }} %}
     <div class="tl__tools">
@@ -36,22 +38,24 @@ layout: default
     </div>
     {% assign rows = "records,live,guest,milestones" | split: "," %}
     {% for key in rows %}
+    {% if tl[key].size == 0 %}{% continue %}{% endif %}
     <section class="tl__row tl__row--{{ key }}">
       <h2>{% case key %}{% when "records" %}Records{% when "live" %}Live{% when "guest" %}With others{% else %}Milestones{% endcase %}</h2>
       <ul data-row="{{ key }}">
         {% for i in tl[key] %}
         <li data-date="{{ i.date }}"{% if i.to %} data-to="{{ i.to }}"{% endif %}>
           <button type="button" class="tl__item">
-            {% if key == "records" %}<svg class="tl__cover" aria-hidden="true"><use href="#art-{{ i.art }}"/></svg>{% endif %}
+            {% if i.art %}<svg class="tl__cover" aria-hidden="true"><use href="#art-{{ i.art }}"/></svg>{% endif %}
             <b>{{ i.title }}</b> {% if key == "guest" %}<span>{{ i.by }}</span>{% else %}<span>{% if i.when %}{{ i.when }}{% else %}{{ i.date | slice: 0, 4 }}{% endif %}</span>{% endif %}
           </button>
           <div class="tl__info" hidden>
-            <svg aria-hidden="true"><use href="#art-{% case key %}{% when "records" %}{{ i.art }}{% when "live" %}live{% when "guest" %}guest{% else %}milestone{% endcase %}"/></svg>
+            <svg aria-hidden="true"><use href="#art-{% if i.art %}{{ i.art }}{% else %}{% case key %}{% when "live" %}live{% when "guest" %}guest{% else %}milestone{% endcase %}{% endif %}"/></svg>
             <div>
               <h3>{{ i.title }}</h3>
               <p class="tl__meta">{% if i.by %}{{ i.by }} · {% endif %}{% if key == "records" or key == "guest" %}Recorded {% endif %}<time data-label="{{ i.sessions | default: i.when }}">{{ i.date }}</time>{% if i.issue %} · {{ i.issue }}{% endif %}</p>
               {% if i.text %}<p>{{ i.text }}</p>{% endif %}
-              {% if i.shop %}{% capture folder %}/img/{{ i.shop }}/{% endcapture %}{% for r in site.data.records %}{% if r.front_image contains folder %}{% unless r.sold %}{% capture slug %}{{ r.title | append: ' ' | append: r.catalog | slugify }}{% endcapture %}<p><a class="tl__shop" href="{{ '/' | relative_url }}#{{ slug }}">For sale here: {{ r.label | split: ', ' | first }} {{ r.catalog | split: ', ' | first }}, {{ r.price }},-</a></p>{% endunless %}{% endif %}{% endfor %}{% endif %}
+              {% if i.discogs %}<p><a class="tl__discogs" href="https://www.discogs.com/{{ i.discogs }}" target="_blank" rel="noopener">See it on Discogs</a></p>{% endif %}
+              {% if i.shop %}{% capture folder %}/img/{{ i.shop }}/{% endcapture %}{% for r in site.data.records %}{% if r.front_image contains folder %}{% unless r.sold %}{% capture slug %}{{ r.title | append: ' ' | append: r.catalog | slugify }}{% endcapture %}<p><a class="tl__shop" href="{{ '/' | relative_url }}#{{ slug }}">For sale here: {% assign lab = r.label | split: ', ' | first %}{% assign cat = r.catalog | split: ', ' | first %}{% unless cat contains lab %}{{ lab }} {% endunless %}{{ cat }}, {{ r.price }},-</a></p>{% endunless %}{% endif %}{% endfor %}{% endif %}
             </div>
           </div>
         </li>

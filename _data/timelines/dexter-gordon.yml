@@ -1,0 +1,59 @@
+# Timeline of Dexter Gordon. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1940, 1991]
+start: [1960, 1979]     # the years wide screens start with
+phone: [1961.1, 1963.6]  # the years phones start with
+eras:
+  - { name: Big Bands and Bebop, from: 1940, to: 1952.8, color: c }
+  - { name: Lost Decade, from: 1952.8, to: 1960.7, color: e }
+  - { name: Blue Note, from: 1960.7, to: 1965.6, color: b }
+  - { name: Copenhagen, from: 1965.6, to: 1976.8, color: a }
+  - { name: Homecoming, from: 1976.8, to: 1984, color: d }
+  - { name: Round Midnight, from: 1984, to: 1991, color: c }
+
+records:
+  - { art: d-daddy, title: "Daddy Plays the Horn", date: 1955-09-18, issue: "Bethlehem BCP-36, 1955", discogs: master/524516, text: "With Kenny Drew, Leroy Vinnegar and Larance Marable, in his only good year of the decade." }
+  - { art: d-hotcool, title: "Dexter Blows Hot and Cool", date: 1955-11, sessions: "1955", issue: "Dootone DL-207, 1955", shop: 13402947, discogs: release/13402947, text: "On a small Los Angeles label, with Carl Perkins on piano. The original is very rare." }
+  - { art: d-resurg, title: "The Resurgence of Dexter Gordon", date: 1960-10-13, issue: "Jazzland JLP 29, 1960", discogs: master/454248, text: "The first album after years in and out of prison, produced by Cannonball Adderley." }
+  - { art: d-doin, title: "Doin' Allright", date: 1961-05-06, issue: "Blue Note BLP 4077, 1961", discogs: master/168322, text: "His first for Blue Note, with a young Freddie Hubbard." }
+  - { art: d-calling, title: "Dexter Calling…", date: 1961-05-09, issue: "Blue Note BLP 4083, 1962", discogs: release/2187498, text: "Three days later, with Kenny Drew, Paul Chambers and Philly Joe Jones." }
+  - { art: d-go, title: "Go!", date: 1962-08-27, issue: "Blue Note BLP 4112, 1962", discogs: release/3380665, text: "With Sonny Clark, Butch Warren and Billy Higgins. Cheese Cake opens the record." }
+  - { art: d-affair, title: "A Swingin' Affair", date: 1962-08-29, issue: "Blue Note BLP 4133, 1964", discogs: release/23379581, text: "The same band as on Go!, two days later." }
+  - { art: d-paris, title: "Our Man in Paris", date: 1963-05-23, issue: "Blue Note BLP 4146, 1963", discogs: release/15015675, text: "With Bud Powell, Pierre Michelot and Kenny Clarke." }
+  - { art: g-oneflight, title: "One Flight Up", date: 1964-06-02, issue: "Blue Note BLP 4176, 1965", discogs: master/168324, text: "Recorded in Paris with Donald Byrd. Tanya fills a whole side." }
+  - { art: d-club, title: "Clubhouse", date: 1965-05-27, issue: "Blue Note LT-989, 1979", discogs: master/332267, text: "With Freddie Hubbard and Barry Harris. It stayed in the vault for fourteen years." }
+  - { art: d-around, title: "Gettin' Around", date: 1965-05-28, sessions: "28 and 29 May 1965", issue: "Blue Note BLP 4204, 1966", discogs: release/3380709, text: "With Bobby Hutcherson. His last album for Blue Note in the sixties." }
+  - { art: d-panther, title: "The Panther!", date: 1970-07-07, issue: "Prestige PR 7829, 1970", discogs: master/332263, text: "Recorded in New York with Tommy Flanagan, Larry Ridley and Alan Dawson." }
+  - { art: g-capurange, title: "Ca'Purange", date: 1972-06-22, issue: "Prestige PR 10051, 1973", discogs: master/588496, text: "With Thad Jones, Hank Jones and a young Stanley Clarke." }
+  - { art: d-know, title: "More Than You Know", date: 1975-02-21, sessions: "21 to 23 February and 27 March 1975", issue: "SteepleChase SCS-1030, 1975", discogs: master/553166, text: "With an orchestra arranged by Palle Mikkelborg in Copenhagen." }
+  - { art: d-home, title: "Homecoming", date: 1976-12-11, sessions: "11 and 12 December 1976", issue: "Columbia PG 34650, 1977", discogs: master/168319, text: "A double album from the Village Vanguard, with Woody Shaw’s band." }
+  - { art: d-giant, title: "Sophisticated Giant", date: 1977-06, sessions: "June 1977", issue: "Columbia, 1977", discogs: master/168326, text: "Eleven musicians, arranged by Slide Hampton." }
+  - { art: d-manhattan, title: "Manhattan Symphonie", date: 1978-05-01, sessions: "1 to 4 May 1978", issue: "Columbia JC 35608, 1978", discogs: master/353279, text: "His working quartet with George Cables, Rufus Reid and Eddie Gladden." }
+
+live:
+  - { art: l-d-hunt, title: "The Hunt", date: 1947-07-06, text: "A long tenor battle with Wardell Gray at the Elks Auditorium in Los Angeles." }
+  - { art: l-d-montmartre64, title: "Montmartre", date: 1964-07, when: "1964", text: "Danish radio taped him at the club in Copenhagen all summer." }
+  - { art: l-d-montmartre67, title: "Back Home", date: 1967-07-20, when: "20 and 21 July 1967", text: "Two nights at the Montmartre with Kenny Drew, Niels-Henning Ørsted Pedersen and Albert Heath, released on Black Lion." }
+  - { art: l-d-montreux, title: "Montreux", date: 1970-06-18, text: "At the festival in Switzerland with Junior Mance." }
+  - { art: l-d-vanguard76, title: "Village Vanguard", date: 1976-12-11, when: "11 and 12 December 1976", text: "People queued round the block when he came home." }
+  - { art: l-d-keystone, title: "Keystone Korner", date: 1978-05, when: "May 1978", text: "A club in San Francisco. The tapes became Nights at the Keystone." }
+  - { art: l-griffin-7, title: "Carnegie Hall", date: 1978-09, when: "1978", text: "With Johnny Griffin as a guest." }
+
+guest:
+  - { art: g-levey, title: "This Time the Drum's on Me", by: "Stan Levey", date: 1955-09, when: "1955", issue: "Bethlehem BCP-37, 1956", discogs: master/582676, text: "With Conte Candoli and Frank Rosolino. It was later sold as Stanley the Steamer." }
+  - { art: g-pony, title: "Pony's Express", by: "Pony Poindexter", date: 1962-04, when: "1962", issue: "Epic LA 16035, 1962", discogs: release/1341226, text: "A saxophone section with Eric Dolphy, Phil Woods and Pepper Adams." }
+  - { art: g-takin, title: "Takin' Off", by: "Herbie Hancock", date: 1962-05-28, issue: "Blue Note, 1962", discogs: master/163780, text: "Hancock’s first album, with Freddie Hubbard. Watermelon Man was the hit." }
+  - { art: g-meeting, title: "The Meeting", by: "Jackie McLean", date: 1973-07-20, when: "20 and 21 July 1973", issue: "SteepleChase SCS-1006, 1974", discogs: master/326938, text: "Live at the Montmartre in Copenhagen." }
+  - { art: g-midnight, title: "Round Midnight", by: "Herbie Hancock", date: 1985-07, when: "July and August 1985", issue: "Columbia, 1986", discogs: master/301568, text: "The music from the film." }
+
+milestones:
+  - { title: "Lionel Hampton", date: 1940-12, when: "December 1940", text: "Seventeen years old, he leaves school in Los Angeles for the big band." }
+  - { title: "Billy Eckstine", date: 1944-12, when: "1944", text: "A star soloist in the singer’s bebop orchestra." }
+  - { title: "Savoy", date: 1945-10, when: "1945", text: "The first recordings under his own name in New York." }
+  - { title: "The Chase", date: 1947-06-12, when: "June 1947", text: "A record for Dial with Wardell Gray becomes a hit." }
+  - { title: "Prison", date: 1953-06, when: "1953 to 1955", text: "Drugs cost him most of the decade." }
+  - { title: "The Connection", date: 1960-06, when: "1960", text: "He acts and plays in the Los Angeles production of the play." }
+  - { title: "To Europe", date: 1962-09, when: "1962", text: "He goes to London for a job and ends up staying fourteen years, mostly in Copenhagen." }
+  - { title: "Round Midnight", date: 1986-10, when: "1986", text: "He plays a jazz musician in Paris in Bertrand Tavernier’s film, and is nominated for an Oscar." }
+  - { title: "Dies", date: 1990-04-25, text: "In Philadelphia, 67 years old." }

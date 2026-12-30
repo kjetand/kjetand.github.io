@@ -1,0 +1,51 @@
+# Timeline of Art Farmer. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1948, 2000]
+start: [1953, 1969]     # the years wide screens start with
+phone: [1959.25, 1960.85]  # the years phones start with
+eras:
+  - { name: "Los Angeles to New York", from: 1948, to: 1956, color: c }
+  - { name: "Hard Bop", from: 1956, to: 1959.8, color: a }
+  - { name: "The Jazztet", from: 1959.8, to: 1962.6, color: d }
+  - { name: "Flugelhorn", from: 1962.6, to: 1968, color: b }
+  - { name: "Vienna", from: 1968, to: 2000, color: e }
+
+records:
+  - { art: af-septet, title: "The Art Farmer Septet", date: 1953-07-02, sessions: "2 July 1953 and 7 June 1954", issue: "Prestige PRLP 7031, 1956", discogs: master/418373, text: "Work of Art, with arrangements by Quincy Jones and Gigi Gryce." }
+  - { art: two, title: "2 Trumpets", date: 1956-08-03, issue: "Prestige PRLP 7062, 1957", shop: 4976202, discogs: release/4976202, text: "Shared with Donald Byrd. Jackie McLean joins them on the fast tunes, and each trumpeter gets a ballad to himself." }
+  - { art: af-market, title: "Farmer's Market", date: 1956-11-23, issue: "New Jazz NJLP 8203, 1958", discogs: master/258192, text: "With Hank Mobley and Kenny Drew. His twin brother Addison plays bass." }
+  - { art: af-portrait, title: "Portrait of Art Farmer", date: 1958-04-19, sessions: "19 April and 1 May 1958", issue: "Contemporary C 3554, 1958", discogs: master/531172, text: "A quartet with Hank Jones and Roy Haynes." }
+  - { art: af-modern, title: "Modern Art", date: 1958-09-10, sessions: "10, 11 and 14 September 1958", issue: "United Artists UAL 4007, 1958", discogs: master/259199, text: "With Benny Golson and Bill Evans." }
+  - { art: af-shout, title: "Brass Shout", date: 1959-05-14, issue: "United Artists UAL 4047, 1959", discogs: master/347540, text: "Brass and rhythm only, arranged by Benny Golson." }
+  - { art: af-aztec, title: "The Aztec Suite", date: 1959-11, issue: "United Artists UAL 4062, 1959", discogs: master/889009, text: "A Latin suite by Chico O'Farrill." }
+  - { art: af-meet, title: "Meet the Jazztet", date: 1960-02-06, sessions: "6, 9 and 10 February 1960", issue: "Argo LP 664, 1960", discogs: master/120765, text: "The first record by the band he led with Benny Golson, and McCoy Tyner's first big job." }
+  - { art: af-city, title: "Big City Sounds", date: 1960-09-16, sessions: "16, 19 and 20 September 1960", issue: "Argo LP 672, 1960", discogs: master/511827, text: "Tom McIntosh and Cedar Walton have joined." }
+  - { art: af-art, title: "Art", date: 1960-09-21, sessions: "21 to 23 September 1960", issue: "Argo LP 678, 1961", discogs: master/407716, text: "Ballads with Tommy Flanagan. He often called it his own favourite." }
+  - { art: af-bird, title: "The Jazztet at Birdhouse", date: 1961-05-15, issue: "Argo LP 688, 1961", shop: 6829198, discogs: release/6829198, text: "Live in a Chicago club that served no alcohol." }
+  - { art: af-perc, title: "Perception", date: 1961-10-25, sessions: "25 to 27 October 1961", issue: "Argo LP 738, 1964", discogs: master/660083, text: "All on flugelhorn, which became his main horn." }
+  - { art: af-inter, title: "Interaction", date: 1963-07-25, sessions: "25 and 29 July, 1 August 1963", issue: "Atlantic 1412, 1963", discogs: master/224047, text: "The quartet with Jim Hall and no piano." }
+  - { art: af-half, title: "Live at the Half-Note", date: 1963-12-05, sessions: "5 to 7 December 1963", issue: "Atlantic 1421, 1964", discogs: master/540162, text: "The same quartet, with Steve Swallow and Walter Perkins." }
+  - { art: af-sweden, title: "To Sweden with Love", date: 1964-04-28, sessions: "28 and 30 April 1964", issue: "Atlantic 1430, 1964", discogs: master/301287, text: "Swedish folk songs, recorded in Stockholm." }
+  - { art: af-softly, title: "Sing Me Softly of the Blues", date: 1965-03-12, sessions: "12, 16 and 30 March 1965", issue: "Atlantic 1442, 1965", discogs: master/361792, text: "Tunes by Carla Bley, with Steve Kuhn on piano." }
+  - { art: af-crawl, title: "Crawl Space", date: 1977-01, issue: "CTI 7073, 1977", discogs: master/120760, text: "With Dave Grusin and Eric Gale." }
+
+live:
+  - { art: l-brown-stock, title: "Stockholm", date: 1953-09-15, text: "On tour with Lionel Hampton he slips out to record with Art Farmer and Swedish musicians, although Hampton had forbidden it." }
+  - { art: l-farmer-newport, title: "Newport", date: 1958-07-05, text: "You can see him in the film Jazz on a Summer's Day." }
+  - { art: l-fivespot59, title: "Five Spot", date: 1959-11-17, text: "The quartet comes to New York and splits the town in two. The Jazztet shares the bill. Two weeks became more than two months." }
+  - { art: l-farmer-boomers, title: "Boomers", date: 1976-05-14, text: "With Clifford Jordan and Cedar Walton." }
+
+guest:
+  - { art: s-stylings, title: "The Stylings of Silver", by: "Horace Silver", date: 1957-05-08, issue: "Blue Note BLP 1562, 1957", shop: 8476532, discogs: release/8476532, text: "With Art Farmer, Hank Mobley and Teddy Kotick." }
+  - { art: q-craft, title: "Cliff Craft", by: "Clifford Jordan", date: 1957-11-10, issue: "Blue Note BLP 1582, 1958", discogs: master/315467, text: "With Art Farmer and Sonny Clark." }
+  - { art: cf-vol3, title: "Curtis Fuller, Volume 3", by: "Curtis Fuller", date: 1957-12-01, issue: "Blue Note BLP 1583, 1960", discogs: master/467317, text: "With Art Farmer and Sonny Clark." }
+  - { art: s-further, title: "Further Explorations", by: "Horace Silver", date: 1958-01-13, issue: "Blue Note BLP 1589, 1958", discogs: master/239850, text: "Art Farmer again, now with Clifford Jordan on tenor." }
+
+milestones:
+  - { title: "Born in Council Bluffs", date: 1948-01, when: "21 August 1928", text: "In Iowa, with a twin brother, bassist Addison Farmer." }
+  - { title: "Farmer's Market", date: 1952-01-21, text: "Recorded with Wardell Gray, and his first well-known tune." }
+  - { title: "Addison dies", date: 1963-02-20 }
+  - { title: "Moves to Vienna", date: 1968, text: "To play in the Austrian radio orchestra." }
+  - { title: "NEA Jazz Master", date: 1999 }
+  - { title: "Dies in New York", date: 1999-10-04, text: "Seventy-one years old." }

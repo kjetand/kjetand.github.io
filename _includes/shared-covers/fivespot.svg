@@ -1,0 +1,23 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="art-fivespot" viewBox="0 0 100 100"><rect width="100" height="100" fill="#3a1840"/><g fill="#c795bd"><path d="M4 44L15 40L18 52L6 55ZM24 37L36 35L38 50L27 52ZM40 45L50 42L53 58L43 61ZM84 38L96 42L93 56L82 51ZM2 60L10 58L12 70L3 71ZM56 38L64 35L66 42L58 45ZM44 66L51 64L52 76L45 77Z"/></g><g fill="#8a5486"><path d="M17 36L23 34L25 42L18 44ZM76 40L82 38L83 47L77 48ZM38 34L46 33L47 40L39 42ZM88 60L98 58V72L89 74Z"/></g>
+    <text x="5" y="8" fill="#e0a526" font-family="Barlow Condensed,sans-serif" font-weight="600" font-size="5">NJ 8260 VOLUME 1.</text><path d="M79 4H95V9H79Z" fill="none" stroke="#e0a526"/><text x="5" y="26.500" fill="#fff8ea" font-family="Anton,Impact,sans-serif" font-size="9.600" textLength="90" lengthAdjust="spacingAndGlyphs">ERIC DOLPHY AT THE FIVE SPOT</text><text x="5" y="33" fill="#e0a526" font-family="Barlow Condensed,sans-serif" font-weight="600" font-size="5.200" textLength="90" lengthAdjust="spacingAndGlyphs">with BOOKER LITTLE, Mal Waldron, Richard Davis, Eddie Blackwell</text>
+    <svg x="0" y="48" width="50" height="52" viewBox="90 60 1300 1200" preserveAspectRatio="xMinYMax slice" class="mono-plum"><g>
+      <path class="d-sk1" d="M740 800L1090 590L1120 690L900 1010L760 1110L705 1180Z"/>
+      <path class="d-ink" d="M1085 655C1230 662 1370 640 1470 682C1560 722 1611 800 1611 880V1260H690L800 1050Z"/>
+      <path class="d-shirt" d="M1000 775L850 920L775 1080L705 1260H850L930 1010Z"/>
+      <path class="d-ink" d="M858 945L905 1000L868 1060L845 1260H745L825 1050Z"/>
+      <path class="d-ink" d="M546 400C540 240 660 92 870 88C1070 86 1178 225 1168 390C1162 500 1130 575 1102 640L930 640L840 400L738 240Z"/>
+      <path class="d-sk3" d="M575 300C640 232 740 215 822 240L850 385L900 485H970V640C930 740 860 815 750 850L600 812L592 765L618 715L558 700L582 640L542 604L588 498L542 455Z"/>
+      <path class="d-sk2" d="M745 226C770 226 800 232 822 240L850 385L900 485H970V640C930 740 860 815 750 850L700 838C790 740 800 640 775 520C755 420 760 320 745 226Z"/>
+      <path class="d-sk3" d="M955 480C950 400 1060 380 1066 480C1070 550 1020 600 965 582Z"/>
+      <path class="d-line" d="M992 470C1000 430 1040 440 1034 490C1030 520 1010 535 995 545" stroke-width="16"/>
+      <path class="d-ink" d="M598 418L700 402L775 442L700 436L606 446ZM542 440L588 446L584 466L540 462Z"/>
+      <path class="d-line" d="M640 492C670 520 715 520 748 488" stroke-width="18"/>
+      <path class="d-line" d="M596 612C620 622 640 610 650 588" stroke-width="13"/>
+      <path class="d-ink" d="M584 642C640 640 710 660 738 712L700 704L606 684L570 690Z"/>
+      <path class="d-ink" d="M592 790C650 812 720 800 768 770L806 838C780 910 720 962 650 962C590 940 560 880 566 830Z"/>
+      <path class="d-horn" d="M480 800C340 850 226 930 222 1080V1275" stroke-width="74"/>
+      <path class="d-ink" d="M628 704L452 752L440 840L510 838L604 778ZM182 1030H262V1062H182ZM182 1150H262V1182H182Z"/>
+    </g></svg>
+    <path d="M57 66C56 57 62 51 70 53C76 55 77 62 75 67L76 72C84 73 90 79 91 100H52C53 84 54 77 62 72Z" fill="#1f0b25"/><path d="M58 61C60 58 66 58 70 62L70 69C65 72 59 70 58 67Z" fill="#a86f9e"/><path d="M61 76L82 75L88 100H57Z" fill="#a86f9e"/><path d="M72 84L96 92L98 88V98L95 95L70 88Z" fill="#e6bfdc"/><path d="M50 82L62 90" stroke="#e6bfdc" stroke-width="1.400"/><circle cx="50" cy="82" r="2.200" fill="#fff8ea"/></symbol>
+</svg>

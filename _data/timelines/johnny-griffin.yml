@@ -1,0 +1,62 @@
+# Timeline of Johnny Griffin. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages) and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1956, 1996]
+start: [1956, 1965]       # the years wide screens start with
+phone: [1957.05, 1958.35]  # the years phones start with
+eras:
+  - { name: Blue Note, from: 1956, to: 1958.1, color: a }
+  - { name: Riverside, from: 1958.1, to: 1963.5, color: b }
+  - { name: Europe, from: 1963.5, to: 1978.7, color: d }
+  - { name: Galaxy, from: 1978.7, to: 1984, color: c }
+  - { name: Later Years, from: 1984, to: 1996, color: e }
+
+records:
+  - { title: Introducing Johnny Griffin, date: 1956-04-17, issue: "Blue Note BLP 1533, 1957", art: intro, shop: 16974390, discogs: release/16974390, text: "His first album for Blue Note, with Wynton Kelly, Curly Russell and Max Roach." }
+  - { title: A Blowing Session, date: 1957-04-08, issue: "Blue Note BLP 1559, 1957", art: session, shop: 3382315, discogs: release/3382315, text: "Three tenors in one room: Griffin, John Coltrane and Hank Mobley, with Lee Morgan on trumpet and Art Blakey on drums." }
+  - { title: The Congregation, date: 1957-10-23, issue: "Blue Note BLP 1580, 1958", art: congregation, discogs: master/370993, text: "With Sonny Clark, Paul Chambers and Kenny Dennis. The drawing on the sleeve is by Andy Warhol." }
+  - { title: Johnny Griffin Sextet, date: 1958-02-25, issue: "Riverside RLP 12-264, 1958", art: sextet, discogs: master/534736, text: "With Donald Byrd, Pepper Adams, Kenny Drew, Wilbur Ware and Philly Joe Jones." }
+  - { title: Way Out!, date: 1958-02-26, sessions: "26–27 February 1958", issue: "Riverside RLP 12-274, 1958", art: way, discogs: master/385888, text: "Made right after the sextet album, now as a quartet." }
+  - { title: The Little Giant, date: 1959-08-04, sessions: "4–5 August 1959", issue: "Riverside RLP 12-304, 1959", art: little, discogs: master/371664, text: "Named after his nickname. With Blue Mitchell, Julian Priester, Wynton Kelly, Sam Jones and Albert Heath." }
+  - { title: The Big Soul-Band, date: 1960-05-24, sessions: "24 and 31 May and 3 June 1960", issue: "Riverside RLP 331, 1960", art: soul, discogs: master/342690, text: "Gospel and blues for a larger band, arranged by Norman Simmons." }
+  - { title: The Tenor Scene, date: 1961-01-06, issue: "Prestige PRLP 7191, 1961", art: tenor, shop: 2943978, discogs: release/2943978, text: "Live with Eddie “Lockjaw” Davis at Minton's Playhouse. The same night filled three more albums." }
+  - { title: Change of Pace, date: 1961-02-07, sessions: "7 and 16 February 1961", issue: "Riverside RLP 368, 1961", art: change, discogs: master/850701, text: "An unusual band: Julius Watkins on French horn, two basses and drums." }
+  - { title: Blues for Harvey, date: 1973-07-04, sessions: "4–5 July 1973", issue: "SteepleChase SCS-1004, 1973", art: harvey, discogs: master/534747, text: "Live at Jazzhus Montmartre in Copenhagen with Kenny Drew, Mads Vinding and Ed Thigpen." }
+  - { title: Return of the Griffin, date: 1978-10-17, issue: "Galaxy GXY-5117, 1979", art: return, discogs: master/458091, text: "Made on his first visit home in fifteen years, with Ronnie Mathews, Ray Drummond and Keith Copeland." }
+
+live:
+  - { art: l-griffin-0, title: Five Spot, date: 1958-08-07, text: "With Thelonious Monk's quartet in New York. It became two albums, Thelonious in Action and Misterioso." }
+  - { art: l-griffin-1, title: Minton's, date: 1961-01-06, text: "With Eddie “Lockjaw” Davis at the club in Harlem. The tapes filled four Prestige albums." }
+  - { art: l-griffin-2, title: Tsubo, date: 1962-06-25, text: "A guest with Wes Montgomery at the club in Berkeley, California." }
+  - { art: l-griffin-3, title: Edenville, date: 1964-08-08, sessions: "8–14 August 1964", when: August 1964, text: "A week by the sea in Normandy with Bud Powell, taped by a friend." }
+  - { art: l-griffin-4, title: Montmartre, date: 1973-07-04, text: "Two nights in Copenhagen, released as Blues for Harvey." }
+  - { art: l-griffin-5, title: Montreux, date: 1975-07-16, text: "With Dizzy Gillespie's Big 7 at the festival in Switzerland." }
+  - { art: l-griffin-6, title: Tokyo, date: 1976-05, when: "1976", text: "A concert released on Philips as Live in Tokyo." }
+  - { art: l-griffin-7, title: Carnegie Hall, date: 1978-09, when: "1978", text: "Back in the United States together with Dexter Gordon." }
+  - { art: l-griffin-8, title: New York, date: 1979-07-06, text: "Two nights in July, released as NYC Underground." }
+  - { art: l-griffin-9, title: Montmartre again, date: 1984-07, text: "Another meeting with Lockjaw Davis in Copenhagen, released as Tough Tenors Back Again!" }
+
+guest:
+  - { art: g-tunisia, title: A Night in Tunisia, by: Art Blakey, date: 1957-04-02, issue: "Vik, 1958", discogs: master/345885, text: "Griffin was in the Jazz Messengers for a few months in 1957." }
+  - { art: g-busseat, title: Serenade to a Bus Seat, by: Clark Terry, date: 1957-04-27, issue: "Riverside RLP 12-237, 1957", discogs: master/566494, text: "With Wynton Kelly, Paul Chambers and Philly Joe Jones." }
+  - { art: g-withmonk, title: Jazz Messengers with Monk, by: Art Blakey, date: 1957-05-14, issue: "Atlantic 1278, 1958", discogs: master/687395, text: "Thelonious Monk sits in with the Messengers and brings his own tunes." }
+  - { art: g-chicago, title: The Chicago Sound, by: Wilbur Ware, date: 1957-10-16, issue: "Riverside RLP 12-252, 1957", discogs: master/291040, text: "The bassist's own album, full of musicians from Griffin's home town." }
+  - { art: g-misterioso, title: Misterioso, by: Thelonious Monk, date: 1958-08-07, issue: "Riverside RLP 12-279, 1958", discogs: master/214903, text: "Live at the Five Spot, with the Chirico painting on the sleeve." }
+  - { art: g-big6, title: Big 6, by: Blue Mitchell, date: 1958-07-02, issue: "Riverside, 1958", discogs: master/462857, text: "The trumpeter's first album as a leader." }
+  - { art: g-dracula, title: Blues for Dracula, by: Philly Joe Jones, date: 1958-09-17, issue: "Riverside RLP 12-282, 1958", discogs: master/364359, text: "The drummer opens the album with his Dracula imitation." }
+  - { art: g-fullhouse, title: Full House, by: Wes Montgomery, date: 1962-06-25, issue: "Riverside, 1962", discogs: master/178131, text: "Live in Berkeley with Wynton Kelly, Paul Chambers and Jimmy Cobb." }
+  - { art: g-saxnoend, title: Sax No End, by: Clarke–Boland Big Band, date: 1967-06-18, issue: "SABA SB 15138, 1967", discogs: master/179300, text: "Griffin was in Kenny Clarke and Francy Boland's European big band from 1967 to 1969." }
+  - { art: g-allsmiles, title: All Smiles, by: Clarke–Boland Big Band, date: 1968-05-13, issue: "MPS 15214, 1968", discogs: master/289443, text: "Standards for big band, recorded in Cologne." }
+  - { art: g-midtown, title: A Little New York Midtown Music, by: Nat Adderley, date: 1978-09-18, issue: "Galaxy GXY-5120, 1979", discogs: master/270349, text: "Twenty years after they first recorded together." }
+  - { art: g-looklisten, title: Look Stop Listen, by: Dameronia, date: 1983-07-11, issue: "Uptown, 1983", discogs: master/838237, text: "Philly Joe Jones's band playing the music of Tadd Dameron." }
+  - { art: g-frenchcooking, title: French Cooking, by: Paris Reunion Band, date: 1985-06, when: "1985", issue: "Sonet", discogs: master/667544, text: "With Nathan Davis, Woody Shaw, Dizzy Reece and Slide Hampton." }
+
+milestones:
+  - { title: Chicago, date: 1956-02, when: "1956", text: "Born there in 1928. He studies with Walter Dyett at DuSable High School, joins Lionel Hampton three days after graduating, and makes his own first albums after two years in the army." }
+  - { title: Joins Blakey, date: 1957-03, when: "1957", text: "A few months in Art Blakey's Jazz Messengers." }
+  - { title: Joins Monk, date: 1958-06, when: "1958", text: "Takes over John Coltrane's place in Thelonious Monk's quartet at the Five Spot." }
+  - { title: Tough Tenors, date: 1960-11-04, text: "First studio dates for the quintet with Eddie “Lockjaw” Davis, two tenors in a friendly battle." }
+  - { title: Moves to Europe, date: 1963-06, when: "1963", text: "Settles in France, after tax trouble and a failing marriage, and disappointed with where jazz was going at home." }
+  - { title: Tough again, date: 1970-04-24, text: "Griffin and Lockjaw Davis meet in Cologne for Tough Tenors Again 'n' Again." }
+  - { title: The Netherlands, date: 1978-03, when: "1978", text: "Moves from France to the village of Bergambacht." }
+  - { title: Doctor Griffin, date: 1995-05, when: "1995", text: "Honorary doctorate from Berklee College of Music. He plays his last concert in Hyères in France on 21 July 2008 and dies four days later, 80 years old." }

@@ -1,0 +1,42 @@
+# Timeline of Clifford Jordan. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1956, 1994]
+start: [1956, 1972]     # the years wide screens start with
+phone: [1956.5, 1958.1]  # the years phones start with
+eras:
+  - { name: "Chicago to New York", from: 1956, to: 1960.5, color: c }
+  - { name: "Riverside", from: 1960.5, to: 1964, color: a }
+  - { name: "Mingus and After", from: 1964, to: 1973, color: d }
+  - { name: "Magic Triangle", from: 1973, to: 1994, color: b }
+
+records:
+  - { art: q-blowing, title: "Blowing In from Chicago", date: 1957-03-03, issue: "Blue Note BLP 1549, 1957", discogs: master/176734, text: "Two tenors from the same Chicago high school, Jordan and John Gilmore." }
+  - { art: q-cliff, title: "Cliff Jordan", date: 1957-06-02, issue: "Blue Note BLP 1565, 1957", discogs: master/244977, text: "A septet with Lee Morgan and Curtis Fuller." }
+  - { art: g-jenkins, title: "John Jenkins with Clifford Jordan and Bobby Timmons", date: 1957-07-26, issue: "New Jazz NJLP 8232, 1960", shop: 4656163, discogs: release/4656163, text: "Alto and tenor from Chicago, on a session that waited three years to be released." }
+  - { art: q-craft, title: "Cliff Craft", date: 1957-11-10, issue: "Blue Note BLP 1582, 1958", discogs: master/315467, text: "With Art Farmer and Sonny Clark." }
+  - { art: q-spell, title: "Spellbound", date: 1960-08-10, issue: "Riverside RLP 340, 1960", discogs: master/591367, text: "Produced with help from Cannonball Adderley." }
+  - { art: q-story, title: "A Story Tale", date: 1961-02-14, issue: "Jazzland JLP 40, 1961", discogs: master/742470, text: "With the alto player Sonny Red." }
+  - { art: q-start, title: "Starting Time", date: 1961-06-14, sessions: "14 and 15 June 1961", issue: "Jazzland JLP 52, 1961", discogs: master/530687, text: "With Kenny Dorham and Cedar Walton." }
+  - { art: q-bearcat, title: "Bearcat", date: 1961-12-28, sessions: "28 December 1961 and 10 January 1962", issue: "Jazzland JLP 69, 1962", shop: 10072263, discogs: release/10072263, text: "A quartet with Cedar Walton, Teddy Smith and J. C. Moses." }
+  - { art: q-roots, title: "These Are My Roots", date: 1965-02-01, sessions: "1 and 17 February 1965", issue: "Atlantic SD 1444, 1965", discogs: "search/?q=Clifford+Jordan+These+Are+My+Roots&type=master", text: "Songs by Lead Belly." }
+  - { art: q-world, title: "In the World", date: 1969, sessions: "spring 1969", issue: "Strata-East SES 1972-1, 1972", discogs: master/185607, text: "With Don Cherry, Wynton Kelly and two bassists." }
+  - { art: q-glass, title: "Glass Bead Games", date: 1973-10-29, issue: "Strata-East SES 19737/8, 1974", shop: 488867, discogs: release/488867, text: "Two quartets over two LPs. The title is from Hermann Hesse's novel." }
+  - { art: q-mark, title: "Night of the Mark VII", date: 1975-03-26, issue: "Muse MR 5076, 1975", discogs: "search/?q=Clifford+Jordan+Night+of+the+Mark+VII&type=master", text: "Live in Paris with the Magic Triangle: Cedar Walton, Sam Jones and Billy Higgins." }
+
+live:
+  - { art: l-dolphy-6, title: "Cornell and Town Hall", date: 1964-03-18, text: "The Mingus sextet with Johnny Coles, Clifford Jordan, Jaki Byard and Dannie Richmond, just before the European tour." }
+  - { art: l-dolphy-7, title: "Europe with Mingus", date: 1964-04-10, text: "The sextet tours Europe. Dolphy tells Mingus he is not going back to New York with the band." }
+  - { art: l-jordan-paris, title: "Paris", date: 1975-03-26, text: "The concert issued as Night of the Mark VII." }
+
+guest:
+  - { art: s-further, title: "Further Explorations", by: "Horace Silver", date: 1958-01-13, issue: "Blue Note BLP 1589, 1958", discogs: master/239850, text: "Art Farmer again, now with Clifford Jordan on tenor." }
+  - { art: g-bittersweet, title: "Percussion Bitter Sweet", by: "Max Roach", date: 1961-08-01, issue: "Impulse! A-8, 1961", discogs: master/186220, text: "Roach and his friends play music for a changing Africa and America, with Eric Dolphy, Clifford Jordan, Booker Little and Abbey Lincoln." }
+  - { art: x-time, title: "It's Time", by: "Max Roach", date: 1962-02, issue: "Impulse! A-16, 1962", discogs: master/204897, text: "A sextet and a sixteen-voice choir, with Mal Waldron and Clifford Jordan." }
+  - { art: i-shades, title: "Shades", by: "Andrew Hill", date: 1986-07-03, when: "3 and 4 July 1986", issue: "Soul Note, 1987", discogs: "search/?q=Andrew+Hill+Shades&type=master", text: "With Clifford Jordan, Rufus Reid and Ben Riley." }
+
+milestones:
+  - { title: "Born in Chicago", date: 1956-01, when: "2 September 1931", text: "At DuSable High School with Johnny Griffin and John Gilmore." }
+  - { title: "To New York", date: 1957, text: "Joins Max Roach, and then Horace Silver." }
+  - { title: "Dolphy Series", date: 1968, when: "about 1968", text: "He produces a set of records by friends, later issued on Strata-East." }
+  - { title: "Dies in New York", date: 1993-03-27, text: "Sixty-one years old. In his last years he led a big band on Monday nights." }

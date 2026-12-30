@@ -1,0 +1,51 @@
+# Timeline of Elvin Jones. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1955, 2005]
+start: [1960, 1976]     # the years wide screens start with
+phone: [1967.25, 1968.85]  # the years phones start with
+eras:
+  - { name: "Detroit to New York", from: 1955, to: 1960.7, color: c }
+  - { name: "With Coltrane", from: 1960.7, to: 1966.1, color: a }
+  - { name: "Blue Note", from: 1966.1, to: 1973.5, color: d }
+  - { name: "Jazz Machine", from: 1973.5, to: 2005, color: b }
+
+records:
+  - { art: g-elvin, title: "Elvin!", date: 1961-07-11, issue: "Riverside RLP 409, 1962", discogs: master/283157, text: "With his brothers Thad on cornet and Hank on piano." }
+  - { art: ej-illum, title: "Illumination!", date: 1963-08-08, issue: "Impulse! A-49, 1964", discogs: master/138667, text: "Led together with Jimmy Garrison, and with McCoy Tyner and Sonny Simmons." }
+  - { art: ej-dear, title: "Dear John C.", date: 1965-02-23, sessions: "23 and 25 February 1965", issue: "Impulse! A-88, 1965", shop: 11798885, discogs: release/11798885, text: "The title is for Coltrane, whose band he was still in." }
+  - { art: ej-heavy, title: "Heavy Sounds", date: 1967-06-19, sessions: "19 and 20 June 1967", issue: "Impulse! AS-9160, 1968", shop: 27120678, discogs: release/27120678, text: "With Richard Davis and Frank Foster. Elvin plays guitar on one tune." }
+  - { art: ej-puttin, title: "Puttin' It Together", date: 1968-04-08, issue: "Blue Note BST 84282, 1968", discogs: master/344540, text: "The trio with Joe Farrell and Jimmy Garrison." }
+  - { art: ej-ultimate, title: "The Ultimate", date: 1968-09-06, issue: "Blue Note BST 84305, 1969", discogs: master/691351, text: "The same trio a few months later." }
+  - { art: ej-poly, title: "Poly-Currents", date: 1969-09-26, issue: "Blue Note BST 84331, 1970", discogs: master/258189, text: "With George Coleman, Joe Farrell and Candido." }
+  - { art: ej-coal, title: "Coalition", date: 1970-07-17, issue: "Blue Note BST 84361, 1971", discogs: master/258305, text: "Two tenors: George Coleman and Frank Foster." }
+  - { art: ej-genesis, title: "Genesis", date: 1971-02-12, issue: "Blue Note BST 84369, 1971", discogs: master/280678, text: "Three saxophones and no piano." }
+  - { art: ej-light, title: "Live at the Lighthouse", date: 1972-09-09, issue: "Blue Note BN-LA015-G2, 1973", discogs: master/294222, text: "His forty-fifth birthday, with Dave Liebman and Steve Grossman. The young saxophonists studied it for years." }
+
+live:
+  - { art: l-vanguard-1961, title: "Village Vanguard", date: 1961-11-01, text: "With John Coltrane's group in New York. Dolphy plays bass clarinet on “Spiritual” and “India”." }
+  - { art: l-trane-5, title: "Birdland", date: 1963-10-08, text: "Three tracks on Live at Birdland (Impulse! A-50) come from this night." }
+  - { art: l-trane-7, title: "Newport", date: 1965-07-02, text: "Four days after Ascension. Coltrane shares the album New Thing at Newport with Archie Shepp." }
+  - { art: l-elvin-pookie, title: "Pookie's Pub", date: 1967-07, text: "With Joe Farrell, Wilbur Little and Billy Greene. The tapes came out in 2022." }
+  - { art: l-elvin-town, title: "Town Hall", date: 1971-09-12, text: "With Frank Foster, Joe Farrell and Chick Corea." }
+  - { art: l-elvin-pitinn, title: "Pit Inn", date: 1984-08, text: "He played at the Tokyo club year after year." }
+
+guest:
+  - { art: r-vanguard, title: "A Night at the Village Vanguard", by: "Sonny Rollins", date: 1957-11-03, issue: "Blue Note BLP 1581, 1958", discogs: master/169232, text: "Saxophone, bass and drums. The first live album from the club." }
+  - { art: y-reflect, title: "Reflections", by: "Steve Lacy", date: 1958-10-17, issue: "New Jazz NJLP 8206, 1959", discogs: "search/?q=Steve+Lacy+Reflections&type=master", text: "Nothing but Monk tunes, with Mal Waldron and Elvin Jones." }
+  - { art: favorite, title: "My Favorite Things", by: "John Coltrane", date: 1960-10-21, when: "21, 24 and 26 October 1960", issue: "Atlantic, 1961", discogs: master/32265, text: "The first album with Coltrane on soprano saxophone, and a radio hit. McCoy Tyner, Steve Davis and Elvin Jones play with him." }
+  - { art: f-ready, title: "Ready for Freddie", by: "Freddie Hubbard", date: 1961-08-21, issue: "Blue Note BLP 4085, 1962", discogs: master/177616, text: "With Wayne Shorter and Elvin Jones, and Bernard McKinney on euphonium." }
+  - { art: i-judgment, title: "Judgment!", by: "Andrew Hill", date: 1964-01-08, issue: "Blue Note BLP 4159, 1964", discogs: master/140557, text: "With Bobby Hutcherson and Elvin Jones." }
+  - { art: g-innout, title: "In 'n Out", by: "Joe Henderson", date: 1964-04-10, issue: "Blue Note BLP 4166, 1965", discogs: master/176814, text: "With McCoy Tyner and Elvin Jones." }
+  - { art: supreme, title: "A Love Supreme", by: "John Coltrane", date: 1964-12-09, issue: "Impulse! A-77, 1965", discogs: master/32287, text: "A suite in four parts, recorded in one session. In “Psalm” Coltrane plays his own poem, almost one note for each syllable." }
+  - { art: r-east, title: "East Broadway Run Down", by: "Sonny Rollins", date: 1966-05-09, issue: "Impulse! A-9121, 1967", shop: 5254982, discogs: release/5254982, text: "With Freddie Hubbard and Jimmy Garrison. Rollins then stayed away from the studio for six years." }
+  - { art: vanguard, title: "Village Vanguard", by: "John Coltrane", date: 1967-04, when: "November 1961", issue: "Impulse! A-10, 1962", shop: 7085686, discogs: release/7085686, text: "Three long tracks. Eric Dolphy plays bass clarinet on “Spiritual”, and “Chasin' the Trane” fills side two." }
+  - { art: z-newyork, title: "New York Is Now!", by: "Ornette Coleman", date: 1968-04-29, when: "29 April and 7 May 1968", issue: "Blue Note BST 84287, 1968", discogs: master/61681, text: "With Dewey Redman and Coltrane's old rhythm section, Jimmy Garrison and Elvin Jones." }
+
+milestones:
+  - { title: "Born in Pontiac", date: 1955-01, when: "9 September 1927", text: "In Michigan, the youngest of ten. Hank and Thad Jones were his brothers." }
+  - { title: "Audition for Benny Goodman", date: 1955, text: "He does not get the job, but stays in New York." }
+  - { title: "Joins John Coltrane", date: 1960-09, text: "For more than five years." }
+  - { title: "Leaves Coltrane", date: 1966-03, text: "When a second drummer is added." }
+  - { title: "NEA Jazz Master", date: 2003 }
+  - { title: "Dies in Englewood", date: 2004-05-18, text: "Seventy-six years old." }

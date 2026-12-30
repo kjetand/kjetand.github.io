@@ -1,0 +1,41 @@
+# Timeline of Shelly Manne. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1939, 1985]
+start: [1951, 1967]     # the years wide screens start with
+phone: [1958.25, 1959.85]  # the years phones start with
+eras:
+  - { name: "New York and Kenton", from: 1939, to: 1952, color: c }
+  - { name: "West Coast", from: 1952, to: 1960.8, color: a }
+  - { name: "The Manne-Hole", from: 1960.8, to: 1973, color: d }
+  - { name: "Later Years", from: 1973, to: 1985, color: b }
+
+records:
+  - { art: x-westcoast, title: "The West Coast Sound", date: 1953-04-06, sessions: "1953 to 1955", issue: "Contemporary C 3507, 1956", discogs: master/302158, text: "Early sessions with Art Pepper, Bud Shank and Jimmy Giuffre, first out on ten-inch LPs." }
+  - { art: x-friends, title: "Shelly Manne & His Friends", date: 1956-02-11, issue: "Contemporary C 3525, 1956", discogs: master/400188, text: "The trio with André Previn and Leroy Vinnegar." }
+  - { art: x-moreswing, title: "More Swinging Sounds", date: 1956-08-15, sessions: "July and August 1956", issue: "Contemporary C 3519, 1956", discogs: "search/?q=Shelly+Manne+More+Swinging+Sounds&type=master", text: "The quintet with Charlie Mariano and Stu Williamson." }
+  - { art: x-fairlady, title: "My Fair Lady", date: 1956-08-17, issue: "Contemporary C 3527, 1956", discogs: master/281345, text: "The first jazz album made of the songs from one Broadway show, and one of the best-selling jazz records of its time." }
+  - { art: x-gunn, title: "Play Peter Gunn", date: 1959-01-19, sessions: "19 and 20 January 1959", issue: "Contemporary M 3560, 1959", discogs: master/596990, text: "Henry Mancini's television music, with Victor Feldman on vibes and marimba." }
+  - { art: x-hawk1, title: "At the Black Hawk, Vol. 1", date: 1959-09-22, sessions: "22 to 24 September 1959", issue: "Contemporary M 3577, 1960", shop: 4563892, discogs: release/4563892, text: "Three nights in San Francisco with Joe Gordon and Richie Kamuca gave enough good music for four LPs." }
+  - { art: x-hawk2, title: "At the Black Hawk, Vol. 2", date: 1959-09-22, sessions: "22 to 24 September 1959", issue: "Contemporary M 3578, 1960", shop: 4105298, discogs: release/4105298, text: "The same photo with the title in red. Victor Feldman is on piano." }
+  - { art: x-hawk3, title: "At the Black Hawk, Vol. 3", date: 1959-09-23, sessions: "22 to 24 September 1959", issue: "Contemporary M 3579, 1960", shop: 4058454, discogs: release/4058454, text: "The green one. Long tracks from the same three nights." }
+  - { art: x-hawk4, title: "At the Black Hawk, Vol. 4", date: 1959-09-24, sessions: "22 to 24 September 1959", issue: "Contemporary M 3580, 1960", shop: 4007847, discogs: release/4007847, text: "The last volume, with the title in crimson." }
+  - { art: x-234, title: "2-3-4", date: 1962-02-05, sessions: "5 and 8 February 1962", issue: "Impulse! A-20, 1962", shop: 735373, discogs: release/735373, text: "Duo, trio and quartet, with Coleman Hawkins and Hank Jones." }
+  - { art: x-london, title: "Alive in London", date: 1970-07-30, sessions: "30 and 31 July 1970", issue: "Contemporary S 7629, 1970", discogs: master/640676, text: "Two nights at Ronnie Scott's with a much freer band." }
+
+live:
+  - { art: l-manne-light, title: "The Lighthouse", date: 1953, text: "The club on the pier where the West Coast sound took shape. He was the house drummer for a while." }
+  - { art: l-manne-hole, title: "Shelly's Manne-Hole", date: 1960-11-04, text: "He opens his own club on Cahuenga Boulevard and plays there most weekends." }
+  - { art: l-manne-scotts, title: "Ronnie Scott's", date: 1970-07-30, when: "30 and 31 July 1970", text: "The nights that became Alive in London." }
+
+guest:
+  - { art: r-west, title: "Way Out West", by: "Sonny Rollins", date: 1957-03-07, issue: "Contemporary, 1957", discogs: master/174528, text: "Cowboy songs with only Ray Brown and Shelly Manne. William Claxton took the photograph in the desert." }
+  - { art: z-tomorrow, title: "Tomorrow Is the Question!", by: "Ornette Coleman", date: 1959-01-16, when: "January to March 1959", issue: "Contemporary M 3569, 1959", discogs: master/61722, text: "The piano is gone. Shelly Manne plays drums." }
+  - { art: hm-maggie, title: "Maggie's Back in Town!!", by: "Howard McGhee", date: 1961-06-26, issue: "Contemporary M 3596, 1961", discogs: master/308124, text: "With Phineas Newborn, Leroy Vinnegar and Shelly Manne." }
+
+milestones:
+  - { title: "Born in New York", date: 1939-01, when: "11 June 1920", text: "His father and uncles were drummers." }
+  - { title: "With Stan Kenton", date: 1946, text: "Becomes known all over the country with the big band." }
+  - { title: "To California", date: 1952, text: "He also keeps a horse ranch outside Los Angeles." }
+  - { title: "The Manne-Hole closes", date: 1973, text: "The lease runs out after twelve years." }
+  - { title: "Dies in Los Angeles", date: 1984-09-26, text: "Sixty-four years old." }

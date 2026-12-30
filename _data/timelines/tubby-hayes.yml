@@ -1,0 +1,38 @@
+# Timeline of Tubby Hayes. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1951, 1974]
+start: [1954, 1970]     # the years wide screens start with
+phone: [1961, 1962.6]  # the years phones start with
+eras:
+  - { name: "Teenage Star", from: 1951, to: 1957.3, color: c }
+  - { name: "The Jazz Couriers", from: 1957.3, to: 1959.7, color: a }
+  - { name: "Fontana Years", from: 1959.7, to: 1966, color: d }
+  - { name: "Mexican Green", from: 1966, to: 1974, color: b }
+
+records:
+  - { art: t-lights, title: "After Lights Out", date: 1956-07, issue: "Tempo TAP 6, 1956", discogs: "search/?q=Tubby+Hayes+After+Lights+Out&type=master", text: "His first twelve-inch LP." }
+  - { art: t-lastword, title: "The Last Word", date: 1958-10, sessions: "October and November 1958", issue: "Tempo TAP 26, 1959", shop: 5254753, discogs: release/5254753, text: "The Jazz Couriers, the two-tenor band with Ronnie Scott." }
+  - { art: t-groove, title: "Tubby's Groove", date: 1959-12, issue: "Tempo TAP 29, 1960", shop: 4369138, discogs: release/4369138, text: "A quartet with Terry Shannon, and one of the most collected of all British jazz records." }
+  - { art: t-tubbs, title: "Tubbs", date: 1961-03, issue: "Fontana TFL 5142, 1961", discogs: master/592334, text: "Big band on some tracks, small groups on others." }
+  - { art: t-ny, title: "Tubbs in N.Y.", date: 1961-10-03, sessions: "3 and 4 October 1961", issue: "Fontana TFL 5183, 1962", shop: 1505038, discogs: release/1505038, text: "With Clark Terry, Horace Parlan and Eddie Costa, on his first trip to New York." }
+  - { art: t-village, title: "Down in the Village", date: 1962-05-17, sessions: "17 and 18 May 1962", issue: "Fontana, 1962", discogs: master/402593, text: "Live at Ronnie Scott's. He plays tenor, soprano and vibes." }
+  - { art: t-late, title: "Late Spot at Scott's", date: 1962-05-17, sessions: "17 and 18 May 1962", issue: "Fontana, 1963", discogs: master/570170, text: "The second album from the same nights." }
+  - { art: t-tours, title: "Tubbs' Tours", date: 1964, issue: "Fontana, 1964", discogs: "search/?q=Tubby+Hayes+Tubbs%27+Tours&type=master", text: "Big band, with each tune set in a different part of the world." }
+  - { art: t-proof, title: "100% Proof", date: 1966, issue: "Fontana, 1967", discogs: "search/?q=Tubby+Hayes+100%25+Proof&type=master", text: "The big band's last album." }
+  - { art: t-mexican, title: "Mexican Green", date: 1967-02, sessions: "February and March 1967", issue: "Fontana, 1968", discogs: "search/?q=Tubby+Hayes+Mexican+Green&type=master", text: "His last quartet album, much freer than the earlier ones, with Mike Pyne, Ron Mathewson and Tony Levin." }
+
+live:
+  - { art: l-hayes-scotts, title: "Ronnie Scott's", date: 1959-10-30, text: "Hayes's quartet plays the first night of the club." }
+  - { art: l-hayes-halfnote, title: "Half Note", date: 1961-09, text: "The first British soloist booked at a New York club in a new exchange deal between the unions." }
+  - { art: l-hayes-duke, title: "With Duke Ellington", date: 1964-02-15, text: "Paul Gonsalves is missing, and Hayes is called up from the audience to take his place in the band." }
+
+guest:
+  - { art: g-trinity, title: "Blues in Trinity", by: "Dizzy Reece", date: 1958-08-24, issue: "Blue Note BLP 4006, 1959", discogs: "search/?q=Dizzy+Reece+Blues+in+Trinity&type=master", text: "Recorded in London with Tubby Hayes, Donald Byrd and Art Taylor." }
+
+milestones:
+  - { title: "Born in London", date: 1951-01, when: "30 January 1935", text: "His father played violin with the BBC." }
+  - { title: "With Kenny Baker", date: 1951, text: "Turns professional at fifteen." }
+  - { title: "The Jazz Couriers", date: 1957-04-07, text: "The two-tenor band with Ronnie Scott makes its debut." }
+  - { title: "Heart surgery", date: 1971, text: "He is ill for long spells, but comes back to play." }
+  - { title: "Dies in London", date: 1973-06-08, text: "During a heart operation, at thirty-eight." }

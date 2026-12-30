@@ -1,0 +1,37 @@
+# Timeline of Billy Harper. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1966, 1996]
+start: [1971, 1987]     # the years wide screens start with
+phone: [1977.75, 1979.35]  # the years phones start with
+eras:
+  - { name: "Sideman in New York", from: 1966, to: 1973, color: c }
+  - { name: "First Records", from: 1973, to: 1977, color: a }
+  - { name: "World Traveller", from: 1977, to: 1983, color: d }
+  - { name: "Later Years", from: 1983, to: 1996, color: b }
+
+records:
+  - { art: h-capra, title: "Capra Black", date: 1973, issue: "Strata-East SES 19739, 1973", shop: 16262744, discogs: release/16262744, text: "His first album, with Jimmy Owens, Julian Priester, George Cables and a choir." }
+  - { art: h-saint, title: "Black Saint", date: 1975-07-21, sessions: "21 and 22 July 1975", issue: "Black Saint BSR 0001, 1975", shop: 12148892, discogs: release/12148892, text: "The label's very first release, and the label is named after it." }
+  - { art: h-sudan, title: "Love on the Sudan", date: 1977-06, issue: "Denon, 1977", shop: 2330903, discogs: release/2330903, text: "Made for the Japanese Denon label half a year before Soran-Bushi, B.H." }
+  - { art: h-soran, title: "Soran-Bushi, B.H.", date: 1977-12-15, sessions: "15 and 17 December 1977", issue: "Denon YX-7522, 1978", shop: 4590406, discogs: release/4590406, text: "The title track is a Japanese fishermen's song. Recorded in Tokyo." }
+  - { art: h-europe, title: "Billy Harper Quintet in Europe", date: 1979-01-24, issue: "Soul Note SN 1001, 1979", discogs: "search/?q=Billy+Harper+Billy+Harper+Quintet+in+Europe&type=master", text: "Another number one: the first record on Soul Note." }
+  - { art: h-heaven, title: "Trying to Make Heaven My Home", date: 1979-03-03, sessions: "3 and 4 March 1979", issue: "MPS, 1979", discogs: master/251575, text: "Three long pieces recorded in Germany." }
+  - { art: h-destiny, title: "Destiny Is Yours", date: 1989-12, issue: "SteepleChase, 1990", discogs: "search/?q=Billy+Harper+Destiny+Is+Yours&type=master", text: "The quintet with Eddie Henderson and Francesca Tanksley." }
+
+live:
+  - { art: l-harper-europe75, title: "On Tour in Europe", date: 1975-07, text: "The tour that ended in the studio session for Black Saint." }
+  - { art: l-harper-tokyo, title: "Tokyo", date: 1977-12, text: "Back in Japan with his quintet, and into the studio for Soran-Bushi, B.H." }
+  - { art: l-harper-poland, title: "Warsaw", date: 1980-10-26, text: "A concert issued on the Polish label PolJazz." }
+  - { art: l-harper-east, title: "Far East", date: 1991-04, text: "A long tour that filled three CDs on SteepleChase." }
+
+guest:
+  - { art: g-lastsession, title: "The Last Session", by: "Lee Morgan", date: 1971-09-17, when: "17 and 18 September 1971", issue: "Blue Note BST 84901, 1972", discogs: "search/?q=Lee+Morgan+The+Last+Session&type=master", text: "The trumpeter's last studio album. Harper wrote Capra Black for it." }
+  - { art: pops, title: "Suite for Pops", by: "Thad Jones", date: 1972-01, when: "January 1972 to July 1975", issue: "A&M Horizon, 1975", discogs: master/521665, text: "A tribute to Louis Armstrong, whose smile fills the sleeve." }
+  - { art: g-svengali, title: "Svengali", by: "Gil Evans", date: 1973-05-30, issue: "Atlantic SD 1643, 1973", discogs: "search/?q=Gil+Evans+Svengali&type=master", text: "The band plays Harper's Thoroughbred and Cry of Hunger." }
+  - { art: potpourri, title: "Potpourri", by: "Thad Jones", date: 1974-06, issue: "Philadelphia International, 1974", discogs: master/346239, text: "Recorded in Philadelphia, with two songs by Stevie Wonder. Nominated for a Grammy." }
+
+milestones:
+  - { title: "Born in Houston", date: 1966-01, when: "17 January 1943", text: "He sang and preached in church as a child." }
+  - { title: "North Texas State", date: 1966-01, when: "1965", text: "Finishes his studies in the college with the famous big-band programme." }
+  - { title: "To New York", date: 1966, text: "Plays with Gil Evans, Art Blakey, Max Roach and the Thad Jones/Mel Lewis Orchestra over the next years." }

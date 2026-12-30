@@ -1,0 +1,45 @@
+# Timeline of Bobby Hutcherson. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1960, 2015]
+start: [1960, 1976]     # the years wide screens start with
+phone: [1964.75, 1966.35]  # the years phones start with
+eras:
+  - { name: "New York", from: 1960, to: 1967.3, color: c }
+  - { name: "With Harold Land", from: 1967.3, to: 1971.9, color: a }
+  - { name: "West Coast", from: 1971.9, to: 1978, color: d }
+  - { name: "Later Years", from: 1978, to: 2015, color: b }
+
+records:
+  - { art: u-kicker, title: "The Kicker", date: 1963-12-29, issue: "Blue Note, 1999", shop: 15797945, discogs: release/15797945, text: "His first session as a leader, which stayed on the shelf for thirty-five years." }
+  - { art: u-dialogue, title: "Dialogue", date: 1965-04-03, issue: "Blue Note BLP 4198, 1965", shop: 19807756, discogs: release/19807756, text: "With Andrew Hill, Freddie Hubbard and Sam Rivers." }
+  - { art: u-components, title: "Components", date: 1965-06-10, issue: "Blue Note BLP 4213, 1966", discogs: master/92911, text: "One side has his own tunes, the other those of drummer Joe Chambers." }
+  - { art: u-happen, title: "Happenings", date: 1966-02-08, issue: "Blue Note BLP 4231, 1967", discogs: master/92909, text: "A quartet with Herbie Hancock, including Maiden Voyage." }
+  - { art: u-stick, title: "Stick-Up!", date: 1966-07-14, issue: "Blue Note BST 84244, 1968", discogs: master/142023, text: "With Joe Henderson, McCoy Tyner and Billy Higgins." }
+  - { art: u-oblique, title: "Oblique", date: 1967-07-21, issue: "Blue Note, 1980", discogs: master/92905, text: "First issued in Japan." }
+  - { art: u-patterns, title: "Patterns", date: 1968-03-14, issue: "Blue Note, 1980", discogs: "search/?q=Bobby+Hutcherson+Patterns&type=master", text: "With James Spaulding and Stanley Cowell. It too waited until 1980." }
+  - { art: u-eclipse, title: "Total Eclipse", date: 1968-07-12, issue: "Blue Note BST 84291, 1969", shop: 15341000, discogs: release/15341000, text: "The first record by his quintet with Harold Land." }
+  - { art: u-medina, title: "Medina", date: 1969-08-11, issue: "Blue Note, 1980", discogs: "search/?q=Bobby+Hutcherson+Medina&type=master", text: "More by the band with Harold Land." }
+  - { art: u-now, title: "Now!", date: 1969-10-03, sessions: "3 October and 5 November 1969", issue: "Blue Note BST 84333, 1970", discogs: master/92913, text: "With voices, among them Gene McDaniels." }
+  - { art: u-sanfran, title: "San Francisco", date: 1970-07-15, issue: "Blue Note BST 84362, 1971", discogs: master/92899, text: "With Harold Land and Joe Sample." }
+  - { art: u-montara, title: "Montara", date: 1975-08-12, sessions: "12 and 14 August 1975", issue: "Blue Note BN-LA551-G, 1975", discogs: master/92916, text: "Latin grooves from Los Angeles, much sampled later." }
+
+live:
+  - { art: l-hutch-antibes, title: "Antibes", date: 1969-07-25, text: "The quintet with Harold Land on the Riviera." }
+  - { art: l-hutch-montreux, title: "Montreux", date: 1973-07-05, text: "With Woody Shaw, issued as Live at Montreux." }
+  - { art: l-hutch-sf, title: "SFJazz Collective", date: 2004-03, when: "spring 2004", text: "One of the founding members, alongside Joshua Redman." }
+
+guest:
+  - { art: j-one, title: "One Step Beyond", by: "Jackie McLean", date: 1963-04-30, issue: "Blue Note BLP 4137, 1964", discogs: master/114691, text: "The first record of Tony Williams, who was seventeen. Grachan Moncur III plays trombone." }
+  - { art: j-dest, title: "Destination… Out!", by: "Jackie McLean", date: 1963-09-20, issue: "Blue Note BLP 4165, 1964", shop: 1189824, discogs: release/1189824, text: "With Grachan Moncur III, Bobby Hutcherson, Larry Ridley and Roy Haynes." }
+  - { art: i-judgment, title: "Judgment!", by: "Andrew Hill", date: 1964-01-08, issue: "Blue Note BLP 4159, 1964", discogs: master/140557, text: "With Bobby Hutcherson and Elvin Jones." }
+  - { art: lunch, title: "Out to Lunch!", by: "Eric Dolphy", date: 1964-02-25, issue: "Blue Note 4163, 1964", discogs: master/64167, text: "With Freddie Hubbard, Bobby Hutcherson, Richard Davis and Tony Williams. Released in August 1964, two months after Dolphy's death." }
+  - { art: i-andrew, title: "Andrew!!!", by: "Andrew Hill", date: 1964-06-25, issue: "Blue Note BLP 4203, 1968", shop: 22725161, discogs: release/22725161, text: "With John Gilmore and Bobby Hutcherson. It was held back for four years." }
+  - { art: d-around, title: "Gettin' Around", by: "Dexter Gordon", date: 1965-05-28, when: "28 and 29 May 1965", issue: "Blue Note BLP 4204, 1966", discogs: release/3380709, text: "Hutcherson next to Dexter Gordon, who made no more albums for Blue Note in the sixties after this one." }
+
+milestones:
+  - { title: "Born in Los Angeles", date: 1960-01, when: "27 January 1941", text: "He heard Milt Jackson on a record at twelve and bought a set of vibes." }
+  - { title: "To New York", date: 1961, text: "With Al Grey and Billy Mitchell. He drives a taxi with the vibraphone in the back." }
+  - { title: "Back to California", date: 1967 }
+  - { title: "NEA Jazz Master", date: 2010 }
+  - { title: "Dies in Montara", date: 2014-12, when: "15 August 2016", text: "Seventy-five years old, in the town that gave an album its name." }

@@ -1,0 +1,56 @@
+# Timeline of Herbie Hancock. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1960, 2009]
+start: [1962, 1978]     # the years wide screens start with
+phone: [1962.25, 1963.85]  # the years phones start with
+eras:
+  - { name: "Blue Note", from: 1960, to: 1969.5, color: c }
+  - { name: "Mwandishi", from: 1969.5, to: 1973.6, color: a }
+  - { name: "Head Hunters", from: 1973.6, to: 1983, color: d }
+  - { name: "Rockit and After", from: 1983, to: 2009, color: b }
+
+records:
+  - { art: g-takin, title: "Takin' Off", date: 1962-05-28, issue: "Blue Note, 1962", discogs: master/163780, text: "Hancock’s first album, with Freddie Hubbard. Watermelon Man was the hit." }
+  - { art: g-myview, title: "My Point of View", date: 1963-03-19, issue: "Blue Note BLP 4126, 1963", discogs: master/41483, text: "Now Hancock is the leader and Byrd the sideman. Tony Williams is on drums." }
+  - { art: e-invent, title: "Inventions & Dimensions", date: 1963-08-30, issue: "Blue Note BLP 4147, 1964", discogs: master/163817, text: "With Willie Bobo and Chihuahua Martinez, mostly made up in the studio." }
+  - { art: e-empyrean, title: "Empyrean Isles", date: 1964-06-17, issue: "Blue Note BLP 4175, 1964", discogs: master/47777, text: "Cantaloupe Island is on it." }
+  - { art: e-maiden, title: "Maiden Voyage", date: 1965-03-17, issue: "Blue Note BLP 4195, 1965", discogs: master/47828, text: "With Freddie Hubbard, George Coleman, Ron Carter and Tony Williams." }
+  - { art: g-speakchild, title: "Speak Like a Child", date: 1968-03-06, issue: "Blue Note BST 84279, 1968", shop: 395084, discogs: release/395084, text: "A soft front line of flugelhorn, alto flute and bass trombone around the piano, with Thad Jones on flugelhorn." }
+  - { art: e-prisoner, title: "The Prisoner", date: 1969-04-18, sessions: "18, 21 and 23 April 1969", issue: "Blue Note BST 84321, 1969", shop: 8948441, discogs: release/8948441, text: "Dedicated to Martin Luther King Jr., and the last of his Blue Note records." }
+  - { art: e-albert, title: "Fat Albert Rotunda", date: 1969-10-04, sessions: "October to December 1969", issue: "Warner Bros. WS 1834, 1969", discogs: master/47798, text: "Soul music written for a Bill Cosby television special." }
+  - { art: e-mwandishi, title: "Mwandishi", date: 1970-12-31, issue: "Warner Bros. WS 1898, 1971", discogs: master/47845, text: "Every member of the band took a Swahili name. His means composer." }
+  - { art: e-crossings, title: "Crossings", date: 1972-02-15, sessions: "15 to 17 February 1972", issue: "Warner Bros. BS 2617, 1972", discogs: master/47740, text: "Patrick Gleeson's synthesizer joins the band." }
+  - { art: e-sextant, title: "Sextant", date: 1973, issue: "Columbia KC 32212, 1973", discogs: master/47891, text: "The last Mwandishi record and the first for Columbia." }
+  - { art: e-head, title: "Head Hunters", date: 1973-09, issue: "Columbia KC 32731, 1973", discogs: master/19493, text: "Chameleon. It became one of the best-selling jazz albums ever." }
+  - { art: e-thrust, title: "Thrust", date: 1974-08, issue: "Columbia PC 32965, 1974", discogs: master/47917, text: "With Mike Clark on drums. Butterfly and Actual Proof." }
+  - { art: e-manchild, title: "Man-Child", date: 1975, sessions: "1974 and 1975", issue: "Columbia PC 33812, 1975", discogs: master/47832, text: "Funk with guitars and horns." }
+  - { art: e-shock, title: "Future Shock", date: 1983, issue: "Columbia FC 38814, 1983", discogs: master/19473, text: "Rockit brought scratching to television all over the world." }
+
+live:
+  - { art: l-m-antibes, title: "Antibes", date: 1963-07, when: "July 1963", text: "The new rhythm section in the south of France, with George Coleman on tenor." }
+  - { art: l-m-plugged, title: "Plugged Nickel", date: 1965-12-22, when: "22 and 23 December 1965", text: "Two nights with the second quintet in a small Chicago club." }
+  - { art: l-vsop76, title: "V.S.O.P.", date: 1976-06-29, text: "A Herbie Hancock evening at the Newport festival in New York. Hubbard stands in for Miles Davis in the old quintet." }
+  - { art: l-corea-hancock, title: "Two Pianos", date: 1978-02, text: "He and Hancock tour with two grand pianos and no amplifiers." }
+  - { art: l-hancock-grammy, title: "Rockit", date: 1984-02-28, text: "Dancing robots and a turntable on American prime-time television." }
+
+guest:
+  - { art: royal, title: "Royal Flush", by: "Donald Byrd", date: 1961-09-21, issue: "Blue Note BLP 4101, 1962", discogs: master/38849, text: "Herbie Hancock's debut on Blue Note, with Pepper Adams, Butch Warren and Billy Higgins." }
+  - { art: f-tones, title: "Hub-Tones", by: "Freddie Hubbard", date: 1962-10-10, issue: "Blue Note BLP 4115, 1963", discogs: master/72373, text: "With James Spaulding and Herbie Hancock." }
+  - { art: persp, title: "A New Perspective", by: "Donald Byrd", date: 1963-01-12, issue: "Blue Note BLP 4124, 1964", discogs: master/38957, text: "A septet and eight singers, arranged by Duke Pearson. “Cristo Redentor” became the best known track." }
+  - { art: m-steps, title: "Seven Steps to Heaven", by: "Miles Davis", date: 1963-04-16, when: "16 April to 14 May 1963", issue: "Columbia CL 2051, 1963", discogs: master/65108, text: "Hancock, Ron Carter and Tony Williams appear with Miles Davis for the first time." }
+  - { art: m-esp, title: "E.S.P.", by: "Miles Davis", date: 1965-01-20, when: "20 to 22 January 1965", issue: "Columbia, 1965", discogs: master/62363, text: "The first studio album by the quintet with Wayne Shorter." }
+  - { art: u-happen, title: "Happenings", by: "Bobby Hutcherson", date: 1966-02-08, issue: "Blue Note BLP 4231, 1967", discogs: master/92909, text: "A quartet with Herbie Hancock, including Maiden Voyage." }
+  - { art: m-smiles, title: "Miles Smiles", by: "Miles Davis", date: 1966-10-24, when: "24 and 25 October 1966", issue: "Columbia, 1967", discogs: master/65601, text: "Footprints and Freedom Jazz Dance, with the second quintet." }
+  - { art: m-nefertiti, title: "Nefertiti", by: "Miles Davis", date: 1967-06-07, when: "7 June to 19 July 1967", issue: "Columbia, 1968", discogs: master/33067, text: "On the title track the horns repeat the tune while the rhythm section does the improvising." }
+  - { art: m-silent, title: "In a Silent Way", by: "Miles Davis", date: 1969-02-18, issue: "Columbia, 1969", discogs: master/8408, text: "Three electric keyboards and John McLaughlin on guitar, edited by Teo Macero from one session." }
+  - { art: f-clay, title: "Red Clay", by: "Freddie Hubbard", date: 1970-01-27, when: "27 to 29 January 1970", issue: "CTI CTI 6001, 1970", discogs: master/72319, text: "With Joe Henderson, Herbie Hancock, Ron Carter and Lenny White." }
+  - { art: v-sunflower, title: "Sunflower", by: "Milt Jackson", date: 1972-12-12, when: "12 and 13 December 1972", issue: "CTI 6024, 1973", discogs: master/117334, text: "With Freddie Hubbard and Herbie Hancock." }
+
+milestones:
+  - { title: "Born in Chicago", date: 1960-01, when: "12 April 1940" }
+  - { title: "Plays with the symphony", date: 1960-01, when: "1952", text: "At eleven he plays a Mozart concerto with the Chicago Symphony Orchestra." }
+  - { title: "With Donald Byrd", date: 1960-12, text: "Byrd brings him to New York and gets him his contract with Blue Note." }
+  - { title: "Joins Miles Davis", date: 1963-05 }
+  - { title: "Oscar", date: 1987, when: "1987", text: "For the music to Round Midnight." }
+  - { title: "Album of the Year", date: 2008-02-10, text: "River wins the main Grammy, the first jazz album to do so since Getz/Gilberto." }

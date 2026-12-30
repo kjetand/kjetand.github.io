@@ -11,50 +11,50 @@ eras:
   - { name: Last years, from: 1965.7, to: 1968, color: d }
 
 records:
-  - { title: Lush Life, date: 1957-08-16, sessions: "May 1957 to January 1958", issue: "Prestige 7188, 1961", art: lush, shop: 4941040, text: "Three sessions that Prestige put together in 1961, without asking Coltrane. Side one is a trio with only Earl May on bass and Art Taylor on drums." }
-  - { title: Blue Train, date: 1957-09-15, issue: "Blue Note 1577, 1958", art: bluetrain, shop: 22374112, text: "The only Blue Note album as a leader. With Lee Morgan, Curtis Fuller, Kenny Drew, Paul Chambers and Philly Joe Jones." }
-  - { title: Soultrane, date: 1958-02-07, issue: "Prestige 7142, 1958", art: soultrane, text: "With the Red Garland Trio: Garland, Paul Chambers and Art Taylor. Made three days after a Milestones session with Miles Davis." }
-  - { title: Giant Steps, date: 1959-05-04, sessions: "4 and 5 May, 2 December 1959", issue: "Atlantic 1311, 1960", art: giantsteps, shop: 10628465, text: "Only his own compositions. The chords of the title track are still a test for every saxophone player." }
-  - { title: My Favorite Things, date: 1960-10-21, sessions: "21, 24 and 26 October 1960", issue: "Atlantic, 1961", art: favorite, text: "The first album with Coltrane on soprano saxophone, and a radio hit. McCoy Tyner, Steve Davis and Elvin Jones play with him." }
-  - { title: Africa/Brass, date: 1961-05-23, sessions: "23 May and 7 June 1961", issue: "Impulse! A-6, 1961", art: africa, text: "The quartet with a big brass section. Eric Dolphy and Booker Little are in the band." }
-  - { title: Village Vanguard, date: 1961-11-02, sessions: "November 1961", issue: "Impulse! A-10, 1962", art: vanguard, shop: 7085686, text: "Three long tracks. Eric Dolphy plays bass clarinet on “Spiritual”, and “Chasin' the Trane” fills side two." }
-  - { title: Ellington & Coltrane, date: 1962-09-26, issue: "Impulse! A-30, 1963", art: ellington, shop: 13112127, text: "One day with Duke Ellington at the piano. They share the rhythm sections: Jimmy Garrison and Elvin Jones, Aaron Bell and Sam Woodyard." }
-  - { title: And Johnny Hartman, date: 1963-03-07, issue: "Impulse! A-40, 1963", art: hartman, text: "Six ballads with the singer Johnny Hartman and the quartet." }
-  - { title: Crescent, date: 1964-04-27, sessions: "27 April and 1 June 1964", issue: "Impulse! A-66, 1964", art: crescent, text: "The classic quartet with McCoy Tyner, Jimmy Garrison and Elvin Jones. Coltrane plays only tenor." }
-  - { title: A Love Supreme, date: 1964-12-09, issue: "Impulse! A-77, 1965", art: supreme, text: "A suite in four parts, recorded in one session. In “Psalm” Coltrane plays his own poem, almost one note for each syllable." }
-  - { title: Quartet Plays, date: 1965-02-17, sessions: "February and May 1965", issue: "Impulse! A-85, 1965", art: plays, shop: 2007863, text: "From Mary Poppins' “Chim Chim Cheree” to “Nature Boy”, with Art Davis as a second bass player on some tracks." }
-  - { title: Ascension, date: 1965-06-28, issue: "Impulse! A-95, 1966", art: ascension, text: "Eleven musicians, among them Freddie Hubbard, Archie Shepp and Pharoah Sanders, in one long piece." }
-  - { title: Kulu Sé Mama, date: 1965-10-14, sessions: "June and October 1965", issue: "Impulse! A-9106, 1967", art: kulu, shop: 4050167, text: "The last album released while Coltrane was alive." }
-  - { title: Expression, date: 1967-02-15, sessions: "15 February and 7 March 1967", issue: "Impulse! A-9120, 1967", art: expression, shop: 24752975, text: "With Alice Coltrane, Jimmy Garrison and Rashied Ali. Released in September 1967, two months after his death." }
-  - { title: Interstellar Space, date: 1967-02-22, issue: "Impulse!, 1974", art: interstellar, text: "Only saxophone, bells and Rashied Ali's drums. It was not released until 1974." }
+  - { title: Lush Life, date: 1957-08-16, sessions: "May 1957 to January 1958", issue: "Prestige 7188, 1961", art: lush, shop: 4941040, discogs: release/4941040, text: "Three sessions that Prestige put together in 1961, without asking Coltrane. Side one is a trio with only Earl May on bass and Art Taylor on drums." }
+  - { title: Blue Train, date: 1957-09-15, issue: "Blue Note 1577, 1958", art: bluetrain, shop: 22374112, discogs: release/22374112, text: "The only Blue Note album as a leader. With Lee Morgan, Curtis Fuller, Kenny Drew, Paul Chambers and Philly Joe Jones." }
+  - { title: Soultrane, date: 1958-02-07, issue: "Prestige 7142, 1958", art: soultrane, discogs: master/37307, text: "With the Red Garland Trio: Garland, Paul Chambers and Art Taylor. Made three days after a Milestones session with Miles Davis." }
+  - { title: Giant Steps, date: 1959-05-04, sessions: "4 and 5 May, 2 December 1959", issue: "Atlantic 1311, 1960", art: giantsteps, shop: 10628465, discogs: release/10628465, text: "Only his own compositions. The chords of the title track are still a test for every saxophone player." }
+  - { title: My Favorite Things, date: 1960-10-21, sessions: "21, 24 and 26 October 1960", issue: "Atlantic, 1961", art: favorite, discogs: master/32265, text: "The first album with Coltrane on soprano saxophone, and a radio hit. McCoy Tyner, Steve Davis and Elvin Jones play with him." }
+  - { title: Africa/Brass, date: 1961-05-23, sessions: "23 May and 7 June 1961", issue: "Impulse! A-6, 1961", art: africa, discogs: master/37337, text: "The quartet with a big brass section. Eric Dolphy and Booker Little are in the band." }
+  - { title: Village Vanguard, date: 1961-11-02, sessions: "November 1961", issue: "Impulse! A-10, 1962", art: vanguard, shop: 7085686, discogs: release/7085686, text: "Three long tracks. Eric Dolphy plays bass clarinet on “Spiritual”, and “Chasin' the Trane” fills side two." }
+  - { title: Ellington & Coltrane, date: 1962-09-26, issue: "Impulse! A-30, 1963", art: ellington, shop: 13112127, discogs: release/13112127, text: "One day with Duke Ellington at the piano. They share the rhythm sections: Jimmy Garrison and Elvin Jones, Aaron Bell and Sam Woodyard." }
+  - { title: And Johnny Hartman, date: 1963-03-07, issue: "Impulse! A-40, 1963", art: hartman, discogs: master/32342, text: "Six ballads with the singer Johnny Hartman and the quartet." }
+  - { title: Crescent, date: 1964-04-27, sessions: "27 April and 1 June 1964", issue: "Impulse! A-66, 1964", art: crescent, discogs: master/37368, text: "The classic quartet with McCoy Tyner, Jimmy Garrison and Elvin Jones. Coltrane plays only tenor." }
+  - { title: A Love Supreme, date: 1964-12-09, issue: "Impulse! A-77, 1965", art: supreme, discogs: master/32287, text: "A suite in four parts, recorded in one session. In “Psalm” Coltrane plays his own poem, almost one note for each syllable." }
+  - { title: Quartet Plays, date: 1965-02-17, sessions: "February and May 1965", issue: "Impulse! A-85, 1965", art: plays, shop: 2007863, discogs: release/2007863, text: "From Mary Poppins' “Chim Chim Cheree” to “Nature Boy”, with Art Davis as a second bass player on some tracks." }
+  - { title: Ascension, date: 1965-06-28, issue: "Impulse! A-95, 1966", art: ascension, discogs: master/32364, text: "Eleven musicians, among them Freddie Hubbard, Archie Shepp and Pharoah Sanders, in one long piece." }
+  - { title: Kulu Sé Mama, date: 1965-10-14, sessions: "June and October 1965", issue: "Impulse! A-9106, 1967", art: kulu, shop: 4050167, discogs: release/4050167, text: "The last album released while Coltrane was alive." }
+  - { title: Expression, date: 1967-02-15, sessions: "15 February and 7 March 1967", issue: "Impulse! A-9120, 1967", art: expression, shop: 24752975, discogs: release/24752975, text: "With Alice Coltrane, Jimmy Garrison and Rashied Ali. Released in September 1967, two months after his death." }
+  - { title: Interstellar Space, date: 1967-02-22, issue: "Impulse!, 1974", art: interstellar, discogs: master/75755, text: "Only saxophone, bells and Rashied Ali's drums. It was not released until 1974." }
 
 live:
-  - { title: Five Spot with Monk, date: 1957-07, to: 1957-12, text: "Half a year in Thelonious Monk's quartet at the Five Spot in New York." }
-  - { title: Carnegie Hall, date: 1957-11-29, text: "Thelonious Monk's quartet, taped by Voice of America. The tape was found much later, and Blue Note released it in 2005." }
-  - { title: Last tour with Miles, date: 1960-03, when: Spring 1960, text: "The last tour with the Miles Davis group. In France, parts of the audience boo his long solos." }
-  - { title: Jazz Gallery, date: 1960-05, when: "1960", text: "The first quartet of his own plays in New York. McCoy Tyner and Elvin Jones soon join." }
-  - { title: Village Vanguard, date: 1961-11-01, to: 1961-11-05, shop: 7085686, text: "The nights recorded for Impulse!, with Eric Dolphy in the group." }
-  - { title: Birdland, date: 1963-10-08, text: "Three tracks on Live at Birdland (Impulse! A-50) come from this night." }
-  - { title: Stockholm and Berlin, date: 1963-10-22, to: 1963-11-02, text: "The classic quartet in Europe. Pablo released the tapes in 1977 as Afro Blue Impressions." }
-  - { title: Newport, date: 1965-07-02, text: "Four days after Ascension. Coltrane shares the album New Thing at Newport with Archie Shepp." }
-  - { title: Seattle, date: 1965-09-30, text: "The quartet with Pharoah Sanders and Donald Garrett. Released in 1971." }
-  - { title: Vanguard Again, date: 1966-05-28, text: "Back at the Village Vanguard with Pharoah Sanders, Alice Coltrane, Jimmy Garrison and Rashied Ali." }
-  - { title: Japan, date: 1966-07-11, to: 1966-07-22, text: "His only tour of Japan. Two concerts in Tokyo were recorded for radio." }
-  - { title: Olatunji Center, date: 1967-04-23, text: "The last recorded concert, at the Olatunji Center of African Culture in New York." }
+  - { art: l-trane-0, title: Five Spot with Monk, date: 1957-07, to: 1957-12, text: "Half a year in Thelonious Monk's quartet at the Five Spot in New York." }
+  - { art: l-trane-1, title: Carnegie Hall, date: 1957-11-29, text: "Thelonious Monk's quartet, taped by Voice of America. The tape was found much later, and Blue Note released it in 2005." }
+  - { art: l-trane-2, title: Last tour with Miles, date: 1960-03, when: Spring 1960, text: "The last tour with the Miles Davis group. In France, parts of the audience boo his long solos." }
+  - { art: l-trane-3, title: Jazz Gallery, date: 1960-05, when: "1960", text: "The first quartet of his own plays in New York. McCoy Tyner and Elvin Jones soon join." }
+  - { art: l-vanguard-1961, title: Village Vanguard, date: 1961-11-01, to: 1961-11-05, shop: 7085686, text: "The nights recorded for Impulse!, with Eric Dolphy in the group." }
+  - { art: l-trane-5, title: Birdland, date: 1963-10-08, text: "Three tracks on Live at Birdland (Impulse! A-50) come from this night." }
+  - { art: l-trane-6, title: Stockholm and Berlin, date: 1963-10-22, to: 1963-11-02, text: "The classic quartet in Europe. Pablo released the tapes in 1977 as Afro Blue Impressions." }
+  - { art: l-trane-7, title: Newport, date: 1965-07-02, text: "Four days after Ascension. Coltrane shares the album New Thing at Newport with Archie Shepp." }
+  - { art: l-trane-8, title: Seattle, date: 1965-09-30, text: "The quartet with Pharoah Sanders and Donald Garrett. Released in 1971." }
+  - { art: l-trane-9, title: Vanguard Again, date: 1966-05-28, text: "Back at the Village Vanguard with Pharoah Sanders, Alice Coltrane, Jimmy Garrison and Rashied Ali." }
+  - { art: l-trane-10, title: Japan, date: 1966-07-11, to: 1966-07-22, text: "His only tour of Japan. Two concerts in Tokyo were recorded for radio." }
+  - { art: l-trane-11, title: Olatunji Center, date: 1967-04-23, text: "The last recorded concert, at the Olatunji Center of African Culture in New York." }
 
 guest:
-  - { title: "'Round About Midnight", by: Miles Davis, date: 1955-10-26, issue: "Columbia, 1957", text: "The first of three sessions for the album." }
-  - { title: "Steamin'", by: Miles Davis, date: 1956-05-11, issue: "Prestige 7200", shop: 7073526, text: "From the two long sessions in 1956 that also gave Cookin', Relaxin' and Workin'." }
-  - { title: Tenor Madness, by: Sonny Rollins, date: 1956-05-24, issue: "Prestige, 1956", text: "The title track is the only known recording of Rollins and Coltrane together." }
-  - { title: "Cookin'", by: Miles Davis, date: 1956-10-26, issue: "Prestige, 1957" }
-  - { title: The Cats, by: Tommy Flanagan, date: 1957-04-18, issue: "New Jazz 8217, 1959", text: "With Kenny Burrell and Idrees Sulieman." }
-  - { title: "Monk's Music", by: Thelonious Monk, date: 1957-06-25, issue: "Riverside, 1957", text: "Coltrane next to Coleman Hawkins in Monk's septet." }
-  - { title: "Sonny's Crib", by: Sonny Clark, date: 1957-09-01, issue: "Blue Note 1576, 1958", text: "Two weeks before Blue Train, with Curtis Fuller and Paul Chambers in both bands." }
-  - { title: Milestones, by: Miles Davis, date: 1958-02-04, issue: "Columbia 1193, 1958", shop: 10772385, text: "The quintet has become a sextet, with Cannonball Adderley on alto." }
-  - { title: Stereo Drive, by: Cecil Taylor, date: 1958-10-13, issue: "United Artists, 1959", text: "The mono edition is called Hard Driving Jazz." }
-  - { title: Bags & Trane, by: Milt Jackson, date: 1959-01-15, issue: "Atlantic 1368, 1961", shop: 20724349, text: "The only album the two made together." }
-  - { title: Kind of Blue, by: Miles Davis, date: 1959-03-02, issue: "Columbia, 1959", text: "With Cannonball Adderley, Bill Evans, Wynton Kelly, Paul Chambers and Jimmy Cobb." }
-  - { title: Someday My Prince Will Come, by: Miles Davis, date: 1961-03-20, issue: "Columbia, 1961", text: "Coltrane had left the group, but came back to play on two tracks." }
+  - { art: g-rab, title: "'Round About Midnight", by: Miles Davis, date: 1955-10-26, issue: "Columbia, 1957", discogs: master/9130, text: "The first of three sessions for the album." }
+  - { art: g-steamin, title: "Steamin'", by: Miles Davis, date: 1956-05-11, issue: "Prestige 7200", shop: 7073526, discogs: release/7073526, text: "From the two long sessions in 1956 that also gave Cookin', Relaxin' and Workin'." }
+  - { art: g-tenormad, title: Tenor Madness, by: Sonny Rollins, date: 1956-05-24, issue: "Prestige, 1956", discogs: master/242177, text: "The title track is the only known recording of Rollins and Coltrane together." }
+  - { art: g-cookin, title: "Cookin'", by: Miles Davis, date: 1956-10-26, issue: "Prestige, 1957", discogs: master/65583 }
+  - { art: g-cats, title: The Cats, by: Tommy Flanagan, date: 1957-04-18, issue: "New Jazz 8217, 1959", discogs: master/442058, text: "With Kenny Burrell and Idrees Sulieman." }
+  - { art: g-monksmusic, title: "Monk's Music", by: Thelonious Monk, date: 1957-06-25, issue: "Riverside, 1957", discogs: master/120732, text: "Coltrane next to Coleman Hawkins in Monk's septet." }
+  - { art: g-crib, title: "Sonny's Crib", by: Sonny Clark, date: 1957-09-01, issue: "Blue Note 1576, 1958", discogs: master/218694, text: "Two weeks before Blue Train, with Curtis Fuller and Paul Chambers in both bands." }
+  - { art: g-milestones, title: Milestones, by: Miles Davis, date: 1958-02-04, issue: "Columbia 1193, 1958", shop: 10772385, discogs: release/10772385, text: "The quintet has become a sextet, with Cannonball Adderley on alto." }
+  - { art: g-stereodrive, title: Stereo Drive, by: Cecil Taylor, date: 1958-10-13, issue: "United Artists, 1959", discogs: master/274585, text: "The mono edition is called Hard Driving Jazz." }
+  - { art: g-bagstrane, title: Bags & Trane, by: Milt Jackson, date: 1959-01-15, issue: "Atlantic 1368, 1961", shop: 20724349, discogs: release/20724349, text: "The only album the two made together." }
+  - { art: g-kindofblue, title: Kind of Blue, by: Miles Davis, date: 1959-03-02, issue: "Columbia, 1959", discogs: master/5460, text: "With Cannonball Adderley, Bill Evans, Wynton Kelly, Paul Chambers and Jimmy Cobb." }
+  - { art: g-prince, title: Someday My Prince Will Come, by: Miles Davis, date: 1961-03-20, issue: "Columbia, 1961", discogs: master/122262, text: "Coltrane had left the group, but came back to play on two tracks." }
 
 milestones:
   - { title: Joins Miles, date: 1955-10, text: "Miles Davis calls, and Coltrane joins the quintet with Red Garland, Paul Chambers and Philly Joe Jones." }

@@ -1,0 +1,49 @@
+# Timeline of Yusef Lateef. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1949, 2014]
+start: [1954, 1970]     # the years wide screens start with
+phone: [1956.5, 1958.1]  # the years phones start with
+eras:
+  - { name: "Swing and Bebop", from: 1949, to: 1957, color: c }
+  - { name: "Detroit", from: 1957, to: 1960, color: a }
+  - { name: "New York", from: 1960, to: 1963.8, color: d }
+  - { name: "Impulse and Atlantic", from: 1963.8, to: 1980, color: b }
+  - { name: "Teacher", from: 1980, to: 2014, color: e }
+
+records:
+  - { art: yl-thinker, title: "Jazz for the Thinker", date: 1957-04-05, issue: "Savoy MG 12109, 1957", discogs: master/345584, text: "His band drove from Detroit to New Jersey, recorded and drove home again." }
+  - { art: yl-stable, title: "Stable Mates", date: 1957-04-05, sessions: "5 and 9 April 1957", issue: "Savoy MG 12115, 1957", shop: 4987613, discogs: release/4987613, text: "A split album with A. K. Salim. The sleeve shows chess knights." }
+  - { art: yl-mood, title: "Jazz Mood", date: 1957-04-09, issue: "Savoy MG 12103, 1957", discogs: master/345585, text: "He plays the argol, and others tambourine, rebab and earth-board." }
+  - { art: yl-prayer, title: "Prayer to the East", date: 1957-10-10, issue: "Savoy MG 12117, 1957", discogs: "search/?q=Yusef+Lateef+Prayer+to+the+East&type=master", text: "With Wilbur Harden on flugelhorn." }
+  - { art: yl-sounds, title: "The Sounds of Yusef", date: 1957-10-11, issue: "Prestige PRLP 7122, 1958", discogs: "search/?q=Yusef+Lateef+The+Sounds+of+Yusef&type=master", text: "Balloons and a 7-Up bottle are among the instruments." }
+  - { art: yl-other, title: "Other Sounds", date: 1957-10-11, issue: "New Jazz NJLP 8218, 1959", discogs: master/145290, text: "More from the same day." }
+  - { art: yl-cry, title: "Cry! – Tender", date: 1959-10-16, issue: "New Jazz NJLP 8234, 1960", discogs: master/240008, text: "On oboe for the first time on record." }
+  - { art: yl-eastern, title: "Eastern Sounds", date: 1961-09-05, issue: "Moodsville MVLP 22, 1961", discogs: master/84302, text: "Love Theme from Spartacus, with Barry Harris on piano." }
+  - { art: yl-into, title: "Into Something", date: 1961-12-29, issue: "New Jazz NJLP 8272, 1962", discogs: master/168028, text: "With Barry Harris and Elvin Jones." }
+  - { art: yl-peps, title: "Live at Pep's", date: 1964-06-29, issue: "Impulse! A-69, 1965", discogs: master/84304, text: "A club in Philadelphia, with Richard Williams on trumpet." }
+  - { art: yl-psych, title: "Psychicemotus", date: 1965-07-21, sessions: "21 and 22 July 1965", issue: "Impulse! A-92, 1966", discogs: master/168032, text: "He plays bamboo flute and Chinese globular flute among others." }
+  - { art: yl-flat, title: "A Flat, G Flat and C", date: 1966-03-08, sessions: "8 and 9 March 1966", issue: "Impulse! A-9117, 1966", shop: 26807132, discogs: release/26807132, text: "Blues in many shapes, most of them his own." }
+  - { art: yl-golden, title: "The Golden Flute", date: 1966-06-15, sessions: "15 and 16 June 1966", issue: "Impulse! A-9125, 1966", discogs: master/84310, text: "The last of his albums for Impulse!" }
+  - { art: yl-blue, title: "The Blue Yusef Lateef", date: 1968-04-23, sessions: "23 and 24 April 1968", issue: "Atlantic SD 1508, 1968", discogs: master/84300, text: "With Blue Mitchell, Buddy Lucas and the Sweet Inspirations." }
+  - { art: yl-detroit, title: "Yusef Lateef's Detroit", date: 1969-02-04, sessions: "4 to 6 February 1969", issue: "Atlantic SD 1525, 1969", discogs: master/145293, text: "Each tune is a street or place in the city where he grew up." }
+
+live:
+  - { art: l-lateef-klein, title: "Klein's Show Bar", date: 1957, when: "from 1956", text: "Six nights a week with his own band." }
+  - { art: l-lateef-vanguard, title: "Village Vanguard", date: 1962-01-12, when: "12 and 14 January 1962", text: "New in the Adderley sextet, and Riverside is recording." }
+  - { art: l-lateef-peps, title: "Pep's", date: 1964-06-29, text: "One night was enough for two and a half records." }
+
+guest:
+  - { art: cf-images, title: "Images of Curtis Fuller", by: "Curtis Fuller", date: 1960-06-06, when: "6 and 7 June 1960", issue: "Savoy MG 12151, 1960", discogs: master/370036, text: "With Lee Morgan, Wilbur Harden, Yusef Lateef and McCoy Tyner." }
+  - { art: g-grantstand, title: "Grantstand", by: "Grant Green", date: 1961-08-01, issue: "Blue Note BLP 4086, 1962", discogs: "search/?q=Grant+Green+Grantstand&type=master", text: "With Brother Jack McDuff on organ." }
+  - { art: g-sextetny, title: "The Cannonball Adderley Sextet in New York", by: "Cannonball Adderley", date: 1962-01-12, when: "12 and 14 January 1962", issue: "Riverside RLP 404, 1962", discogs: "search/?q=Cannonball+Adderley+The+Cannonball+Adderley+Sextet+in+New+York&type=master", text: "Live at the Village Vanguard, just after Lateef joined the band." }
+
+milestones:
+  - { title: "Born in Chattanooga", date: 1949-01, when: "9 October 1920", text: "As William Emanuel Huddleston. The family moved to Detroit when he was five." }
+  - { title: "With Dizzy Gillespie", date: 1949, text: "Joins the big band." }
+  - { title: "Takes his name", date: 1950, when: "about 1950", text: "He converts to Islam and becomes Yusef Lateef." }
+  - { title: "Doctor of Education", date: 1975, text: "From the University of Massachusetts." }
+  - { title: "In Nigeria", date: 1981, when: "1981 to 1985", text: "Researches the Fulani flute in Zaria." }
+  - { title: "Grammy", date: 1988, when: "1988", text: "For Yusef Lateef's Little Symphony, where he plays every part." }
+  - { title: "NEA Jazz Master", date: 2010 }
+  - { title: "Dies in Shutesbury", date: 2013-12-23, text: "Ninety-three years old." }

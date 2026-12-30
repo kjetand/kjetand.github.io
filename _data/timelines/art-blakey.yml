@@ -1,0 +1,51 @@
+# Timeline of Art Blakey. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1944, 1991]
+start: [1952, 1968]     # the years wide screens start with
+phone: [1960.5, 1962.1]  # the years phones start with
+eras:
+  - { name: "Bebop", from: 1944, to: 1954, color: c }
+  - { name: "First Messengers", from: 1954, to: 1958.7, color: a }
+  - { name: "Moanin' and Shorter", from: 1958.7, to: 1964.8, color: d }
+  - { name: "Schoolmaster", from: 1964.8, to: 1991, color: b }
+
+records:
+  - { art: b-birdland, title: "A Night at Birdland, Vol. 1", date: 1954-02-21, issue: "Blue Note BLP 5037, 1954", shop: 4293538, discogs: release/4293538, text: "Clifford Brown, Lou Donaldson, Horace Silver and Curly Russell, introduced by Pee Wee Marquette." }
+  - { art: g-silvermess, title: "And the Jazz Messengers", date: 1954-11-13, issue: "Blue Note BLP 1518, 1956", shop: 2301336, discogs: release/2301336, text: "The album with “The Preacher” and “Doodlin'”." }
+  - { art: b-bohemia, title: "At the Cafe Bohemia, Vol. 1", date: 1955-11-23, issue: "Blue Note BLP 1507, 1956", discogs: "search/?q=Art+Blakey+At+the+Cafe+Bohemia%2C+Vol.+1&type=master", text: "The first Jazz Messengers, with Kenny Dorham, Hank Mobley and Horace Silver." }
+  - { art: g-messengers, title: "The Jazz Messengers", date: 1956-04-06, issue: "Columbia CL 897, 1956", discogs: master/155022, text: "The Messengers with Hank Mobley, Horace Silver and Doug Watkins." }
+  - { art: g-hardbop, title: "Hard Bop", date: 1956-12-12, sessions: "12 and 13 December 1956", issue: "Columbia CL 1040, 1957", discogs: master/264956, text: "With Jackie McLean and Bill Hardman." }
+  - { art: g-withmonk, title: "Jazz Messengers with Monk", date: 1957-05-14, issue: "Atlantic 1278, 1958", discogs: master/687395, text: "Thelonious Monk sits in with the Messengers and brings his own tunes." }
+  - { art: b-moanin, title: "Moanin'", date: 1958-10-30, issue: "Blue Note BLP 4003, 1959", shop: 757945, discogs: release/757945, text: "Bobby Timmons wrote the title tune, Benny Golson most of the rest, and Lee Morgan was twenty." }
+  - { art: b-bigbeat, title: "The Big Beat", date: 1960-03-06, issue: "Blue Note BLP 4029, 1960", discogs: master/62448, text: "The first Blue Note album with Wayne Shorter in the band. Dat Dere is on it." }
+  - { art: b-tunisia, title: "A Night in Tunisia", date: 1960-08-07, sessions: "7 and 14 August 1960", issue: "Blue Note BLP 4049, 1961", discogs: master/176732, text: "The title track runs for eleven minutes and is mostly drums." }
+  - { art: b-corner, title: "Meet You at the Jazz Corner of the World, Vol. 1", date: 1960-09-14, issue: "Blue Note BLP 4054, 1961", discogs: master/392817, text: "Birdland again, now with Wayne Shorter as musical director." }
+  - { art: b-album, title: "Art Blakey!!!!! Jazz Messengers!!!!!", date: 1961-06-13, sessions: "13 and 14 June 1961", issue: "Impulse! A-7, 1961", discogs: master/176733, text: "The first sextet, with Curtis Fuller added." }
+  - { art: b-mosaic, title: "Mosaic", date: 1961-10-02, issue: "Blue Note BLP 4090, 1962", discogs: master/62494, text: "Freddie Hubbard and Cedar Walton are new in the band." }
+  - { art: b-buhaina, title: "Buhaina's Delight", date: 1961-11-28, sessions: "28 November and 18 December 1961", issue: "Blue Note BLP 4104, 1963", discogs: master/62701, text: "Buhaina was Blakey's Muslim name, and Bu his nickname." }
+  - { art: b-caravan, title: "Caravan", date: 1962-10-23, sessions: "23 and 24 October 1962", issue: "Riverside RLP 438, 1963", discogs: master/62733, text: "The sextet's first album for Riverside." }
+  - { art: b-free, title: "Free for All", date: 1964-02-10, issue: "Blue Note BLP 4170, 1965", discogs: master/209379, text: "The sextet at its loudest." }
+  - { art: b-indes, title: "Indestructible", date: 1964-04-24, sessions: "24 April and 15 May 1964", issue: "Blue Note BLP 4193, 1966", discogs: master/62559, text: "Lee Morgan is back. It was the band's last Blue Note session with Wayne Shorter." }
+
+live:
+  - { art: l-blakey-paris58, title: "Club Saint-Germain", date: 1958-12-21, text: "Moanin' is a craze in Paris. RCA recorded three LPs in the cellar." }
+  - { art: l-blakey-tokyo, title: "Tokyo", date: 1961-01, text: "Thousands meet the band at the airport. He called it one of the high points of his life." }
+  - { art: l-blakey-keystone, title: "Keystone Korner", date: 1978-05, text: "A new set of young Messengers, recorded as In This Korner." }
+
+guest:
+  - { art: m-dig, title: "Dig", by: "Miles Davis", date: 1951-10-05, issue: "Prestige PRLP 7012, 1956", discogs: release/2259957, text: "With Sonny Rollins and a nineteen-year-old Jackie McLean, on his first record date." }
+  - { art: s-trio, title: "Introducing the Horace Silver Trio", by: "Horace Silver", date: 1952-10-09, when: "9 and 20 October 1952", issue: "Blue Note BLP 5018, 1952", discogs: master/487897, text: "His first record as a leader, with Art Blakey on drums. It came about after a Lou Donaldson date fell through." }
+  - { art: p-trio, title: "Thelonious Monk Trio", by: "Thelonious Monk", date: 1952-10-15, when: "1952 and 1954", issue: "Prestige PRLP 7027, 1956", discogs: master/176752, text: "With Art Blakey and Max Roach." }
+  - { art: s-vol4, title: "Horace Silver Quintet, Vol. 4", by: "Horace Silver", date: 1955-02-06, issue: "Blue Note BLP 5062, 1955", shop: 8632474, discogs: release/8632474, text: "Ten-inch LP with The Preacher. Alfred Lion first thought that tune too old-fashioned to put out." }
+  - { art: o-quintet, title: "Hank Mobley Quartet", by: "Hank Mobley", date: 1955-03-27, issue: "Blue Note BLP 5066, 1955", discogs: master/606541, text: "His first record as a leader, a ten-inch LP with Horace Silver, Doug Watkins and Art Blakey." }
+  - { art: r-vol2, title: "Volume 2", by: "Sonny Rollins", date: 1957-04-14, issue: "Blue Note BLP 1558, 1957", discogs: master/225610, text: "Both Horace Silver and Thelonious Monk play the piano, with J. J. Johnson and Art Blakey." }
+  - { art: g-somethin, title: "Somethin' Else", by: "Cannonball Adderley", date: 1958-03-09, issue: "Blue Note BLP 1595, 1958", discogs: release/10594356, text: "A rare date as a sideman after he became famous. Autumn Leaves is the opening track." }
+  - { art: o-soul, title: "Soul Station", by: "Hank Mobley", date: 1960-02-07, issue: "Blue Note BLP 4031, 1960", discogs: master/62796, text: "A quartet with Wynton Kelly, Paul Chambers and Art Blakey, and the record most people start with." }
+
+milestones:
+  - { title: "Born in Pittsburgh", date: 1944-01, when: "11 October 1919", text: "He started out on piano." }
+  - { title: "With Billy Eckstine", date: 1944, text: "The big band where nearly all the beboppers played." }
+  - { title: "In West Africa", date: 1948, when: "about 1948", text: "Travels to study religion and philosophy." }
+  - { title: "Grammy", date: 1985, when: "1985", text: "For New York Scene, with the young Messengers." }
+  - { title: "Dies in New York", date: 1990-10-16, text: "Seventy-one years old, with a band on the road almost to the end." }

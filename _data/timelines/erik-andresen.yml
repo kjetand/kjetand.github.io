@@ -1,0 +1,33 @@
+# Timeline of Erik Andresen. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1956, 1992]
+start: [1962, 1978]     # the years wide screens start with
+phone: [1969.25, 1970.85]  # the years phones start with
+eras:
+  - { name: "Early Years", from: 1956, to: 1967, color: c }
+  - { name: "The Quartet", from: 1967, to: 1972.9, color: a }
+  - { name: "Bands and Orchestra", from: 1972.9, to: 1992, color: b }
+
+records:
+  - { art: ea-coin, title: "Cointreau", date: 1969, issue: "Jazzaggression, 2018", shop: 12748950, discogs: release/12748950, text: "Recorded in 1969 but not released until 2018." }
+  - { art: ea-gip, title: "Gip", date: 1970, issue: "Flower, 1971", shop: 9447646, discogs: release/9447646, text: "The quartet: Roy Hellvin, piano, Tore Nordlie, bass, and Svein Christiansen, drums." }
+
+live:
+  - { art: l-andresen-montreux, title: "Montreux", date: 1969-06, text: "At the festival with trombonist Frode Thingnæs, whose quintet he had been in since 1961." }
+  - { art: l-andresen-kongsberg, title: "Kongsberg", date: 1970-06, text: "The quartet is the festival's jam-session band." }
+  - { art: l-andresen-molde, title: "Molde", date: 1970-08, text: "House band at Norway's other big jazz festival too." }
+
+guest: []
+
+milestones:
+  - { title: "Born in Oslo", date: 1956-01, when: "21 March 1941", text: "Among friends he was called Gorki." }
+  - { title: "First job", date: 1956, text: "Plays clarinet in The Modern Swing Group at fifteen." }
+  - { title: "The America boat", date: 1958, when: "1958 to 1959", text: "Plays on board the liner to New York, with special permission because he was so young." }
+  - { title: "On the radio", date: 1959, text: "In a quintet with Bjørn Johansen. The same year he joins Kjell Karlsen's big band." }
+  - { title: "Army band", date: 1961, when: "1961 to 1967", text: "Professional musician in the Norwegian army's staff band." }
+  - { title: "Oslo Philharmonic", date: 1967, text: "Solo clarinettist in the orchestra for the rest of his life." }
+  - { title: "EBU Big Band", date: 1973 }
+  - { title: "Appaloosa", date: 1977, when: "1977 to 1985", text: "Regular member of Appaloosa Mainstream Ensemble. Live at Downtown came out in 1978 and Andresen Songbook in 1979." }
+  - { title: "With Laila Dalseth", date: 1978, text: "Plays on one of the singer's records." }
+  - { title: "Dies in Oslo", date: 1991-08-08, text: "Fifty years old." }

@@ -1,0 +1,39 @@
+# Timeline of Clifford Brown. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1950, 1957]
+start: [1950, 1957]     # the years wide screens start with
+phone: [1953.75, 1955.35]  # the years phones start with
+eras:
+  - { name: "Starting Out", from: 1950, to: 1953.4, color: c }
+  - { name: "First Records", from: 1953.4, to: 1954.5, color: a }
+  - { name: "Brown and Roach", from: 1954.5, to: 1956.6, color: b }
+
+records:
+  - { art: x-memorial, title: "Memorial Album", date: 1953-06-09, sessions: "9 June and 28 August 1953", issue: "Blue Note BLP 1526, 1956", shop: 24381488, discogs: release/24381488, text: "His first two Blue Note sessions, put together as a twelve-inch LP in the year he died." }
+  - { art: x-brownroach, title: "Clifford Brown & Max Roach", date: 1954-08-02, sessions: "August 1954 and February 1955", issue: "EmArcy MG 36036, 1955", shop: 19125328, discogs: release/19125328, text: "Daahoud, Joy Spring, Jordu and Parisian Thoroughfare on one record." }
+  - { art: x-inc, title: "Brown and Roach Incorporated", date: 1954-08-03, sessions: "2 to 6 August 1954", issue: "EmArcy MG 36008, 1955", shop: 2370629, discogs: release/2370629, text: "The new quintet in Los Angeles, with Harold Land on tenor and Richie Powell on piano." }
+  - { art: x-bestcoast, title: "Best Coast Jazz", date: 1954-08-11, issue: "EmArcy MG 36039, 1956", discogs: master/410997, text: "A long studio jam with Herb Geller, Joe Maini and Walter Benton." }
+  - { art: x-strings, title: "Clifford Brown with Strings", date: 1955-01-18, sessions: "18 to 20 January 1955", issue: "EmArcy MG 36005, 1955", discogs: master/269219, text: "Ballads with strings arranged by Neal Hefti, a record nearly every trumpeter has studied." }
+  - { art: x-study, title: "Study in Brown", date: 1955-02-23, sessions: "23 to 25 February 1955", issue: "EmArcy MG 36037, 1955", shop: 1146247, discogs: release/1146247, text: "Cherokee, Sandu and Jacqui by the quintet at full strength." }
+  - { art: g-basin, title: "At Basin Street", date: 1956-01-04, sessions: "4 January, 16 and 17 February 1956", issue: "EmArcy MG-36070, 1956", shop: 6487881, discogs: release/6487881, text: "His first studio album with the quintet." }
+
+live:
+  - { art: l-brown-stock, title: "Stockholm", date: 1953-09-15, text: "On tour with Lionel Hampton he slips out to record with Art Farmer and Swedish musicians, although Hampton had forbidden it." }
+  - { art: l-brown-cal, title: "California", date: 1954-08-30, text: "The Brown and Roach quintet plays its first big concerts on the West Coast." }
+  - { art: l-brown-newport, title: "Newport", date: 1955-07-16, text: "The quintet plays the second Newport festival." }
+  - { art: l-brown-beehive, title: "Bee Hive", date: 1955-11-07, text: "A long jam session with Sonny Rollins, who was living in Chicago and joined the band soon after." }
+
+guest:
+  - { art: b-birdland, title: "A Night at Birdland, Vol. 1", by: "Art Blakey", date: 1954-02-21, issue: "Blue Note BLP 5037, 1954", shop: 4293538, discogs: release/4293538, text: "Clifford Brown, Lou Donaldson, Horace Silver and Curly Russell, introduced by Pee Wee Marquette." }
+  - { art: g-dinah, title: "Dinah Jams", by: "Dinah Washington", date: 1954-08-14, issue: "EmArcy MG 36000, 1955", discogs: master/243750, text: "A studio party with an audience, Dinah Washington at the front and three trumpeters behind her." }
+  - { art: g-svaughan, title: "Sarah Vaughan", by: "Sarah Vaughan", date: 1954-12-16, when: "16 and 18 December 1954", issue: "EmArcy MG 36004, 1955", discogs: master/229892, text: "Lullaby of Birdland, with Clifford Brown, Paul Quinichette and Herbie Mann." }
+  - { art: g-merrill, title: "Helen Merrill", by: "Helen Merrill", date: 1954-12-22, when: "22 to 24 December 1954", issue: "EmArcy MG 36006, 1955", discogs: master/210232, text: "Arranged by a twenty-one-year-old Quincy Jones. You'd Be So Nice to Come Home To has one of Brown's best-known solos." }
+  - { art: r-plus4, title: "Plus 4", by: "Sonny Rollins", date: 1956-03-22, issue: "Prestige PRLP 7038, 1956", discogs: release/24184658, text: "The Clifford Brown and Max Roach quintet under another name. Valse Hot and Pent-Up House come from here." }
+
+milestones:
+  - { title: "Born in Wilmington", date: 1950-01, when: "30 October 1930", text: "In Delaware." }
+  - { title: "A year in hospital", date: 1950-06, text: "A car accident nearly ends his career before it has started. Dizzy Gillespie visits him and urges him to go on." }
+  - { title: "With Lionel Hampton", date: 1953-08, text: "Joins the big band for a tour of Europe, next to Art Farmer and Quincy Jones." }
+  - { title: "New Star", date: 1954, text: "Wins the critics' poll in Down Beat for new trumpeters." }
+  - { title: "Killed on the turnpike", date: 1956-06-26, text: "He is twenty-five. Pianist Richie Powell and his wife Nancy die in the same car. Benny Golson writes I Remember Clifford." }

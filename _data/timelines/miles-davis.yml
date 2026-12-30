@@ -1,0 +1,75 @@
+# Timeline of Miles Davis. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1945, 1992]
+start: [1949, 1966]     # the years wide screens start with
+phone: [1955.6, 1957]  # the years phones start with
+eras:
+  - { name: Bebop and Cool, from: 1945, to: 1951, color: c }
+  - { name: Prestige and Blue Note, from: 1951, to: 1955.8, color: a }
+  - { name: First Great Quintet, from: 1955.8, to: 1963.2, color: b }
+  - { name: Second Quintet, from: 1963.2, to: 1968.6, color: d }
+  - { name: Electric, from: 1968.6, to: 1975.8, color: c }
+  - { name: Silence, from: 1975.8, to: 1980.4, color: e }
+  - { name: Comeback, from: 1980.4, to: 1992, color: a }
+
+records:
+  - { art: m-birth, title: "Birth of the Cool", date: 1949-01-21, sessions: "21 January and 22 April 1949, 9 March 1950", issue: "Capitol T-762, 1957", discogs: master/62308, text: "Three sessions with a nine-piece band, collected on one LP years later. Gerry Mulligan, Lee Konitz, John Lewis and Gil Evans were all part of it." }
+  - { art: m-dig, title: "Dig", date: 1951-10-05, issue: "Prestige PRLP 7012, 1956", discogs: release/2259957, text: "With Sonny Rollins and a nineteen-year-old Jackie McLean, on his first record date." }
+  - { art: m-vol1, title: "Volume 1", date: 1952-05-09, sessions: "9 May 1952, 20 April 1953 and 6 March 1954", issue: "Blue Note BLP 1501, 1956", shop: 12122237, discogs: release/12122237, text: "Three Blue Note sessions with J. J. Johnson, Jackie McLean, Horace Silver and Art Blakey." }
+  - { art: m-vol2, title: "Volume 2", date: 1953-04-20, sessions: "9 May 1952, 20 April 1953 and 6 March 1954", issue: "Blue Note BLP 1502, 1956", shop: 2108054, discogs: release/2108054, text: "More from the same three sessions. The sleeve is the same photograph with blue lettering." }
+  - { art: m-walkin, title: "Walkin'", date: 1954-04-03, sessions: "3 and 29 April 1954", issue: "Prestige PRLP 7076, 1957", discogs: release/17719096, text: "The long title blues, with J. J. Johnson, Lucky Thompson and Horace Silver, became one of the best-known tracks in hard bop." }
+  - { art: m-bags, title: "Bags' Groove", date: 1954-06-29, sessions: "29 June and 24 December 1954", issue: "Prestige PRLP 7109, 1957", discogs: master/62294, text: "One side with Milt Jackson and Thelonious Monk on Christmas Eve, the other with Sonny Rollins, who brought Oleo, Airegin and Doxy." }
+  - { art: m-quintsext, title: "Quintet / Sextet", date: 1955-08-05, issue: "Prestige PRLP 7034, 1956", discogs: release/1966614, text: "With Milt Jackson and, on two tracks, Jackie McLean." }
+  - { art: g-rab, title: "'Round About Midnight", date: 1955-10-26, sessions: "26 October 1955, 5 June and 10 September 1956", issue: "Columbia CL 949, 1957", discogs: master/9130, text: "The first album for Columbia, begun while he still owed Prestige four more." }
+  - { art: m-workin, title: "Workin'", date: 1956-05-11, sessions: "11 May and 26 October 1956", issue: "Prestige PRLP 7166, 1959", discogs: release/1966591, text: "One of four albums from two long days in Rudy Van Gelder’s studio." }
+  - { art: g-steamin, title: "Steamin'", date: 1956-05-11, sessions: "11 May and 26 October 1956", issue: "Prestige PRLP 7200, 1961", shop: 7073526, discogs: release/7073526, text: "The last of the four to come out, five years after the sessions." }
+  - { art: m-relaxin, title: "Relaxin'", date: 1956-05-11, sessions: "11 May and 26 October 1956", issue: "Prestige PRLP 7129, 1958", discogs: master/208352, text: "Studio talk is left in between the tunes." }
+  - { art: g-cookin, title: "Cookin'", date: 1956-10-26, issue: "Prestige PRLP 7094, 1957", discogs: release/1599431, text: "The first of the four to be released, and the one with My Funny Valentine." }
+  - { art: m-ahead, title: "Miles Ahead", date: 1957-05-06, sessions: "6 May to 22 August 1957", issue: "Columbia CL 1041, 1957", discogs: master/64721, text: "Flugelhorn in front of a big band, arranged by Gil Evans." }
+  - { art: g-milestones, title: "Milestones", date: 1958-02-04, sessions: "4 February and 4 March 1958", issue: "Columbia CL 1193, 1958", shop: 10772385, discogs: release/10772385, text: "The sextet with John Coltrane and Cannonball Adderley." }
+  - { art: m-porgy, title: "Porgy and Bess", date: 1958-07-22, sessions: "22 July to 18 August 1958", issue: "Columbia CL 1274, 1959", discogs: master/65105, text: "Gershwin’s opera, arranged by Gil Evans." }
+  - { art: g-kindofblue, title: "Kind of Blue", date: 1959-03-02, sessions: "2 March and 22 April 1959", issue: "Columbia CL 1355, 1959", discogs: master/5460, text: "Two sessions with Coltrane, Adderley, Bill Evans, Wynton Kelly, Paul Chambers and Jimmy Cobb." }
+  - { art: m-spain, title: "Sketches of Spain", date: 1959-11-15, sessions: "15 and 20 November 1959, 10 March 1960", issue: "Columbia, 1960", discogs: master/48172, text: "The third album with Gil Evans, built around the Concierto de Aranjuez." }
+  - { art: g-prince, title: "Someday My Prince Will Come", date: 1961-03-07, sessions: "7, 20 and 21 March 1961", issue: "Columbia, 1961", discogs: master/122262, text: "With Hank Mobley on tenor. Coltrane comes back as a guest on two tracks." }
+  - { art: m-steps, title: "Seven Steps to Heaven", date: 1963-04-16, sessions: "16 April to 14 May 1963", issue: "Columbia CL 2051, 1963", discogs: master/65108, text: "Ron Carter, Herbie Hancock and Tony Williams appear with him for the first time." }
+  - { art: m-esp, title: "E.S.P.", date: 1965-01-20, sessions: "20 to 22 January 1965", issue: "Columbia, 1965", discogs: master/62363, text: "The first studio album by the quintet with Wayne Shorter." }
+  - { art: m-smiles, title: "Miles Smiles", date: 1966-10-24, sessions: "24 and 25 October 1966", issue: "Columbia, 1967", discogs: master/65601, text: "Footprints and Freedom Jazz Dance, with the second quintet." }
+  - { art: m-nefertiti, title: "Nefertiti", date: 1967-06-07, sessions: "7 June to 19 July 1967", issue: "Columbia, 1968", discogs: master/33067, text: "On the title track the horns repeat the tune while the rhythm section does the improvising." }
+  - { art: m-silent, title: "In a Silent Way", date: 1969-02-18, issue: "Columbia, 1969", discogs: master/8408, text: "Three electric keyboards and John McLaughlin on guitar, edited by Teo Macero from one session." }
+  - { art: m-bitches, title: "Bitches Brew", date: 1969-08-19, sessions: "19 to 21 August 1969", issue: "Columbia, 1970", discogs: master/8260, text: "A double album made with a large electric band. The sleeve painting is by Mati Klarwein." }
+  - { art: m-johnson, title: "Jack Johnson", date: 1970-02-18, sessions: "18 February and 7 April 1970", issue: "Columbia, 1971", discogs: master/8364, text: "Music for a documentary about the boxer." }
+  - { art: m-corner, title: "On the Corner", date: 1972-06-01, sessions: "1 and 6 June, 7 July 1972", issue: "Columbia, 1972", discogs: master/51303, text: "Funk rhythms, with a sleeve drawn by Corky McCoy." }
+  - { art: m-tutu, title: "Tutu", date: 1986-02-06, sessions: "6 February to 25 March 1986", issue: "Warner Bros., 1986", discogs: master/63355, text: "Mostly written and played by Marcus Miller. Named after Desmond Tutu." }
+
+live:
+  - { art: l-m-roost, title: "Royal Roost", date: 1948-09, when: "September 1948", text: "The nine-piece band plays in public for the first time, at the club on Broadway." }
+  - { art: l-m-paris49, title: "Paris", date: 1949-05, when: "May 1949", text: "The Paris jazz festival, with Tadd Dameron." }
+  - { art: l-m-newport55, title: "Newport", date: 1955-07-17, text: "The comeback. His solo on ’Round Midnight led to the contract with Columbia." }
+  - { art: l-m-olympia, title: "Olympia", date: 1960-03-21, text: "In Paris on the last tour with John Coltrane." }
+  - { art: l-m-blackhawk, title: "Blackhawk", date: 1961-04-21, when: "21 and 22 April 1961", text: "Two nights in San Francisco with Hank Mobley, released on two albums." }
+  - { art: l-m-carnegie61, title: "Carnegie Hall", date: 1961-05-19, text: "With the quintet and an orchestra led by Gil Evans, to raise money for charity." }
+  - { art: l-m-antibes, title: "Antibes", date: 1963-07, when: "July 1963", text: "The new rhythm section in the south of France, with George Coleman on tenor." }
+  - { art: l-m-philharmonic, title: "Philharmonic Hall", date: 1964-02-12, text: "One evening in New York that became two albums, My Funny Valentine and Four & More." }
+  - { art: l-m-plugged, title: "Plugged Nickel", date: 1965-12-22, when: "22 and 23 December 1965", text: "Two nights with the second quintet in a small Chicago club." }
+  - { art: l-m-fillmore, title: "Fillmore", date: 1970-06, when: "1970", text: "Rock audiences at the Fillmore East and Fillmore West." }
+  - { art: l-m-wight, title: "Isle of Wight", date: 1970-08-29, text: "About 600,000 people, the largest crowd of his career." }
+  - { art: l-m-osaka, title: "Osaka", date: 1975-02-01, text: "The afternoon concert became Agharta and the evening one Pangaea." }
+  - { art: l-m-montreux91, title: "Montreux", date: 1991-07-08, text: "Quincy Jones talks him into playing the old Gil Evans arrangements again." }
+
+guest:
+  - { art: g-vaughan, title: "Sarah Vaughan in Hi-Fi", by: "Sarah Vaughan", date: 1950-05, when: "May 1950", issue: "Columbia CL 745, 1955", discogs: master/211013, text: "Davis plays behind the singer in a small band." }
+  - { art: g-somethin, title: "Somethin' Else", by: "Cannonball Adderley", date: 1958-03-09, issue: "Blue Note BLP 1595, 1958", discogs: release/10594356, text: "A rare date as a sideman after he became famous. Autumn Leaves is the opening track." }
+  - { art: g-legrand, title: "Legrand Jazz", by: "Michel Legrand", date: 1958-06-25, issue: "Columbia CL 1250, 1958", discogs: master/334768, text: "Four tracks with Coltrane, Bill Evans and Phil Woods." }
+  - { art: g-horn, title: "You Won't Forget Me", by: "Shirley Horn", date: 1990-08, when: "1990", issue: "Verve, 1991", discogs: master/337217, text: "A guest on the title track, close to the end of his life." }
+
+milestones:
+  - { title: "New York", date: 1945-01, when: "1944 to 1945", text: "He comes to New York to study at Juilliard, but spends his nights looking for Charlie Parker." }
+  - { title: "Joins Charlie Parker", date: 1945-08, when: "1945", text: "He takes over from Dizzy Gillespie in the quintet." }
+  - { title: "First date as leader", date: 1947-08, when: "August 1947", text: "The Miles Davis All Stars, with Parker on tenor." }
+  - { title: "The first quintet", date: 1955-10, when: "1955", text: "John Coltrane, Red Garland, Paul Chambers and Philly Joe Jones." }
+  - { title: "Lift to the Scaffold", date: 1957-12-04, when: "4 and 5 December 1957", text: "He improvises the music for Louis Malle’s film in Paris." }
+  - { title: "Wayne Shorter joins", date: 1964-09, when: "1964", text: "The second quintet is complete." }
+  - { title: "Stops playing", date: 1975-09, when: "1975", text: "Poor health keeps him away from music for five years." }
+  - { title: "The comeback", date: 1981-01, when: "1981", text: "The Man with the Horn is his first album in years." }
+  - { title: "Dies", date: 1991-09-28, text: "In Santa Monica, California, 65 years old." }

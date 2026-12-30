@@ -1,0 +1,30 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<g id="down-body">
+      <path class="d-suit" d="M505 690C620 660 760 700 850 790C960 920 1010 1150 1060 1500H-420C-400 1200 -330 960 -200 850C-110 780 0 760 110 740Z"/>
+      <path class="d-sk1" d="M180 820L230 960L330 1130L420 930L500 720Z"/>
+      <path class="d-shirt" d="M200 890L150 1010L250 1090L320 1130L238 960ZM500 720C500 800 470 860 420 920L335 1130L440 1060L520 920C530 840 522 770 500 720Z"/>
+      <path class="d-line" d="M322 1130L300 1500M526 740C560 920 480 1090 250 1500M700 860C740 1000 760 1200 770 1500" stroke-width="9"/>
+    </g>
+<g id="down-head">
+      <path class="d-sk1" d="M124 345C76 350 58 420 74 480C84 520 100 520 112 500Z"/>
+      <path class="d-sk3" d="M575 590C590 540 620 505 640 526C650 570 610 650 528 694Z"/>
+      <path class="d-line" d="M590 600C602 560 620 540 624 552C622 588 596 620 572 640" stroke-width="9" style="stroke:var(--d-1)"/>
+      <path class="d-ink" d="M104 420C116 290 140 180 200 108C260 48 330 24 410 26C520 30 610 100 654 200C690 300 680 420 596 540L500 400L150 390Z"/>
+      <path class="d-sk3" d="M138 335C200 290 300 246 392 246C450 254 480 282 530 292C572 306 592 340 588 400C588 440 584 480 590 520C586 600 548 660 512 712C490 780 440 850 384 884C340 916 280 926 226 912C160 880 124 810 106 730C88 660 88 560 100 470C106 420 118 370 138 335Z"/>
+      <path class="d-sk2" d="M138 335C200 290 262 262 318 252C290 320 296 400 312 470L326 540C308 600 294 650 288 706C262 730 262 770 280 800C262 850 270 890 300 919C274 922 250 920 226 912C160 880 124 810 106 730C88 660 88 560 100 470C106 420 118 370 138 335Z"/>
+      <path class="d-sk1" d="M136 440C190 440 260 480 304 520C290 550 250 556 214 544C176 530 146 500 136 440Z"/>
+      <path class="d-sk2" d="M388 530C420 512 480 516 516 548C522 570 516 584 506 592C466 606 416 592 388 530Z"/>
+      <path class="d-ink" d="M130 424C160 386 250 426 306 500L300 518C250 470 190 440 130 424ZM384 512C410 478 490 468 536 528C490 504 440 504 390 524Z"/>
+      <path class="d-line" d="M146 474C170 520 222 536 268 528M390 544C410 590 462 612 512 588" stroke-width="12"/>
+      <path class="d-line" d="M412 620C440 640 470 642 496 630M160 560C186 578 214 580 236 572" stroke-width="6" style="stroke:var(--d-1)"/>
+      <path class="d-sk1" d="M322 548C296 610 270 650 212 640C194 664 206 694 236 698C262 726 320 730 344 708C312 712 292 700 288 690C296 640 312 600 322 548Z"/>
+      <path class="d-line" d="M210 640C192 668 208 698 238 698C262 730 326 732 340 708C366 704 372 676 354 656" stroke-width="10"/>
+      <path class="d-ink" d="M184 790C190 750 236 726 276 738C326 736 372 766 390 812C376 826 360 816 350 806C316 780 280 770 264 772C236 768 212 776 204 794C196 806 184 802 184 790Z"/>
+      <path class="d-sk1" d="M202 798C226 776 250 776 266 784C296 780 330 796 354 816C332 850 290 862 254 852C226 842 208 824 202 798Z"/>
+      <path class="d-line" d="M202 800C246 814 306 824 354 816" stroke-width="8"/>
+      <path class="d-line" d="M232 880C260 890 290 890 316 878" stroke-width="7" style="stroke:var(--d-1)"/>
+    </g>
+</defs>
+<symbol id="art-lush" viewBox="0 0 100 100"><rect width="100" height="100" fill="#4a2f47"/><path d="M62 0H100V60Z" fill="#5b3a56"/><svg x="2" y="4" width="66" height="97" viewBox="-60 0 1000 1470" preserveAspectRatio="xMidYMid slice" style="--d-ink:#2a1a2a;--d-1:#5b3a56;--d-2:#8a6284;--d-3:#bb92b1;--d-shirt:#c9a3bf;--d-brass:#d9bcd0;--d-suit:#a67c9e" overflow="visible"><g ><use href="#down-body"/><use href="#down-head"/></g></svg><text x="60" y="45" font-family="Anton,Impact,sans-serif" font-size="10" fill="#2a50d8" textLength="20" lengthAdjust="spacingAndGlyphs" >LUSH</text><text x="60" y="55.5" font-family="Anton,Impact,sans-serif" font-size="10" fill="#2a50d8" textLength="19" lengthAdjust="spacingAndGlyphs" >LIFE</text><text x="62" y="70" font-family="Besley,Georgia,serif" font-weight="700" font-size="9.5" fill="#fff8ea" textLength="25" lengthAdjust="spacingAndGlyphs" >JOHN</text><text x="46" y="81" font-family="Besley,Georgia,serif" font-weight="700" font-size="10.5" fill="#fff8ea" textLength="49" lengthAdjust="spacingAndGlyphs" >COLTRANE</text><text x="90" y="6" font-family="Barlow Condensed,sans-serif" font-weight="600" font-size="3.6" fill="#fff8ea" text-anchor="middle" >PRESTIGE 7188</text><path d="M87 12C91 18 88 28 92 34C95 38 97 40 101 41" stroke="#d9bcd0" stroke-width="2.600" fill="none"/></symbol>
+</svg>

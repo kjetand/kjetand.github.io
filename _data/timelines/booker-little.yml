@@ -1,0 +1,36 @@
+# Timeline of Booker Little. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1957, 1962]
+start: [1957, 1962]     # the years wide screens start with
+phone: [1958.25, 1959.85]  # the years phones start with
+eras:
+  - { name: "Memphis and Chicago", from: 1957, to: 1959, color: c }
+  - { name: "New York", from: 1959, to: 1960.9, color: a }
+  - { name: "Last Year", from: 1960.9, to: 1961.95, color: d }
+
+records:
+  - { art: l-four, title: "Booker Little 4 & Max Roach", date: 1958-10, issue: "United Artists UAL 4034, 1959", discogs: master/373242, text: "His first album, made at twenty with George Coleman and Tommy Flanagan." }
+  - { art: g-youngmen, title: "Down Home Reunion", date: 1959, issue: "United Artists UAL 4029, 1959", discogs: "search/?q=Booker+Little+Down+Home+Reunion&type=master", text: "Young Men from Memphis: Phineas Newborn, Frank Strozier, George Coleman and others from his home town." }
+  - { art: l-time, title: "Booker Little", date: 1960-04-13, sessions: "13 and 15 April 1960", issue: "Time S/2011, 1960", shop: 4204393, discogs: release/4204393, text: "A quartet record with Scott LaFaro on bass and Roy Haynes on drums." }
+  - { art: g-outfront, title: "Out Front", date: 1961-03-17, issue: "Candid 8027, 1961", discogs: master/314400, text: "Little wrote and arranged all the music. With Eric Dolphy, Julian Priester, Don Friedman and Max Roach." }
+
+live:
+  - { art: l-little-newport, title: "Newport", date: 1958-07-06, text: "He is twenty, and the band has a tuba instead of a piano." }
+  - { art: l-dolphy-2, title: "The Five Spot", date: 1961-07-16, text: "The quintet Dolphy led with Booker Little, recorded for Prestige at the Five Spot in New York." }
+
+guest:
+  - { art: x-chicago, title: "On the Chicago Scene", by: "Max Roach", date: 1958-06-03, issue: "EmArcy MG 36132, 1958", shop: 4337783, discogs: release/4337783, text: "With the young Booker Little on trumpet and George Coleman on tenor. There is no piano on most of it." }
+  - { art: x-newport, title: "At Newport", by: "Max Roach", date: 1958-07-06, issue: "EmArcy MG 36140, 1958", shop: 7198829, discogs: release/7198829, text: "Ray Draper's tuba takes the place of the piano. Recorded at the festival." }
+  - { art: x-deeds, title: "Deeds, Not Words", by: "Max Roach", date: 1958-09-04, issue: "Riverside RLP 12-280, 1958", discogs: master/183535, text: "Trumpet, tenor and tuba over the drums. The album ends with a duet for drums and bass." }
+  - { art: x-insist, title: "We Insist! Freedom Now Suite", by: "Max Roach", date: 1960-08-31, when: "31 August and 6 September 1960", issue: "Candid CJM 8002, 1960", discogs: master/64368, text: "The civil rights struggle set to music with Abbey Lincoln and Coleman Hawkins. The sleeve shows a lunch counter sit-in." }
+  - { art: farcry, title: "Far Cry", by: "Eric Dolphy", date: 1960-12-21, issue: "New Jazz 8270, 1962", shop: 4232992, discogs: release/4232992, text: "With Booker Little, Jaki Byard, Ron Carter and Roy Haynes. Recorded the same day as Ornette Coleman's Free Jazz." }
+  - { art: africa, title: "Africa/Brass", by: "John Coltrane", date: 1961-05-23, when: "23 May and 7 June 1961", issue: "Impulse! A-6, 1961", discogs: master/37337, text: "The quartet with a big brass section. Eric Dolphy and Booker Little are in the band." }
+  - { art: fivespot, title: "At the Five Spot", by: "Eric Dolphy", date: 1961-07-16, issue: "New Jazz 8260, 1961", shop: 7474080, discogs: release/7474080, text: "One night with Booker Little, Mal Waldron, Richard Davis and Ed Blackwell. It filled Volume 1, Volume 2 and the Memorial Album." }
+  - { art: g-bittersweet, title: "Percussion Bitter Sweet", by: "Max Roach", date: 1961-08-01, issue: "Impulse! A-8, 1961", discogs: master/186220, text: "Roach and his friends play music for a changing Africa and America, with Eric Dolphy, Clifford Jordan, Booker Little and Abbey Lincoln." }
+
+milestones:
+  - { title: "Born in Memphis", date: 1957-01, when: "2 April 1938" }
+  - { title: "Chicago Conservatory", date: 1957-01, when: "1956", text: "Shares a room with Sonny Rollins for a time." }
+  - { title: "Joins Max Roach", date: 1958-06 }
+  - { title: "Dies of kidney failure", date: 1961-10-05, text: "He is twenty-three. He had known for a long time that he was ill." }

@@ -1,0 +1,68 @@
+# Timeline of Donald Byrd. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: the sleeve of Byrd in Paris, English Wikipedia (album pages and discography), the NEA Jazz Masters page
+# and an obituary in the Boston Globe. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1955, 1994]
+start: [1955, 1966]       # the years wide screens start with
+phone: [1958.35, 1959.95] # the years phones start with
+eras:
+  - { name: Hard Bop, from: 1955, to: 1958.9, color: a }
+  - { name: Blue Note, from: 1958.9, to: 1969.3, color: b }
+  - { name: Electric, from: 1969.3, to: 1977, color: d }
+  - { name: Elektra, from: 1977, to: 1983, color: c }
+  - { name: Later Years, from: 1983, to: 1994, color: e }
+
+records:
+  - { title: 2 Trumpets, date: 1956-08-03, issue: "Prestige PRLP 7062, 1957", art: two, shop: 4976202, discogs: release/4976202, text: "Shared with Art Farmer. Jackie McLean joins them on the fast tunes, and each trumpeter gets a ballad to himself." }
+  - { title: Byrd in Paris, date: 1958-10-22, issue: "Brunswick 87 903, 1958", art: paris, shop: 3761438, discogs: release/3761438, text: "A Wednesday evening at the Olympia with Bobby Jaspar, Walter Davis Jr., Doug Watkins and Art Taylor. On the sleeve Byrd is reading Le Figaro." }
+  - { title: Off to the Races, date: 1958-12-21, issue: "Blue Note BLP 4007, 1959", art: races, discogs: master/38988, text: "His first album as a leader for Blue Note, with Jackie McLean, Pepper Adams, Wynton Kelly, Sam Jones and Art Taylor." }
+  - { title: Fuego, date: 1959-10-04, issue: "Blue Note BLP 4026, 1960", art: fuego, shop: 464697, discogs: release/464697, text: "Byrd plays a pocket trumpet here. With Jackie McLean, Duke Pearson, Doug Watkins and Lex Humphries." }
+  - { title: Byrd in Flight, date: 1960-01-17, sessions: "17 and 25 January and 10 July 1960", issue: "Blue Note BLP 4048, 1960", art: flight, discogs: master/38995, text: "Jackie McLean and Hank Mobley take turns on saxophone, with Duke Pearson at the piano." }
+  - { title: At the Half Note Cafe, date: 1960-11-11, issue: "Blue Note BLP 4060 and 4061, 1961", art: half, discogs: master/437177, text: "The working quintet with Pepper Adams, live in Manhattan and spread over two albums." }
+  - { title: Chant, date: 1961-04-17, issue: "Blue Note LT-991, 1979", art: chant, shop: 1140179, discogs: release/1140179, text: "With Pepper Adams and a young Herbie Hancock. Blue Note kept it on the shelf for eighteen years." }
+  - { title: The Cat Walk, date: 1961-05-02, issue: "Blue Note BLP 4075, 1962", art: catwalk, discogs: master/39052, text: "With Pepper Adams, Duke Pearson, Laymon Jackson and Philly Joe Jones." }
+  - { title: Royal Flush, date: 1961-09-21, issue: "Blue Note BLP 4101, 1962", art: royal, discogs: master/38849, text: "Herbie Hancock's debut on Blue Note, with Pepper Adams, Butch Warren and Billy Higgins." }
+  - { title: Free Form, date: 1961-12-11, issue: "Blue Note BST 84118, 1966", art: free, discogs: master/39020, text: "With Wayne Shorter, Herbie Hancock, Butch Warren and Billy Higgins. Released almost five years later." }
+  - { title: A New Perspective, date: 1963-01-12, issue: "Blue Note BLP 4124, 1964", art: persp, discogs: master/38957, text: "A septet and eight singers, arranged by Duke Pearson. “Cristo Redentor” became the best known track." }
+  - { title: Electric Byrd, date: 1970-05-15, issue: "Blue Note BST 84349, 1970", art: electric, discogs: master/38925, text: "Electric piano, flutes and Brazilian percussion, with Ron Carter, Airto Moreira and Hermeto Pascoal." }
+  - { title: Black Byrd, date: 1972-04-03, sessions: "3–4 April and 24 November 1972", issue: "Blue Note BN-LA047-F, 1973", art: black, discogs: master/38881, text: "Jazz-funk produced by Larry Mizell. For many years it was the best-selling album on Blue Note." }
+  - { title: Places and Spaces, date: 1975-08-18, sessions: "18, 20 and 25 August 1975", issue: "Blue Note BN-LA549-G, 1975", art: places, discogs: master/38871, text: "Another album with the Mizell brothers, with horns, voices and synthesizer. Later a favourite source of samples." }
+
+live:
+  - { art: l-byrd-0, title: Byrd Jazz, date: 1955-08-23, text: "In his home town Detroit. The tape became one of his first albums, on the small Transition label." }
+  - { art: l-byrd-1, title: Café Bohemia, date: 1955-09, when: "1955", text: "In George Wallington's quintet at the club in Greenwich Village." }
+  - { art: l-byrd-2, title: Newport, date: 1957-07, when: "1957", text: "At the festival with the Jazz Lab, the group he led with the saxophonist Gigi Gryce." }
+  - { art: l-byrd-3, title: Five Spot, date: 1958-04, when: "1958", text: "With Pepper Adams at the club in New York. The album is called 10 to 4 at the 5 Spot." }
+  - { art: l-byrd-4, title: Olympia, date: 1958-10-22, text: "The Paris concert on Byrd in Paris and Parisian Thoroughfare." }
+  - { art: l-byrd-5, title: Town Hall, date: 1959-02-28, text: "In Thelonious Monk's ten-piece orchestra in New York." }
+  - { art: l-byrd-6, title: Half Note, date: 1960-11-11, text: "One night in Manhattan with Pepper Adams, enough for two Blue Note albums." }
+  - { art: l-chat-1964, title: Chat Qui Pêche, date: 1964-05, when: Spring 1964, text: "In Paris with Eric Dolphy and Nathan Davis." }
+  - { art: l-montreux-1973, title: Montreux, date: 1973-07-05, text: "A ten-piece band with Nathan Davis. Blue Note released the tape in December 2022, on what would have been Byrd's 90th birthday." }
+
+guest:
+  - { art: g-messengers, title: The Jazz Messengers, by: Art Blakey, date: 1956-04-06, issue: "Columbia CL 897, 1956", discogs: master/155022, text: "The Messengers with Hank Mobley, Horace Silver and Doug Watkins." }
+  - { art: g-silver, title: 6 Pieces of Silver, by: Horace Silver, date: 1956-11-10, issue: "Blue Note BLP 1539, 1956", discogs: master/155013, text: "The album with “Señor Blues”." }
+  - { art: g-rollins1, title: Volume 1, by: Sonny Rollins, date: 1956-12-16, issue: "Blue Note BLP 1542, 1957", discogs: master/225611, text: "Rollins's first album for Blue Note, with Wynton Kelly, Gene Ramey and Max Roach." }
+  - { art: g-allnight, title: All Night Long, by: Kenny Burrell, date: 1956-12-28, issue: "Prestige PRLP 7073, 1957", shop: 1603958, discogs: release/1603958, text: "A long, relaxed jam session." }
+  - { art: g-jazzlab, title: Jazz Lab, by: Gigi Gryce, date: 1957-02-04, issue: "Columbia CL 998, 1957", discogs: master/345282, text: "Led by Byrd and Gryce together." }
+  - { art: lush, title: Lush Life, by: John Coltrane, date: 1958-01-10, issue: "Prestige PRLP 7188, 1961", shop: 4941040, discogs: release/4941040, text: "Byrd is on the long title track." }
+  - { art: g-newsoil, title: New Soil, by: Jackie McLean, date: 1959-05-02, issue: "Blue Note BLP 4013, 1959", discogs: master/347860, text: "Five months before the two made Fuego." }
+  - { art: g-outworld, title: Out of This World, by: Pepper Adams, date: 1961-03-02, issue: "Warwick W 2041, 1961", discogs: master/350908, text: "The quintet with Adams. Herbie Hancock's first recording." }
+  - { art: g-noroom, title: No Room for Squares, by: Hank Mobley, date: 1963-03-07, issue: "Blue Note BLP 4149, 1964", discogs: master/62800, text: "Byrd plays on the March session." }
+  - { art: g-myview, title: My Point of View, by: Herbie Hancock, date: 1963-03-19, issue: "Blue Note BLP 4126, 1963", discogs: master/41483, text: "Now Hancock is the leader and Byrd the sideman. Tony Williams is on drums." }
+  - { art: g-oneflight, title: One Flight Up, by: Dexter Gordon, date: 1964-06-02, issue: "Blue Note BLP 4176, 1965", discogs: master/168324, text: "Made in Paris. Byrd's tune “Tanya” fills a whole side." }
+  - { art: g-unrealized, title: Unrealized Tapes, by: Eric Dolphy, date: 1964-06-11, issue: "West Wind, 1988", discogs: master/233262, text: "A Paris radio session with Nathan Davis, eighteen days before Dolphy died." }
+  - { art: g-blackbyrds, title: The Blackbyrds, by: The Blackbyrds, date: 1973-10, sessions: "October 1973 to March 1974", issue: "Fantasy, 1974", discogs: master/133274, text: "His students at Howard University. Byrd is the producer, together with Larry Mizell." }
+  - { art: g-jazzmatazz, title: "Jazzmatazz, Vol. 1", by: Guru, date: 1993-01, when: 1992–93, issue: "Chrysalis, 1993", discogs: master/47622, text: "Hip-hop meets the musicians it had been sampling." }
+
+milestones:
+  - { title: New York, date: 1955-06, when: "1955", text: "Born in Detroit in 1932. After an air force band and Wayne State University he studies at the Manhattan School of Music." }
+  - { title: Joins the Messengers, date: 1955-12, text: "Takes the trumpet chair in Art Blakey's Jazz Messengers. He stays until 1956." }
+  - { title: Quintet with Adams, date: 1958-02, when: "1958", text: "Starts a band with the baritone saxophonist Pepper Adams, whom he knew from Detroit. It lasts until 1961." }
+  - { title: Finds Hancock, date: 1961-01, when: "1961", text: "Takes the young pianist Herbie Hancock into the band, and lets him sleep on the hide-a-bed in his Bronx apartment." }
+  - { title: Nadia Boulanger, date: 1963-06, when: "1963", text: "Studies in Paris with the famous teacher of composers." }
+  - { title: Goes electric, date: 1969-05-09, text: "The first session for Fancy Free, where he turns from hard bop towards electric music." }
+  - { title: The Blackbyrds, date: 1973-06, when: "1973", text: "Helps his students at Howard University start their own band. “Walking in Rhythm” becomes a number 6 pop hit." }
+  - { title: Law degree, date: 1976-06, when: "1976", text: "Takes a law degree at Howard, in between the hit records." }
+  - { title: Doctor Byrd, date: 1982-06, when: "1982", text: "Takes his doctorate at Teachers College, Columbia University." }
+  - { title: A City Called Heaven, date: 1991-01, text: "His last album as a leader, on Landmark. He is named an NEA Jazz Master in 2000 and dies in Dover, Delaware, in February 2013, 80 years old." }

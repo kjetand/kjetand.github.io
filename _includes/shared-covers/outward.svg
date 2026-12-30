@@ -1,0 +1,25 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<clipPath id="headonly-outward"><path d="M480 0H1250V600L1102 640L970 636L862 795L800 880L760 975H540V850L598 802L590 775L612 708L480 712Z"/></clipPath>
+<symbol id="art-outward" viewBox="0 0 100 100"><rect width="100" height="100" fill="#1d2622"/><path d="M0 62C30 56 70 60 100 56V100H0Z" fill="#43544a"/><g fill="#dfe5d8"><circle cx="21" cy="19" r="3"/><circle cx="72" cy="17" r="4"/><circle cx="49" cy="32" r="3"/><circle cx="31" cy="39" r="1.4"/><circle cx="46" cy="47" r="1"/></g><path d="M37 52H47V64H37ZM39.500 54H44.500V64H39.500Z" fill="#dfe5d8" fill-rule="evenodd"/>
+    <path d="M9 94V72L15 70V94Z M22 92V56L27 54V90Z" fill="#aeb9a6"/><path d="M7 73L33 48L38 63L12 90Z" fill="#dfe5d8"/><g transform="translate(13.500 80) rotate(-43)" fill="#1d2622" font-family="Archivo,sans-serif" font-weight="900" font-size="4.600"><text textLength="24" lengthAdjust="spacingAndGlyphs">OUTWARD</text><text x="3" y="5" textLength="17" lengthAdjust="spacingAndGlyphs">BOUND</text></g>
+    <path d="M50 73L47 73.500L38 82C36 84.500 33 83 34 80.500" stroke="#dfe5d8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <svg x="50" y="28" width="46" height="66" viewBox="500 60 700 1000" class="mono-moon"><g clip-path="url(#headonly-outward)"><g>
+      <path class="d-sk1" d="M740 800L1090 590L1120 690L900 1010L760 1110L705 1180Z"/>
+      <path class="d-ink" d="M1085 655C1230 662 1370 640 1470 682C1560 722 1611 800 1611 880V1260H690L800 1050Z"/>
+      <path class="d-shirt" d="M1000 775L850 920L775 1080L705 1260H850L930 1010Z"/>
+      <path class="d-ink" d="M858 945L905 1000L868 1060L845 1260H745L825 1050Z"/>
+      <path class="d-ink" d="M546 400C540 240 660 92 870 88C1070 86 1178 225 1168 390C1162 500 1130 575 1102 640L930 640L840 400L738 240Z"/>
+      <path class="d-sk3" d="M575 300C640 232 740 215 822 240L850 385L900 485H970V640C930 740 860 815 750 850L600 812L592 765L618 715L558 700L582 640L542 604L588 498L542 455Z"/>
+      <path class="d-sk2" d="M745 226C770 226 800 232 822 240L850 385L900 485H970V640C930 740 860 815 750 850L700 838C790 740 800 640 775 520C755 420 760 320 745 226Z"/>
+      <path class="d-sk3" d="M955 480C950 400 1060 380 1066 480C1070 550 1020 600 965 582Z"/>
+      <path class="d-line" d="M992 470C1000 430 1040 440 1034 490C1030 520 1010 535 995 545" stroke-width="16"/>
+      <path class="d-ink" d="M598 418L700 402L775 442L700 436L606 446ZM542 440L588 446L584 466L540 462Z"/>
+      <path class="d-line" d="M640 492C670 520 715 520 748 488" stroke-width="18"/>
+      <path class="d-line" d="M596 612C620 622 640 610 650 588" stroke-width="13"/>
+      <path class="d-ink" d="M584 642C640 640 710 660 738 712L700 704L606 684L570 690Z"/>
+      <path class="d-ink" d="M592 790C650 812 720 800 768 770L806 838C780 910 720 962 650 962C590 940 560 880 566 830Z"/>
+      <path class="d-horn" d="M480 800C340 850 226 930 222 1080V1275" stroke-width="74"/>
+      <path class="d-ink" d="M628 704L452 752L440 840L510 838L604 778ZM182 1030H262V1062H182ZM182 1150H262V1182H182Z"/>
+    </g></g></svg>
+    <path d="M68 83H98V98H68Z" fill="#1d2622" stroke="#dfe5d8" stroke-width="1"/><text x="83" y="89.500" text-anchor="middle" fill="#dfe5d8" font-family="Barlow Condensed,sans-serif" font-weight="600" font-size="6.500">NEW JAZZ</text><text x="83" y="95.800" text-anchor="middle" fill="#dfe5d8" font-family="Barlow Condensed,sans-serif" font-weight="600" font-size="6">8236</text></symbol>
+</svg>

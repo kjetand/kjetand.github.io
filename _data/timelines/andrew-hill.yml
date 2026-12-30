@@ -1,0 +1,41 @@
+# Timeline of Andrew Hill. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1955, 2008]
+start: [1963, 1979]     # the years wide screens start with
+phone: [1963, 1964.6]  # the years phones start with
+eras:
+  - { name: "Chicago", from: 1955, to: 1963.7, color: c }
+  - { name: "Blue Note", from: 1963.7, to: 1970.3, color: a }
+  - { name: "California", from: 1970.3, to: 1989, color: d }
+  - { name: "Return", from: 1989, to: 2008, color: b }
+
+records:
+  - { art: i-black, title: "Black Fire", date: 1963-11-08, sessions: "8 and 9 November 1963", issue: "Blue Note BLP 4151, 1964", shop: 1114174, discogs: release/1114174, text: "His first Blue Note album, with Joe Henderson, Richard Davis and Roy Haynes." }
+  - { art: i-smoke, title: "Smoke Stack", date: 1963-12-13, issue: "Blue Note BLP 4160, 1966", discogs: master/140555, text: "A quartet with two basses." }
+  - { art: i-judgment, title: "Judgment!", date: 1964-01-08, issue: "Blue Note BLP 4159, 1964", discogs: master/140557, text: "With Bobby Hutcherson and Elvin Jones." }
+  - { art: g-departure, title: "Point of Departure", date: 1964-03-21, issue: "Blue Note 4167, 1965", discogs: master/140559, text: "With Kenny Dorham, Eric Dolphy, Joe Henderson, Richard Davis and an eighteen-year-old Tony Williams. All five tunes are by Hill." }
+  - { art: i-andrew, title: "Andrew!!!", date: 1964-06-25, issue: "Blue Note BLP 4203, 1968", shop: 22725161, discogs: release/22725161, text: "With John Gilmore and Bobby Hutcherson. It was held back for four years." }
+  - { art: i-compulsion, title: "Compulsion!!!!!", date: 1965-10-08, issue: "Blue Note BLP 4217, 1967", discogs: master/140560, text: "African and Afro-Cuban percussion under the piano." }
+  - { art: i-grass, title: "Grass Roots", date: 1968-08-05, issue: "Blue Note BST 84303, 1969", discogs: "search/?q=Andrew+Hill+Grass+Roots&type=master", text: "With Lee Morgan and Booker Ervin." }
+  - { art: i-lift, title: "Lift Every Voice", date: 1969-05-16, issue: "Blue Note BST 84330, 1970", discogs: "search/?q=Andrew+Hill+Lift+Every+Voice&type=master", text: "A quintet and a choir." }
+  - { art: i-passing, title: "Passing Ships", date: 1969-11-07, sessions: "7 and 14 November 1969", issue: "Blue Note, 2003", discogs: master/140565, text: "A nine-piece band, found again in the archives after more than thirty years." }
+  - { art: i-shades, title: "Shades", date: 1986-07-03, sessions: "3 and 4 July 1986", issue: "Soul Note, 1987", discogs: "search/?q=Andrew+Hill+Shades&type=master", text: "With Clifford Jordan, Rufus Reid and Ben Riley." }
+  - { art: i-dusk, title: "Dusk", date: 1999-09, issue: "Palmetto, 2000", discogs: "search/?q=Andrew+Hill+Dusk&type=master", text: "The comeback, inspired by Jean Toomer's book Cane." }
+  - { art: i-lines, title: "Time Lines", date: 2005, issue: "Blue Note, 2006", discogs: "search/?q=Andrew+Hill+Time+Lines&type=master", text: "Back on Blue Note for his last studio album, with Charles Tolliver." }
+
+live:
+  - { art: l-hill-montreux, title: "Montreux", date: 1975-07-20, text: "A solo concert, issued as Live at Montreux." }
+  - { art: l-hill-birdland, title: "Birdland", date: 2002-01-24, when: "24 to 26 January 2002", text: "A sixteen-piece band, recorded as A Beautiful Day." }
+  - { art: l-hill-trinity, title: "Trinity Church", date: 2007-03-29, text: "His last concert, three weeks before he died." }
+
+guest:
+  - { art: g-ourthing, title: "Our Thing", by: "Joe Henderson", date: 1963-09-09, issue: "Blue Note BLP 4152, 1964", discogs: master/176821, text: "With Kenny Dorham on trumpet and Pete La Roca on drums, two months before Hill recorded Black Fire." }
+  - { art: u-dialogue, title: "Dialogue", by: "Bobby Hutcherson", date: 1965-04-03, issue: "Blue Note BLP 4198, 1965", shop: 19807756, discogs: release/19807756, text: "With Andrew Hill, Freddie Hubbard and Sam Rivers." }
+
+milestones:
+  - { title: "Born in Chicago", date: 1955-01, when: "30 June 1931", text: "For many years his record sleeves said Haiti, and 1937." }
+  - { title: "First trio album", date: 1959, text: "So in Love, for the small Warwick label." }
+  - { title: "To New York", date: 1961, text: "As accompanist to Dinah Washington." }
+  - { title: "Teaching", date: 1989, text: "At Portland State University in Oregon." }
+  - { title: "Dies in Jersey City", date: 2007-04-20, text: "Seventy-five years old. The next year he was made an NEA Jazz Master." }

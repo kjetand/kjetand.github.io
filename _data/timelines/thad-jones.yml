@@ -1,0 +1,70 @@
+# Timeline of Thad Jones. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages) and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1954, 1987]
+start: [1954, 1971]       # the years wide screens start with
+phone: [1955.9, 1957.2]   # the years phones start with
+eras:
+  - { name: Basie, from: 1954, to: 1963.2, color: a }
+  - { name: Freelance, from: 1963.2, to: 1965.9, color: e }
+  - { name: Thad and Mel, from: 1965.9, to: 1979, color: b }
+  - { name: Copenhagen, from: 1979, to: 1985.1, color: d }
+  - { name: Basie Again, from: 1985.1, to: 1987, color: c }
+
+records:
+  - { title: The Fabulous Thad Jones, date: 1954-08-11, issue: "Debut, 1954", art: fabulous, discogs: master/567959, text: "On Charles Mingus's own label, with Mingus, Frank Wess, brother Hank Jones and Kenny Clarke." }
+  - { title: Jazz Collaborations, date: 1955-03, when: "1955", issue: "Debut DLP-17, 1955", art: collab, shop: 28164748, discogs: release/28164748, text: "Shared with Charles Mingus. John Dennis plays the piano and Max Roach the drums." }
+  - { title: Detroit–New York Junction, date: 1956-03-13, issue: "Blue Note BLP 1513, 1956", art: detroit, shop: 3366337, discogs: release/3366337, text: "Old friends from Michigan: Billy Mitchell, Tommy Flanagan and Kenny Burrell, with Oscar Pettiford and Shadow Wilson." }
+  - { title: The Magnificent Thad Jones, date: 1956-07-09, sessions: "9 and 14 July 1956", issue: "Blue Note BLP 1527, 1956", art: magnificent, shop: 3366345, discogs: release/3366345, text: "“April in Paris” opens the album. With Billy Mitchell, Barry Harris, Percy Heath and Max Roach. On the sleeve he lights a cigarette among the pigeons in New York." }
+  - { title: Mad Thad, date: 1956-12-24, sessions: "24 December 1956 and 6 January 1957", issue: "Period, 1957", art: mad, discogs: master/626734, text: "Friends from the Basie band, and many people named Jones." }
+  - { title: "The Magnificent Thad Jones, Vol. 3", date: 1957-02-02, issue: "Blue Note BLP 1546, 1957", art: vol3, discogs: master/404036, text: "The last of his three Blue Note albums of the fifties, with Benny Powell, Tommy Flanagan and brother Elvin Jones. One track is left over from the July 1956 session with Barry Harris and Max Roach." }
+  - { title: Olio, date: 1957-02-16, issue: "Prestige PR 7084, 1957", art: olio, discogs: master/499892, text: "The Prestige All Stars: Frank Wess, Teddy Charles, Mal Waldron, Doug Watkins and Elvin Jones." }
+  - { title: After Hours, date: 1957-06-21, issue: "Prestige PR 7118, 1957", art: after, discogs: master/486121, text: "With Frank Wess, Kenny Burrell, Mal Waldron, Paul Chambers and Art Taylor. Reissued in 1963 as Steamin', under the names of Wess and Burrell." }
+  - { title: Motor City Scene, date: 1959-10, when: "1959", issue: "United Artists, 1959", art: motor, discogs: master/406961, text: "Detroit again: Billy Mitchell, Al Grey, Tommy Flanagan, Paul Chambers and brother Elvin Jones." }
+  - { title: Mean What You Say, date: 1966-04-26, sessions: "26 April and 4 and 9 May 1966", issue: "Milestone MSP 9001, 1966", art: mean, discogs: master/640809, text: "A quintet with Pepper Adams, Duke Pearson, Ron Carter and Mel Lewis." }
+  - { title: Presenting the Jazz Orchestra, date: 1966-05-04, sessions: "4–6 May 1966", issue: "Solid State SS 18003, 1966", art: presenting, discogs: master/422868, text: "The first studio album by the big band he led with the drummer Mel Lewis." }
+  - { title: Live at the Village Vanguard, date: 1967-04, issue: "Solid State, 1967", art: vanguard, discogs: master/255561, text: "The big band at home in its own club. Nominated for a Grammy." }
+  - { title: Monday Night, date: 1968-10, issue: "Solid State, 1968", art: monday, discogs: master/491675, text: "Live at the Village Vanguard. Monday was the band's regular night." }
+  - { title: Central Park North, date: 1969-06-17, sessions: "17–18 June 1969", issue: "Solid State, 1969", art: central, discogs: master/500398, text: "Funk rhythms find their way into the big band. The sleeve is a compass with the park inside." }
+  - { title: Consummation, date: 1970-01-20, sessions: "January to May 1970", issue: "Solid State, 1970", art: consummation, discogs: master/276264, text: "Thad's own music from start to finish, with “A Child Is Born”." }
+  - { title: Suite for Pops, date: 1972-01, sessions: "January 1972 to July 1975", issue: "A&M Horizon, 1975", art: pops, discogs: master/521665, text: "A tribute to Louis Armstrong, whose smile fills the sleeve." }
+  - { title: Potpourri, date: 1974-06, issue: "Philadelphia International, 1974", art: potpourri, discogs: master/346239, text: "Recorded in Philadelphia, with two songs by Stevie Wonder. Nominated for a Grammy." }
+  - { title: New Life, date: 1975-07-22, sessions: "July 1975 to 1976", issue: "A&M Horizon, 1976", art: newlife, discogs: master/392761, text: "Dedicated to Max Gordon, who ran the Village Vanguard." }
+  - { title: Eclipse, date: 1979-09, when: "1979", issue: "Storyville", art: eclipse, discogs: master/651013, text: "His new big band in Copenhagen, with Horace Parlan and Sahib Shihab. The sleeve shown is a later collection that also has the Danish Radio Big Band." }
+
+live:
+  - { art: l-thad-0, title: Newport, date: 1957-07-07, text: "With Count Basie at the festival, released as Count Basie at Newport." }
+  - { art: l-thad-1, title: Lincoln Center, date: 1963-12-30, text: "In Thelonious Monk's big band at Philharmonic Hall in New York." }
+  - { art: l-thad-2, title: Opening night, date: 1966-02-07, text: "The Thad Jones/Mel Lewis Orchestra plays its first Monday at the Village Vanguard." }
+  - { art: l-thad-3, title: Village Vanguard, date: 1967-04, text: "The band's first live album." }
+  - { art: l-thad-4, title: Basel, date: 1969-09, text: "A concert in Switzerland, released in 1996." }
+  - { art: l-thad-5, title: Tokyo, date: 1974-03, text: "On tour in Japan, released on Denon as Live in Tokyo." }
+  - { art: l-thad-6, title: Munich, date: 1976-09, text: "Live in Munich won the band a Grammy." }
+  - { art: l-thad-7, title: Berlin, date: 1978-10-02, text: "Among the last concerts with Mel Lewis, released as Body and Soul." }
+  - { art: l-thad-8, title: Warsaw, date: 1978-10-26, text: "Another late concert, released as A Touch of Class." }
+  - { art: l-thad-9, title: On tour with Basie, date: 1985-06, when: "1985", text: "In front of the Count Basie Orchestra, the year after Basie died." }
+
+guest:
+  - { art: g-experiments, title: Jazz Experiments, by: Charles Mingus, date: 1954-12, issue: "Bethlehem", discogs: master/288230, text: "Written-out music and free playing side by side." }
+  - { art: g-aprilparis, title: April in Paris, by: Count Basie, date: 1955-07-26, issue: "Verve MGV 8012, 1957", discogs: master/68437, text: "The title track, with Thad's solo, became one of Basie's biggest hits." }
+  - { art: g-jonesboys, title: The Jones Boys, by: Six men named Jones, date: 1957-01-06, issue: "Period SPL 1210, 1957", discogs: master/1084688, text: "Thad, Reunald, Quincy, Jimmy, Jo and Eddie Jones." }
+  - { art: g-atomic, title: The Atomic Mr. Basie, by: Count Basie, date: 1957-10-21, issue: "Roulette, 1958", discogs: master/303975, text: "All the music is written by Neal Hefti." }
+  - { art: g-keepinup, title: Keepin' Up with the Joneses, by: The Jones Brothers, date: 1958-03-24, issue: "MetroJazz E 1003, 1958", discogs: master/623769, text: "The three brothers Hank, Thad and Elvin." }
+  - { art: g-fivebymonk, title: 5 by Monk by 5, by: Thelonious Monk, date: 1959-06-01, issue: "Riverside, 1959", discogs: release/3077692, text: "Thad plays the cornet." }
+  - { art: g-elvin, title: Elvin!, by: Elvin Jones, date: 1961-07-11, issue: "Riverside RLP 409, 1962", discogs: master/283157, text: "His younger brother's album, with Hank on piano." }
+  - { art: g-soulmates, title: Soulmates, by: Ben Webster and Joe Zawinul, date: 1963-09-20, issue: "Riverside RLP 476, 1963", discogs: master/673690, text: "Thad joins them on some of the tracks." }
+  - { art: g-moreblues, title: More Blues and the Abstract Truth, by: Oliver Nelson, date: 1964-11-10, issue: "Impulse! A-75, 1965", discogs: master/56198, text: "A larger band plays the blues." }
+  - { art: g-speakchild, title: Speak Like a Child, by: Herbie Hancock, date: 1968-03-06, issue: "Blue Note BST 84279, 1968", shop: 395084, discogs: release/395084, text: "On flugelhorn, in a soft front line with alto flute and bass trombone." }
+  - { art: g-capurange, title: Ca'Purange, by: Dexter Gordon, date: 1972-06-22, issue: "Prestige, 1973", discogs: master/588496, text: "The same session also gave music to the album Tangerine." }
+  - { art: g-groovinhigh, title: Groovin' High, by: Hank Jones, date: 1978-01-25, issue: "Muse MR 5169, 1979", discogs: master/627034, text: "With his older brother." }
+
+milestones:
+  - { title: Joins Basie, date: 1954-05, text: "Born in Pontiac, Michigan, in 1923, between his brothers Hank and Elvin in a family of ten. After army bands and years in Detroit he joins Count Basie, and stays nine years." }
+  - { title: Leaves Basie, date: 1963-03, when: "1963", text: "Becomes a freelance player and arranger in New York, after writing nearly two dozen pieces for the band." }
+  - { title: Meets on Mondays, date: 1965-11, when: "1965", text: "He and Mel Lewis gather New York's studio musicians for late-night sessions." }
+  - { title: A Child Is Born, date: 1970-05-25, when: "1970", text: "His best-known tune, recorded for Consummation." }
+  - { title: Suite for Pops, date: 1972-01, text: "Starts recording his tribute to Louis Armstrong. The album came out in 1975." }
+  - { title: Grammy, date: 1978-02, when: "1978", text: "The big band wins with Live in Munich." }
+  - { title: To Copenhagen, date: 1979-01, text: "Suddenly moves to Denmark, to the surprise of the band. He leads the Danish Radio Big Band and starts Eclipse." }
+  - { title: Leads Basie's band, date: 1985-02, text: "Goes home to take over the Count Basie Orchestra, until his health fails." }
+  - { title: Dies in Copenhagen, date: 1986-08-20, text: "Thad Jones dies at 63. A street in the south of the city is named after him, Thad Jones Vej." }

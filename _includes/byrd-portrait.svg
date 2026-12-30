@@ -1,0 +1,49 @@
+<svg class="tl__art tl-byrd" viewBox="0 0 800 340" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="Cut-paper portrait of Donald Byrd in a hat and yellow sweater, holding his trumpet, with a flock of birds behind him">
+  <!-- A flat, hand-drawn figure; the covers in byrd-covers.svg reuse its parts. Its colours are set in style.css. -->
+  <defs>
+    <g id="db-body">
+      <path class="d-suit" d="M300 500C200 560 90 600 40 720C10 820 0 960 -20 1080H920C910 900 900 720 850 650C780 570 620 530 540 440Z"/>
+      <path style="fill:var(--d-knit)" d="M292 530L272 700L280 1080H610L570 700L545 520L430 690Z"/>
+      <path class="d-sk1" d="M312 430L300 560L430 680L530 560L528 430Z"/>
+      <path class="d-shirt" d="M306 476L284 560L330 640L430 700L372 580ZM530 440L556 540L500 630L430 700L450 590Z"/>
+      <path class="d-line" d="M292 530L272 700L280 1080M545 520L570 700L610 1080M150 760L120 1080M770 720L800 1080" stroke-width="6"/>
+    </g>
+    <g id="db-head">
+      <path class="d-sk1" d="M288 298C258 296 262 352 290 376L306 360Z"/>
+      <path class="d-sk3" d="M280 255H535C540 330 536 400 522 440C505 480 470 506 435 506C385 500 335 470 312 430C290 390 280 330 280 255Z"/>
+      <path class="d-sk2" d="M280 255H372C350 300 356 340 376 366C352 396 366 430 400 452C408 480 420 500 435 506C385 500 335 470 312 430C290 390 280 330 280 255Z"/>
+      <path class="d-ink" d="M280 262L302 264C302 330 312 380 336 408C356 430 382 442 400 466C424 484 470 482 494 460C508 442 516 420 521 398L524 438C508 484 470 510 435 510C385 504 335 474 311 434C290 394 280 330 280 262Z"/>
+      <path class="d-sk1" d="M280 250H536L535 284C450 296 360 298 281 292Z"/>
+      <path class="d-ink" d="M350 300C372 286 404 286 428 298L425 308C400 299 374 300 353 310ZM466 297C486 284 510 281 530 288L529 298C508 293 488 296 469 306Z"/>
+      <path class="d-sk1" d="M356 326C376 310 408 312 426 330C406 344 374 344 356 326ZM468 326C486 310 512 308 530 319C516 336 488 338 468 326Z"/>
+      <path class="d-line" d="M354 327C376 346 406 346 428 332M466 327C488 341 514 338 532 321" stroke-width="7"/>
+      <path class="d-sk2" d="M438 318C440 344 452 360 472 372C482 384 476 398 458 400C440 404 420 400 414 388C420 372 434 350 438 318Z"/>
+      <path class="d-line" d="M420 374C404 388 412 404 430 401C442 408 458 407 468 399C486 398 492 382 480 370" stroke-width="6"/>
+      <path class="d-ink" d="M394 428C408 412 436 408 452 414C470 408 490 412 504 426C512 442 508 456 502 464C498 444 486 428 452 427C424 427 406 440 399 460C389 450 389 438 394 428Z"/>
+      <path class="d-sk1" d="M412 442C428 430 444 433 453 436C464 432 478 434 491 442C480 460 466 466 452 466C436 466 422 460 412 442Z"/><path class="d-line" d="M416 444C436 450 470 450 488 444" stroke-width="5"/>
+      <path style="fill:var(--d-hat)" d="M262 250L250 110C270 66 420 50 474 66C500 90 520 150 532 200L540 215Z"/>
+      <path class="d-ink" opacity=".35" d="M262 250L250 110C262 84 310 70 360 64C340 110 356 170 350 226Z"/>
+      <path style="fill:var(--d-band)" d="M258 204C340 176 450 160 524 164L536 200C450 196 350 210 262 240Z"/>
+      <path class="d-ink" d="M522 170C508 142 514 128 524 124C542 140 544 172 536 196Z"/>
+      <path style="fill:var(--d-hat)" d="M185 250C220 244 240 240 262 226C350 204 450 192 534 194C570 206 600 206 625 204C600 236 540 246 480 254C400 262 300 274 240 268C215 264 195 258 185 250Z"/>
+      <path class="d-line" d="M262 228C350 206 450 194 534 196" stroke-width="5"/>
+    </g>
+    <g id="db-horn"><g transform="translate(118 880) rotate(-13)">
+      <path class="d-brass" d="M0 -92C34 -34 90 -16 190 -14H700V14H190C90 16 34 34 0 92C-12 40 -12 -40 0 -92Z"/>
+      <path class="d-ink" d="M0 -92C-14 -40 -14 40 0 92C14 40 14 -40 0 -92Z"/>
+      <path d="M560 0C640 0 640 104 560 104H270C190 104 190 0 270 0" fill="none" style="stroke:var(--d-brass)" stroke-width="24"/>
+      <path class="d-ink" d="M700 -20L736 -26V26L700 20Z"/>
+      <path class="d-brass" d="M352 -56H396V132H352ZM406 -56H450V132H406ZM460 -56H504V132H460Z"/>
+      <path class="d-line" d="M352 -30H396M406 -30H450M460 -30H504M352 108H396M406 108H450M460 108H504M401 -50V130M455 -50V130" stroke-width="6"/>
+      <path class="d-shirt" d="M364 -84H384V-56H364ZM418 -84H438V-56H418ZM472 -84H492V-56H472Z"/>
+    </g>
+      <path class="d-sk3" d="M640 1000C610 940 560 930 540 890C520 850 540 800 580 780C640 750 720 770 760 830L830 960L760 1080H660Z"/>
+      <path class="d-sk3" d="M470 700C486 688 506 694 512 712L560 800C566 820 540 836 524 820L468 728C462 716 462 706 470 700ZM524 690C540 678 560 684 566 702L612 790C616 812 590 824 576 808L522 718C516 706 516 696 524 690ZM578 680C594 670 612 676 618 692L664 780C668 802 640 814 628 798L576 708C570 696 570 686 578 680Z"/>
+      <path class="d-line" d="M560 800C556 850 580 880 620 890M612 790C616 830 640 850 670 856M664 780C676 810 696 824 716 828" stroke-width="6" style="stroke:var(--d-1)"/>
+      <path class="d-suit" d="M770 850L860 800L960 1080H690Z"/><path class="d-shirt" d="M748 868L778 838L800 990L720 1000Z"/>
+    </g>
+  </defs>
+  <circle cx="604" cy="166" r="158" style="fill:var(--tl-e)"/>
+  <path transform="translate(20 250) rotate(8) scale(0.8 0.8)" style="fill:var(--tl-e)" d="M0 12C8 4 18 6 26 10C30 -8 44 -22 66 -26C58 -10 54 2 48 12C58 13 70 17 80 26C62 27 48 27 36 24C24 26 12 22 0 12Z"/><path transform="translate(96 170) rotate(-6) scale(1.0 1.0)" style="fill:var(--tl-d)" d="M0 12C8 4 18 6 26 10C30 -8 44 -22 66 -26C58 -10 54 2 48 12C58 13 70 17 80 26C62 27 48 27 36 24C24 26 12 22 0 12Z"/><path transform="translate(110 272) rotate(4) scale(1.1 1.1)" style="fill:var(--tl-c)" d="M0 12C8 4 18 6 26 10C30 -8 44 -22 66 -26C58 -10 54 2 48 12C58 13 70 17 80 26C62 27 48 27 36 24C24 26 12 22 0 12Z"/><path transform="translate(206 96) rotate(-12) scale(1.2 1.2)" style="fill:var(--tl-b)" d="M0 12C8 4 18 6 26 10C30 -8 44 -22 66 -26C58 -10 54 2 48 12C58 13 70 17 80 26C62 27 48 27 36 24C24 26 12 22 0 12Z"/><path transform="translate(214 206) rotate(2) scale(1.45 1.45)" style="fill:var(--tl-a)" d="M0 12C8 4 18 6 26 10C30 -8 44 -22 66 -26C58 -10 54 2 48 12C58 13 70 17 80 26C62 27 48 27 36 24C24 26 12 22 0 12Z"/><path transform="translate(330 60) rotate(-8) scale(1.1 1.1)" style="fill:var(--tl-e)" d="M0 12C8 4 18 6 26 10C30 -8 44 -22 66 -26C58 -10 54 2 48 12C58 13 70 17 80 26C62 27 48 27 36 24C24 26 12 22 0 12Z"/><path transform="translate(330 150) rotate(-14) scale(1.7 1.7)" style="fill:var(--tl-d)" d="M0 12C8 4 18 6 26 10C30 -8 44 -22 66 -26C58 -10 54 2 48 12C58 13 70 17 80 26C62 27 48 27 36 24C24 26 12 22 0 12Z"/><path transform="translate(330 272) rotate(6) scale(1.5 1.5)" style="fill:var(--tl-b)" d="M0 12C8 4 18 6 26 10C30 -8 44 -22 66 -26C58 -10 54 2 48 12C58 13 70 17 80 26C62 27 48 27 36 24C24 26 12 22 0 12Z"/>
+  <g transform="translate(440 -12) scale(.36)"><use href="#db-body"/><use href="#db-head"/><use href="#db-horn"/></g>
+</svg>

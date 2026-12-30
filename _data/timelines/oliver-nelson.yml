@@ -1,0 +1,44 @@
+# Timeline of Oliver Nelson. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1947, 1976]
+start: [1955, 1971]     # the years wide screens start with
+phone: [1960.25, 1961.85]  # the years phones start with
+eras:
+  - { name: "Big Bands", from: 1947, to: 1959.6, color: c }
+  - { name: "Prestige", from: 1959.6, to: 1961.9, color: a }
+  - { name: "New York Arranger", from: 1961.9, to: 1967.4, color: d }
+  - { name: "Hollywood", from: 1967.4, to: 1976, color: b }
+
+records:
+  - { art: g-meetnelson, title: "Meet Oliver Nelson", date: 1959-10-30, issue: "New Jazz 8224, 1959", discogs: master/425527, text: "Nelson's first album as a leader, two weeks before Quiet Kenny." }
+  - { art: n-taking, title: "Taking Care of Business", date: 1960-03-22, issue: "New Jazz NJLP 8233, 1960", discogs: master/384901, text: "With Lem Winchester on vibes and Johnny \"Hammond\" Smith on organ." }
+  - { art: g-screamin, title: "Screamin' the Blues", date: 1960-05-27, issue: "New Jazz 8243, 1961", shop: 4828163, discogs: release/4828163, text: "With Eric Dolphy and trumpeter Richard Williams, and Roy Haynes on drums." }
+  - { art: n-soul, title: "Soul Battle", date: 1960-09-09, issue: "Prestige PRLP 7223, 1962", discogs: master/419971, text: "Three tenors: King Curtis, Jimmy Forrest and Oliver Nelson." }
+  - { art: g-bluestruth, title: "Blues and the Abstract Truth", date: 1961-02-23, issue: "Impulse! A-5, 1961", discogs: master/56196, text: "Stolen Moments comes from here. With Freddie Hubbard, Eric Dolphy, Bill Evans, Paul Chambers and Roy Haynes." }
+  - { art: n-straight, title: "Straight Ahead", date: 1961-03-01, issue: "New Jazz NJLP 8255, 1961", shop: 1605185, discogs: release/1605185, text: "Made a week after The Blues and the Abstract Truth, again with Eric Dolphy." }
+  - { art: n-main, title: "Main Stem", date: 1961-08-25, issue: "Prestige PRLP 7236, 1962", discogs: master/522900, text: "A blowing date with Joe Newman and Hank Jones." }
+  - { art: n-afro, title: "Afro/American Sketches", date: 1961-09-29, sessions: "29 September and 10 November 1961", issue: "Prestige PRLP 7225, 1962", discogs: master/397278, text: "A big-band suite in seven parts about African American history." }
+  - { art: n-fant, title: "Fantabulous", date: 1964-03-19, issue: "Argo LP 737, 1964", discogs: master/346517, text: "A Chicago big-band date." }
+  - { art: g-moreblues, title: "More Blues and the Abstract Truth", date: 1964-11-10, issue: "Impulse! A-75, 1965", discogs: master/56198, text: "A larger band plays the blues." }
+  - { art: n-michelle, title: "Plays Michelle", date: 1966-04-13, sessions: "13 and 14 April 1966", issue: "Impulse! A-9113, 1966", discogs: master/464561, text: "Pop songs for a studio band, with his soprano sax up front." }
+  - { art: n-sound, title: "Sound Pieces", date: 1966-09-07, sessions: "7, 27 and 28 September 1966", issue: "Impulse! A-9129, 1967", discogs: master/512645, text: "One side with a big orchestra, the other with a quartet." }
+  - { art: n-dream, title: "The Kennedy Dream", date: 1967-02-16, sessions: "16 and 17 February 1967", issue: "Impulse! A-9144, 1967", discogs: master/621987, text: "A tribute to John F. Kennedy with his recorded voice between the pieces." }
+  - { art: n-black, title: "Black, Brown and Beautiful", date: 1969-10, issue: "Flying Dutchman FDS 116, 1970", discogs: master/304230, text: "Written in memory of Martin Luther King Jr." }
+
+live:
+  - { art: l-nelson-la, title: "Marty's on the Hill", date: 1967-06-02, when: "2 to 4 June 1967", text: "A big band at a small club, recorded as Live from Los Angeles." }
+  - { art: l-nelson-berlin, title: "Berlin", date: 1970-11-05, text: "His Berlin Dialogue for Orchestra is played for the first time at the jazz festival." }
+  - { art: l-nelson-montreux, title: "Montreux", date: 1971-06-18, text: "Swiss Suite with a big band. Gato Barbieri and Eddie Vinson are the soloists." }
+
+guest:
+  - { art: g-bashin, title: "Bashin': The Unpredictable Jimmy Smith", by: "Jimmy Smith", date: 1962-03-26, when: "26 and 28 March 1962", issue: "Verve V6-8474, 1962", discogs: "search/?q=Jimmy+Smith+Bashin%27++The+Unpredictable+Jimmy+Smith&type=master", text: "Nelson wrote the big-band side. Walk on the Wild Side was a hit, and led to a lot of studio work for him." }
+  - { art: r-alfie, title: "Alfie", by: "Sonny Rollins", date: 1966-01-26, issue: "Impulse! A-9111, 1966", discogs: master/164692, text: "Music for the film with Michael Caine, arranged by Oliver Nelson." }
+  - { art: g-monksblues, title: "Monk's Blues", by: "Thelonious Monk", date: 1968-11-19, when: "19 and 20 November 1968", issue: "Columbia CS 9806, 1969", discogs: master/120731, text: "Nelson arranged and conducted a Los Angeles big band around Monk." }
+
+milestones:
+  - { title: "Born in St. Louis", date: 1947-01, when: "4 June 1932", text: "In a family of musicians." }
+  - { title: "In the Marines", date: 1952, text: "Plays in a Marine Corps band in Japan and Korea, and hears a modern orchestra in Tokyo that makes him want to compose." }
+  - { title: "To New York", date: 1958, when: "about 1958", text: "After studying composition in Missouri." }
+  - { title: "To Los Angeles", date: 1967, text: "Writes for television, among other things Ironside and The Six Million Dollar Man." }
+  - { title: "Dies of a heart attack", date: 1975-10-28, text: "Forty-three years old, after years of heavy studio work." }

@@ -1,0 +1,48 @@
+# Timeline of Jackie McLean. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1951, 2007]
+start: [1954, 1970]     # the years wide screens start with
+phone: [1959.25, 1960.85]  # the years phones start with
+eras:
+  - { name: "Bebop Child", from: 1951, to: 1958.9, color: c }
+  - { name: "Blue Note Hard Bop", from: 1958.9, to: 1962, color: a }
+  - { name: "Letting Freedom Ring", from: 1962, to: 1968, color: d }
+  - { name: "Hartford", from: 1968, to: 2007, color: b }
+
+records:
+  - { art: m-dig, title: "Dig", date: 1951-10-05, issue: "Prestige PRLP 7012, 1956", discogs: release/2259957, text: "With Sonny Rollins and a nineteen-year-old Jackie McLean, on his first record date." }
+  - { art: j-present, title: "Presenting… Jackie McLean", date: 1955-10-21, issue: "Ad Lib ADL 6601, 1956", discogs: master/329169, text: "His first album, for a tiny label. An original copy is among the rarest of all jazz records." }
+  - { art: j-456, title: "4, 5 and 6", date: 1956-07-13, sessions: "13 and 20 July 1956", issue: "Prestige PRLP 7048, 1956", discogs: master/224467, text: "The title gives the size of the bands: quartet, quintet and sextet." }
+  - { art: g-newsoil, title: "New Soil", date: 1959-05-02, issue: "Blue Note BLP 4013, 1959", discogs: master/347860, text: "With Donald Byrd, Walter Davis Jr., Paul Chambers and Pete La Roca. The first of his Blue Note albums to come out." }
+  - { art: j-swing, title: "Swing, Swang, Swingin'", date: 1959-10-20, issue: "Blue Note BLP 4024, 1960", shop: 1248488, discogs: release/1248488, text: "A quartet with Walter Bishop Jr., playing mostly standards." }
+  - { art: j-capuchin, title: "Capuchin Swing", date: 1960-04-17, issue: "Blue Note BLP 4038, 1960", discogs: master/204675, text: "Named after his pet monkey, Mr. Jones." }
+  - { art: j-bag, title: "Jackie's Bag", date: 1960-09-01, sessions: "18 January 1959 and 1 September 1960", issue: "Blue Note BLP 4051, 1961", discogs: master/224470, text: "Two bands, one of them with Tina Brooks." }
+  - { art: j-bluesnik, title: "Bluesnik", date: 1961-01-08, issue: "Blue Note BLP 4067, 1962", discogs: master/224469, text: "With a young Freddie Hubbard on trumpet." }
+  - { art: j-let, title: "Let Freedom Ring", date: 1962-03-19, issue: "Blue Note BLP 4106, 1963", shop: 3376711, discogs: release/3376711, text: "The turning point, where he opens up to Ornette Coleman's ideas and says so in the liner notes." }
+  - { art: j-one, title: "One Step Beyond", date: 1963-04-30, issue: "Blue Note BLP 4137, 1964", discogs: master/114691, text: "The first record of Tony Williams, who was seventeen. Grachan Moncur III plays trombone." }
+  - { art: j-dest, title: "Destination… Out!", date: 1963-09-20, issue: "Blue Note BLP 4165, 1964", shop: 1189824, discogs: release/1189824, text: "With Grachan Moncur III, Bobby Hutcherson, Larry Ridley and Roy Haynes." }
+  - { art: j-time, title: "It's Time!", date: 1964-08-05, issue: "Blue Note BLP 4179, 1965", discogs: master/266483, text: "With Charles Tolliver, on one of his first record dates. The sleeve is made of exclamation marks." }
+  - { art: j-gospel, title: "New and Old Gospel", date: 1967-03-24, issue: "Blue Note BST 84262, 1968", shop: 2344617, discogs: release/2344617, text: "Ornette Coleman plays trumpet all the way through." }
+  - { art: j-demon, title: "Demon's Dance", date: 1967-12-22, issue: "Blue Note BST 84345, 1970", discogs: master/345301, text: "The last of his Blue Note sessions, with Woody Shaw and Jack DeJohnette." }
+  - { art: g-meeting, title: "The Meeting", date: 1973-07-20, sessions: "20 and 21 July 1973", issue: "SteepleChase SCS-1006, 1974", discogs: master/326938, text: "Live at the Montmartre in Copenhagen, side by side with Dexter Gordon." }
+
+live:
+  - { art: l-mclean-connection, title: "The Connection", date: 1959-07-15, text: "He plays and acts in Jack Gelber's play about addicts waiting for their dealer." }
+  - { art: l-mclean-mont, title: "Montmartre", date: 1972-08-05, text: "Live at Montmartre with Kenny Drew, the start of his years with SteepleChase." }
+
+guest:
+  - { art: m-quintsext, title: "Quintet / Sextet", by: "Miles Davis", date: 1955-08-05, issue: "Prestige PRLP 7034, 1956", discogs: release/1966614, text: "With Milt Jackson and, on two tracks, Jackie McLean." }
+  - { art: gw-boh, title: "Quintet at the Bohemia", by: "George Wallington", date: 1955-09-09, issue: "Progressive PLP 1001, 1955", discogs: "search/?q=George+Wallington+Quintet+at+the+Bohemia&type=master", text: "Donald Byrd, Jackie McLean, Paul Chambers and Art Taylor, live. One of the most sought-after of all jazz LPs." }
+  - { art: g-pithec, title: "Pithecanthropus Erectus", by: "Charles Mingus", date: 1956-01-30, issue: "Atlantic 1237, 1956", discogs: master/286754, text: "A tone poem about the rise and fall of the first man to stand up. Jackie McLean plays alto." }
+  - { art: g-hardbop, title: "Hard Bop", by: "Art Blakey", date: 1956-12-12, when: "12 and 13 December 1956", issue: "Columbia CL 1040, 1957", discogs: master/264956, text: "With Jackie McLean and Bill Hardman." }
+  - { art: r-roots, title: "Blues & Roots", by: "Charles Mingus", date: 1959-02-04, issue: "Atlantic 1305, 1960", discogs: master/176882, text: "Moanin' and Wednesday Night Prayer Meeting, straight out of church." }
+  - { art: g-connection, title: "The Music from \"The Connection\"", by: "Freddie Redd", date: 1960-02-15, issue: "Blue Note BLP 4027, 1960", discogs: master/221986, text: "From the Living Theatre play. The musicians were on stage as actors." }
+
+milestones:
+  - { title: "Born in New York", date: 1951-01, when: "17 May 1931", text: "His father played guitar in Tiny Bradshaw's band." }
+  - { title: "Practising with Bud Powell", date: 1951-01, when: "about 1948", text: "Powell lives nearby and teaches him. Sonny Rollins and Kenny Drew are in the same neighbourhood band." }
+  - { title: "Starts teaching", date: 1968, text: "At the Hartt School in Hartford, where he builds up a jazz department that now carries his name." }
+  - { title: "The Artists' Collective", date: 1970, text: "He and Dollie McLean open a culture centre for young people in Hartford." }
+  - { title: "NEA Jazz Master", date: 2001 }
+  - { title: "Dies in Hartford", date: 2006-03-31, text: "Seventy-four years old." }

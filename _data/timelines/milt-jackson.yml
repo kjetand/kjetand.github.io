@@ -1,0 +1,45 @@
+# Timeline of Milt Jackson. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1945, 2000]
+start: [1948, 1964]     # the years wide screens start with
+phone: [1961, 1962.6]  # the years phones start with
+eras:
+  - { name: "Bebop", from: 1945, to: 1952, color: c }
+  - { name: "Modern Jazz Quartet", from: 1952, to: 1961.5, color: a }
+  - { name: "Riverside and Impulse", from: 1961.5, to: 1970, color: d }
+  - { name: "CTI and Pablo", from: 1970, to: 2000, color: b }
+
+records:
+  - { art: hm-mgmj, title: "Howard McGhee and Milt Jackson", date: 1948-02, issue: "Savoy MG 12026, 1955", shop: 2760338, discogs: release/2760338, text: "Bebop sides from 1948, collected on an LP." }
+  - { art: v-wizard, title: "Wizard of the Vibes", date: 1948-07-02, sessions: "2 July 1948 and 7 April 1952", issue: "Blue Note BLP 5011, 1952", discogs: master/178126, text: "With Thelonious Monk on one session and the men who became the Modern Jazz Quartet on the other." }
+  - { art: g-django, title: "Django", date: 1953-06-25, sessions: "June 1953 to January 1955", issue: "Prestige PRLP 7057, 1956", discogs: "search/?q=Modern+Jazz+Quartet+Django&type=master", text: "Milt Jackson, John Lewis, Percy Heath and Kenny Clarke." }
+  - { art: m-bags, title: "Bags' Groove", date: 1954-06-29, sessions: "29 June and 24 December 1954", issue: "Prestige PRLP 7109, 1957", discogs: master/62294, text: "One side with Milt Jackson and Thelonious Monk on Christmas Eve, the other with Sonny Rollins, who brought Oleo, Airegin and Doxy." }
+  - { art: v-opus, title: "Opus de Jazz", date: 1955-10-28, issue: "Savoy MG 12036, 1956", discogs: master/178116, text: "With Frank Wess on flute and Hank Jones." }
+  - { art: v-ballads, title: "Ballads & Blues", date: 1956-01, sessions: "January and February 1956", issue: "Atlantic 1242, 1956", discogs: "search/?q=Milt+Jackson+Ballads+++Blues&type=master", text: "His first album for Atlantic." }
+  - { art: v-plenty, title: "Plenty, Plenty Soul", date: 1957-01-05, sessions: "5 and 7 January 1957", issue: "Atlantic 1269, 1957", discogs: master/338300, text: "With Cannonball Adderley, who appears under another name, and Lucky Thompson." }
+  - { art: v-flutes, title: "Bags & Flutes", date: 1957-05-21, sessions: "May and June 1957", issue: "Atlantic 1294, 1958", discogs: "search/?q=Milt+Jackson+Bags+++Flutes&type=master", text: "With Bobby Jaspar and Frank Wess." }
+  - { art: v-bean, title: "Bean Bags", date: 1958-09-12, issue: "Atlantic 1316, 1959", discogs: "search/?q=Milt+Jackson+Bean+Bags&type=master", text: "Bean was Coleman Hawkins, Bags was Milt Jackson." }
+  - { art: g-bagstrane, title: "Bags & Trane", date: 1959-01-15, issue: "Atlantic 1368, 1961", shop: 20724349, discogs: release/20724349, text: "The only album the two made together." }
+  - { art: v-statements, title: "Statements", date: 1961-12-14, sessions: "14 and 15 December 1961", issue: "Impulse! A-14, 1962", discogs: master/259486, text: "A quartet with Hank Jones and Paul Chambers." }
+  - { art: v-meets, title: "Bags Meets Wes!", date: 1961-12-18, sessions: "18 and 19 December 1961", issue: "Riverside RLP 407, 1962", discogs: master/82197, text: "With Wes Montgomery, Wynton Kelly, Sam Jones and Philly Joe Jones." }
+  - { art: v-bigbags, title: "Big Bags", date: 1962-06-19, sessions: "19 and 20 June, 5 July 1962", issue: "Riverside RLP 429, 1962", discogs: "search/?q=Milt+Jackson+Big+Bags&type=master", text: "Big band with arrangements by Tadd Dameron and Ernie Wilkins." }
+  - { art: v-samba, title: "Jazz 'n' Samba", date: 1964-08-06, sessions: "6 and 7 August 1964", issue: "Impulse! A-70, 1964", discogs: master/117340, text: "One side of jazz, one of samba." }
+  - { art: v-sunflower, title: "Sunflower", date: 1972-12-12, sessions: "12 and 13 December 1972", issue: "CTI 6024, 1973", discogs: master/117334, text: "With Freddie Hubbard and Herbie Hancock." }
+
+live:
+  - { art: l-jackson-lenox, title: "Music Inn", date: 1956-08, when: "August 1956", text: "The Modern Jazz Quartet spends summers teaching and playing in the Berkshires." }
+  - { art: l-jackson-last, title: "The Last Concert", date: 1974-11-25, text: "The quartet says goodbye. It got back together a few years later." }
+  - { art: l-jackson-montreux, title: "Montreux", date: 1975-07-17, text: "With Joe Pass, Ray Brown and Mickey Roker." }
+  - { art: l-jackson-scotts, title: "Ronnie Scott's", date: 1982-04-28, text: "With Monty Alexander and Ray Brown." }
+
+guest:
+  - { art: p-genius, title: "Genius of Modern Music, Vol. 1", by: "Thelonious Monk", date: 1947-10-15, when: "October and November 1947", issue: "Blue Note BLP 1510, 1956", discogs: master/120707, text: "'Round Midnight, Ruby, My Dear and Well, You Needn't. The first ten-inch issue was in 1951." }
+  - { art: m-quintsext, title: "Quintet / Sextet", by: "Miles Davis", date: 1955-08-05, issue: "Prestige PRLP 7034, 1956", discogs: release/1966614, text: "With Milt Jackson and, on two tracks, Jackie McLean." }
+  - { art: o-allstars, title: "Hank Mobley and His All Stars", by: "Hank Mobley", date: 1957-01-13, issue: "Blue Note BLP 1544, 1957", shop: 16694598, discogs: release/16694598, text: "Milt Jackson, Horace Silver, Doug Watkins and Art Blakey." }
+
+milestones:
+  - { title: "Born in Detroit", date: 1945-01, when: "1 January 1923" }
+  - { title: "With Dizzy Gillespie", date: 1945, text: "Goes with the sextet to California, and becomes the first bebop vibraphone player." }
+  - { title: "The MJQ", date: 1952, text: "The former Gillespie rhythm section starts out as the Milt Jackson Quartet." }
+  - { title: "Dies in New York", date: 1999-10-09, text: "Seventy-six years old. His nickname was Bags." }

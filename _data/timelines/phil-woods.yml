@@ -1,0 +1,43 @@
+# Timeline of Phil Woods. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1952, 2016]
+start: [1955, 1971]     # the years wide screens start with
+phone: [1955.75, 1957.35]  # the years phones start with
+eras:
+  - { name: "New York", from: 1952, to: 1959, color: c }
+  - { name: "Studios and Big Bands", from: 1959, to: 1968.2, color: b }
+  - { name: "European Rhythm Machine", from: 1968.2, to: 1972.9, color: a }
+  - { name: "Home Again", from: 1972.9, to: 2016, color: d }
+
+records:
+  - { art: w-woodlore, title: "Woodlore", date: 1955-11-25, issue: "Prestige PRLP 7018, 1956", discogs: master/478942, text: "His first twelve-inch LP as a leader, a quartet with John Williams on piano." }
+  - { art: g-eardley, title: "The Jon Eardley Seven", date: 1956-01-13, issue: "Prestige PRLP 7033, 1956", shop: 3819918, discogs: release/3819918, text: "With Zoot Sims and Milt Gold. Esquire issued it in Britain as Down East." }
+  - { art: w-pairing, title: "Pairing Off", date: 1956-06-15, issue: "Prestige PRLP 7046, 1956", shop: 2747092, discogs: release/2747092, text: "Two altos, two trumpets: Gene Quill, Donald Byrd and Kenny Dorham." }
+  - { art: g-youngbloods, title: "The Young Bloods", date: 1956-11-02, issue: "Prestige PRLP 7080, 1957", shop: 4814406, discogs: release/4814406, text: "Phil Woods and Donald Byrd share the front line, with Al Haig on piano." }
+  - { art: w-quill, title: "Phil and Quill with Prestige", date: 1957-03-29, issue: "Prestige PRLP 7115, 1957", shop: 7096897, discogs: release/7096897, text: "The two-alto quintet with Gene Quill that ran on and off for years." }
+  - { art: w-warm, title: "Warm Woods", date: 1957-09-11, sessions: "11 September, 18 October and 8 November 1957", issue: "Epic LN 3436, 1958", discogs: master/530648, text: "A quartet record that leans on ballads." }
+  - { art: w-rights, title: "Rights of Swing", date: 1961-01-26, sessions: "26 January and 10 February 1961", issue: "Candid CJM 8016, 1961", discogs: master/327938, text: "One suite in five parts for eight players." }
+  - { art: w-greek, title: "Greek Cooking", date: 1967-01-31, sessions: "31 January and 1 February 1967", issue: "Impulse! A-9143, 1967", discogs: master/414464, text: "With bouzouki and oud, made shortly before he moved to France." }
+  - { art: w-alive, title: "Alive and Well in Paris", date: 1968-11-14, issue: "Pathé, 1968", discogs: "search/?q=Phil+Woods+Alive+and+Well+in+Paris&type=master", text: "The first record by the European Rhythm Machine, with George Gruntz, Henri Texier and Daniel Humair." }
+  - { art: w-bois, title: "Musique du Bois", date: 1974-01-14, issue: "Muse MR 5037, 1974", discogs: master/390077, text: "Back in America, with Jaki Byard, Richard Davis and Alan Dawson." }
+  - { art: w-showboat, title: "Live from the Showboat", date: 1976-11, issue: "RCA BGL2-2202, 1977", discogs: master/712835, text: "A double album from a club outside Washington. It won a Grammy." }
+
+live:
+  - { art: l-woods-dizzy, title: "Middle East", date: 1956-03-27, text: "The State Department sends Dizzy Gillespie's big band to Iran, Pakistan, Turkey and Greece. Woods is on lead alto." }
+  - { art: l-woods-montreux, title: "Montreux", date: 1969-06-19, text: "The European Rhythm Machine at the lake, issued on MGM." }
+  - { art: l-woods-showboat, title: "The Showboat", date: 1976-11, text: "The club that gave his Grammy-winning double album its name." }
+
+guest:
+  - { art: gw-carriage, title: "Jazz for the Carriage Trade", by: "George Wallington", date: 1956-01-20, issue: "Prestige PRLP 7032, 1956", shop: 2186328, discogs: release/2186328, text: "With Donald Byrd and Phil Woods." }
+  - { art: gw-scene, title: "The New York Scene", by: "George Wallington", date: 1957-03-01, issue: "New Jazz NJLP 8207, 1959", discogs: "search/?q=George+Wallington+The+New+York+Scene&type=master", text: "The quintet with Donald Byrd and Phil Woods again." }
+  - { art: g-legrand, title: "Legrand Jazz", by: "Michel Legrand", date: 1958-06-25, issue: "Columbia CL 1250, 1958", discogs: master/334768, text: "Four tracks with Coltrane, Bill Evans and Phil Woods." }
+  - { art: p-townhall, title: "Orchestra at Town Hall", by: "Thelonious Monk", date: 1959-02-28, issue: "Riverside RLP 12-300, 1959", discogs: master/200738, text: "His music arranged for ten pieces by Hall Overton, with Phil Woods, Donald Byrd and Charlie Rouse." }
+  - { art: g-moreblues, title: "More Blues and the Abstract Truth", by: "Oliver Nelson", date: 1964-11-10, issue: "Impulse! A-75, 1965", discogs: master/56198, text: "A larger band plays the blues." }
+
+milestones:
+  - { title: "Born in Springfield", date: 1952-01, when: "2 November 1931", text: "In Massachusetts. He got his first saxophone at twelve, from an uncle." }
+  - { title: "Juilliard", date: 1952-01, when: "1948", text: "Studies clarinet, since there was no saxophone course." }
+  - { title: "Moves to France", date: 1968-03 }
+  - { title: "Just the Way You Are", date: 1977, text: "The alto solo on Billy Joel's hit is his." }
+  - { title: "Dies in Pennsylvania", date: 2015-09-29, text: "Eighty-three years old, weeks after announcing his retirement on stage." }

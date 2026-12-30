@@ -1,0 +1,60 @@
+# Timeline of Kenny Dorham. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages) and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1953, 1973]
+start: [1953, 1965.6]     # the years wide screens start with
+phone: [1958.7, 1960.05]  # the years phones start with
+eras:
+  - { name: Messengers, from: 1953, to: 1956.3, color: a }
+  - { name: Own Bands, from: 1956.3, to: 1960.95, color: b }
+  - { name: Blue Note, from: 1960.95, to: 1965, color: d }
+  - { name: Last Years, from: 1965, to: 1973, color: e }
+
+records:
+  - { title: Kenny Dorham Quintet, date: 1953-12-15, issue: "Debut DLP-9, 1954", art: quintet, discogs: master/464180, text: "His first album, on Charles Mingus and Max Roach's label. With Jimmy Heath, Walter Bishop Jr., Percy Heath and Kenny Clarke." }
+  - { title: Afro-Cuban, date: 1955-01-30, sessions: "30 January and 29 March 1955", issue: "Blue Note BLP 5065, 1955, and BLP 1535, 1957", art: afro, discogs: master/155854, text: "With J. J. Johnson, Hank Mobley, Cecil Payne, Horace Silver, Art Blakey and Patato Valdes on congas." }
+  - { title: "'Round About Midnight at the Cafe Bohemia", date: 1956-05-31, issue: "Blue Note BLP 1524, 1956", art: bohemia, shop: 11656264, discogs: release/11656264, text: "One night in Greenwich Village with the Jazz Prophets: J. R. Monterose, Bobby Timmons, Sam Jones and Arthur Edgehill, and Kenny Burrell as guest." }
+  - { title: Jazz Contrasts, date: 1957-05-21, sessions: "21 and 27 May 1957", issue: "Riverside RLP 12-239, 1957", art: contrasts, discogs: master/155859, text: "With Sonny Rollins, Hank Jones, Oscar Pettiford and Max Roach, and Betty Glamann on harp." }
+  - { title: Blue Spring, date: 1959-01-20, sessions: "20 January and 18 February 1959", issue: "Riverside, 1959", art: spring, discogs: master/285173, text: "A septet with Cannonball Adderley, and tunes about spring." }
+  - { title: Quiet Kenny, date: 1959-11-13, issue: "New Jazz 8225, 1960", art: quiet, discogs: master/155855, text: "Mostly ballads, with Tommy Flanagan, Paul Chambers and Art Taylor. “Lotus Blossom” is on this one." }
+  - { title: The Arrival of Kenny Dorham, date: 1960-01-10, issue: "Jaro JAM 5007, 1960", art: arrival, discogs: master/252500, text: "On a small and short-lived label. Xanadu later reissued it as The Kenny Dorham Memorial Album." }
+  - { title: Whistle Stop, date: 1961-01-15, issue: "Blue Note BLP 4063, 1961", art: whistle, discogs: master/217975, text: "Seven tunes, all by Dorham. With Hank Mobley, Kenny Drew, Paul Chambers and Philly Joe Jones." }
+  - { title: Inta Somethin', date: 1961-11-13, issue: "Pacific Jazz, 1962", art: inta, discogs: master/239468, text: "Live in San Francisco with Jackie McLean, Walter Bishop Jr., Leroy Vinnegar and Art Taylor." }
+  - { title: Una Mas, date: 1963-04-01, issue: "Blue Note BLP 4127, 1964", art: unamas, discogs: master/155858, text: "With Joe Henderson, Herbie Hancock, Butch Warren and a seventeen-year-old Tony Williams." }
+  - { title: Trompeta Toccata, date: 1964-09-14, issue: "Blue Note BLP 4181, 1965", art: trompeta, discogs: master/218361, text: "His last album as a leader, with Joe Henderson, Tommy Flanagan, Richard Davis and Albert Heath." }
+
+live:
+  - { art: l-dorham-0, title: Birdland, date: 1954-05, when: "1954", text: "At the club on Broadway." }
+  - { art: l-dorham-1, title: Café Bohemia, date: 1955-11-23, text: "With the first Jazz Messengers: Hank Mobley, Horace Silver, Doug Watkins and Art Blakey." }
+  - { art: l-dorham-2, title: Bohemia again, date: 1956-05-31, text: "Back at the club, now with his own band, the Jazz Prophets." }
+  - { art: l-dorham-3, title: Club Saint-Germain, date: 1959-04-24, text: "In Paris with the French saxophonist Barney Wilen." }
+  - { art: l-dorham-4, title: Jazz Workshop, date: 1961-11-13, text: "In San Francisco with Jackie McLean, released as Inta Somethin'." }
+  - { art: l-dorham-5, title: Montmartre, date: 1963-12, text: "In Copenhagen with musicians living in Denmark. SteepleChase released the tapes many years later." }
+
+guest:
+  - { art: g-movingout, title: Moving Out, by: Sonny Rollins, date: 1954-08-18, issue: "Prestige, 1956", discogs: master/217830, text: "With Elmo Hope, Percy Heath and Art Blakey." }
+  - { art: g-silvermess, title: And the Jazz Messengers, by: Horace Silver, date: 1954-11-13, issue: "Blue Note BLP 1518, 1956", shop: 2301336, discogs: release/2301336, text: "The album with “The Preacher” and “Doodlin'”." }
+  - { art: g-fontainebleau, title: Fontainebleau, by: Tadd Dameron, date: 1956-03-09, issue: "Prestige, 1956", discogs: master/312974, text: "A small orchestra playing Dameron's suite." }
+  - { art: g-roach4, title: Max Roach + 4, by: Max Roach, date: 1956-09-17, issue: "EmArcy MG 36098, 1956", discogs: master/328850, text: "Dorham in the place of Clifford Brown." }
+  - { art: g-playsbird, title: Plays for Bird, by: Sonny Rollins, date: 1956-10-05, issue: "Prestige, 1957", shop: 10645640, discogs: release/10645640, text: "Tunes connected with Charlie Parker, whose quintet Dorham had played in." }
+  - { art: g-thatshim, title: That's Him!, by: Abbey Lincoln, date: 1957-10-28, issue: "Riverside RLP 12-251, 1958", discogs: master/270045, text: "With Sonny Rollins, Wynton Kelly and Max Roach." }
+  - { art: g-moderntouch, title: The Modern Touch, by: Benny Golson, date: 1957-12-19, issue: "Riverside RLP 12-256, 1958", discogs: master/286384, text: "With J. J. Johnson, Wynton Kelly and Paul Chambers." }
+  - { art: g-stereodrive, title: Stereo Drive, by: Cecil Taylor, date: 1958-10-13, issue: "United Artists, 1959", discogs: master/274585, text: "John Coltrane is on tenor. Later reissued as Coltrane Time." }
+  - { art: g-meetnelson, title: Meet Oliver Nelson, by: Oliver Nelson, date: 1959-10-30, issue: "New Jazz 8224, 1959", discogs: master/425527, text: "Nelson's first album as a leader, two weeks before Quiet Kenny." }
+  - { art: g-pageone, title: Page One, by: Joe Henderson, date: 1963-06-03, issue: "Blue Note BLP 4140, 1963", discogs: master/176819, text: "Henderson's first album. It opens with Dorham's “Blue Bossa”." }
+  - { art: g-ourthing, title: Our Thing, by: Joe Henderson, date: 1963-09-09, issue: "Blue Note BLP 4152, 1964", discogs: master/176821, text: "With Andrew Hill on piano." }
+  - { art: g-departure, title: Point of Departure, by: Andrew Hill, date: 1964-03-21, issue: "Blue Note BLP 4167, 1965", discogs: master/140559, text: "With Eric Dolphy and Joe Henderson." }
+  - { art: g-innout, title: In 'n Out, by: Joe Henderson, date: 1964-04-10, issue: "Blue Note BLP 4166, 1965", discogs: master/176814, text: "With McCoy Tyner and Elvin Jones." }
+  - { art: g-cedar, title: Cedar!, by: Cedar Walton, date: 1967-07-10, issue: "Prestige PR 7519, 1967", discogs: master/567848, text: "The pianist's first album as a leader." }
+  - { art: g-zodiac, title: Zodiac, by: Cecil Payne, date: 1968-12-16, issue: "Strata-East, 1973", discogs: master/284374, text: "Released the year after Dorham died." }
+
+milestones:
+  - { title: New York, date: 1953-06, when: "1953", text: "Born in Fairfield, Texas, in 1924. He has already played with Billy Eckstine, Dizzy Gillespie and Lionel Hampton, and in Charlie Parker's quintet from December 1948." }
+  - { title: The Messengers, date: 1954-11-13, text: "Dorham is one of the original Jazz Messengers, with Horace Silver, Hank Mobley, Doug Watkins and Art Blakey." }
+  - { title: Jazz Prophets, date: 1956-03, when: "1956", text: "Starts a band of his own." }
+  - { title: Joins Max Roach, date: 1956-07, when: Summer 1956, text: "Takes the trumpet chair after Clifford Brown is killed in a car accident." }
+  - { title: Teacher, date: 1958-08, when: 1958–59, text: "Teaches at the Lenox School of Jazz in Massachusetts." }
+  - { title: Film music, date: 1959-07, when: "1959", text: "Works on the music for two French films, Les Liaisons dangereuses and Un témoin dans la ville." }
+  - { title: Finds Joe Henderson, date: 1963-02, when: "1963", text: "Takes the 26-year-old tenor player into his band. They make five Blue Note albums together in two years." }
+  - { title: Critic, date: 1966-01, when: From the mid-1960s, text: "Writes reviews for the magazine Down Beat." }
+  - { title: Dies, date: 1972-12-05, text: "Kenny Dorham dies of kidney disease, 48 years old." }

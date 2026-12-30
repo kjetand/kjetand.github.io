@@ -1,0 +1,34 @@
+# Timeline of George Wallington. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1943, 1986]
+start: [1948, 1964]     # the years wide screens start with
+phone: [1955.25, 1956.85]  # the years phones start with
+eras:
+  - { name: "Fifty-Second Street", from: 1943, to: 1953, color: c }
+  - { name: "The Quintet", from: 1953, to: 1957.99, color: a }
+  - { name: "Away from Music", from: 1957.99, to: 1984, color: e }
+  - { name: "Return", from: 1984, to: 1986, color: d }
+
+records:
+  - { art: gw-trio, title: "The George Wallington Trio", date: 1951-11-21, sessions: "1949 and November 1951", issue: "Savoy MG 12081, 1956", discogs: "search/?q=George+Wallington+The+George+Wallington+Trio&type=master", text: "Bebop trio sides collected on one LP, with Max Roach on some of them. Polkadot and Fairyland are his own tunes." }
+  - { art: gw-show, title: "George Wallington Showcase", date: 1954-05-12, issue: "Blue Note BLP 5045, 1954", shop: 7397614, discogs: release/7397614, text: "A septet with Dave Burns, Jimmy Cleveland and Frank Foster, arranged by Quincy Jones." }
+  - { art: gw-boh, title: "Quintet at the Bohemia", date: 1955-09-09, issue: "Progressive PLP 1001, 1955", discogs: "search/?q=George+Wallington+Quintet+at+the+Bohemia&type=master", text: "Donald Byrd, Jackie McLean, Paul Chambers and Art Taylor, live. One of the most sought-after of all jazz LPs." }
+  - { art: gw-carriage, title: "Jazz for the Carriage Trade", date: 1956-01-20, issue: "Prestige PRLP 7032, 1956", shop: 2186328, discogs: release/2186328, text: "With Donald Byrd and Phil Woods." }
+  - { art: gw-knight, title: "Knight Music", date: 1956-09-04, sessions: "4 and 5 September 1956", issue: "Atlantic 1275, 1957", discogs: "search/?q=George+Wallington+Knight+Music&type=master", text: "A trio record named after one of his own tunes." }
+  - { art: gw-scene, title: "The New York Scene", date: 1957-03-01, issue: "New Jazz NJLP 8207, 1959", discogs: "search/?q=George+Wallington+The+New+York+Scene&type=master", text: "The quintet with Donald Byrd and Phil Woods again." }
+  - { art: gw-presti, title: "The Prestidigitator", date: 1957-04, issue: "East-West 4004, 1958", discogs: "search/?q=George+Wallington+The+Prestidigitator&type=master", text: "One of his last records before he left music for the family business." }
+
+live:
+  - { art: l-walling-onyx, title: "Onyx Club", date: 1944-01, when: "early 1944", text: "In Dizzy Gillespie and Oscar Pettiford's quintet, often called the first bebop band on the Street." }
+  - { art: l-walling-europe, title: "With Lionel Hampton", date: 1953-09, text: "A short time in the band that also had Clifford Brown, Art Farmer and Gigi Gryce." }
+
+guest:
+  - { art: g-mulligan, title: "Mulligan Plays Mulligan", by: "Gerry Mulligan", date: 1951-08-27, issue: "Prestige PRLP 7006, 1956", discogs: "search/?q=Gerry+Mulligan+Mulligan+Plays+Mulligan&type=master", text: "Wallington is at the piano in Mulligan's ten-piece New Stars." }
+
+milestones:
+  - { title: "Born in Palermo", date: 1943-01, when: "27 October 1924", text: "As Giacinto Figlia, in Sicily. The family moved to New York the next year." }
+  - { title: "Lemon Drop", date: 1948, when: "1948", text: "His tune becomes a hit for Woody Herman. Godchild is his too." }
+  - { title: "Leaves music", date: 1958, text: "He goes into the family's air-conditioning business." }
+  - { title: "Comes back", date: 1984, when: "1984 and 1985", text: "Records a few solo piano albums." }
+  - { title: "Dies in New York", date: 1985-12, when: "15 February 1993", text: "Sixty-eight years old." }

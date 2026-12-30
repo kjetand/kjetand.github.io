@@ -29,8 +29,8 @@
     }).sort((a, b) => a.at - b.at)
   }));
 
-  // Overview on wide screens; on phones start where most of the records are.
-  let from = MIN, to = MAX;
+  // Wide screens start with everything, or with the years in data-start; phones where most of the records are.
+  let [from, to] = root.dataset.start ? root.dataset.start.split(',').map(Number) : [MIN, MAX];
   if (window.innerWidth < 760) [from, to] = root.dataset.phone ? root.dataset.phone.split(',').map(Number) : [MIN + 2.1, MIN + 3.4];
 
   let settle;
@@ -53,7 +53,7 @@
       const el = document.createElement('i'), whole = Math.abs(t - Math.round(t)) < 1e-6;
       if (whole || (t * 2) % 1 === 0 || step < 1) {
         el.style.left = x(t) + 'px';
-        if (whole) { el.className = 'is-year'; if (scale > 36 || Math.round(t - MIN) % 2 === 0) el.textContent = Math.round(t); }
+        if (whole) { el.className = 'is-year'; if (Math.round(t - MIN) % (scale > 56 ? 1 : scale > 24 ? 2 : 5) === 0) el.textContent = Math.round(t); }
         else if (step < 1) el.textContent = MONTHS[Math.round((t % 1) * 12)];
         if (x(t) > width - 20) el.classList.add('is-last');
         ticks.append(el);
@@ -62,29 +62,26 @@
 
     // Lanes are worked out for all items at this zoom level, so nothing jumps while panning.
     rows.forEach(({ ul, type, items }) => {
+      if (ul.hidden) return;                          // collapsed
       let used = 1;
-      const lanes = [], gap = type === 'guest' ? 3 : 10;
+      const lanes = [], gap = 10, cards = type !== 'milestones', space = cards ? 18 : 12;
       const size = items.length ? items[0].btn.offsetHeight : 0;
-      let last = -Infinity;
       items.forEach(it => {
         const w = it.btn.offsetWidth, pos = (it.at - MIN) * scale;
-        let left = type === 'records' || type === 'guest' ? pos - w / 2 : pos - 2;
+        let left = cards ? pos - w / 2 : pos - 2;
         left = Math.max(0, Math.min(left, full - w));
         let lane = 0;
-        if (type === 'guest') { left = Math.max(left, last + gap); last = left + w; }
-        else {
-          while (lanes[lane] !== undefined && lanes[lane] > left - gap) lane++;
-          lanes[lane] = left + w;
-        }
-        const top = 16 + lane * (size + (type === 'records' ? 18 : 12));
+        while (lanes[lane] !== undefined && lanes[lane] > left - gap) lane++;
+        lanes[lane] = left + w;
+        const top = 16 + lane * (size + space);
         it.btn.style.transform = `translate(${left - shift}px, ${top}px)`;
         it.pin.style.transform = `translateX(${pos - shift}px)`;
         it.pin.style.height = top + 'px';
-        const out = left - shift + w < 0 || left - shift > width;
+        const out = (cards ? left - shift + w < 0 : left - shift < -4) || left - shift > width;   // milestones go before their text is cut in half
         it.li.classList.toggle('is-out', out);
         if (!out) used = Math.max(used, lane + 1);
       });
-      const tall = n => 16 + n * (size + (type === 'records' ? 18 : 12));
+      const tall = n => 16 + n * (size + space);
       if (window.innerWidth >= 760) { ul.style.height = tall(Math.max(1, lanes.length)) + 'px'; return; }
       // Phones: only as tall as what is showing. Grow at once, shrink when the movement has stopped.
       ul.style.height = Math.max(parseFloat(ul.style.height) || 0, tall(used)) + 'px';
@@ -162,6 +159,33 @@
     });
   });
 
+  // ---- Collapse a category; the choice is remembered on all timelines ----
+  let closed = [];
+  try { closed = JSON.parse(localStorage.getItem('tl-closed')) || []; } catch (e) { /* private window */ }
+  rows.forEach(({ ul, type, items }) => {
+    const h2 = ul.previousElementSibling, b = document.createElement('button'), n = document.createElement('small');
+    b.type = 'button';
+    b.className = 'tl__toggle';
+    n.textContent = items.length;
+    ul.id = 'tl-row-' + type;
+    b.setAttribute('aria-controls', ul.id);
+    b.append(...h2.childNodes, ' ', n);
+    h2.append(b);
+    const show = open => {
+      ul.hidden = !open;
+      ul.parentElement.classList.toggle('is-closed', !open);
+      b.setAttribute('aria-expanded', open);
+    };
+    show(!closed.includes(type));
+    b.addEventListener('click', () => {
+      closePop();
+      show(ul.hidden);
+      closed = closed.filter(t => t !== type).concat(ul.hidden ? type : []);
+      try { localStorage.setItem('tl-closed', JSON.stringify(closed)); } catch (e) { /* private window */ }
+      layout();
+    });
+  });
+
   // ---- Drag the chart sideways, or the window in the strip above ----
   let dragged = false;
   function drag(el, move) {
@@ -192,12 +216,22 @@
   });
 
   // ---- Strip ----
+  // A mark for every album: tall for the musician's own, short for those with others.
+  const marks = document.createElement('div');
+  marks.className = 'tl__marks';
+  ['guest', 'records'].forEach(type => rows.filter(r => r.type === type).forEach(r => r.items.forEach(it => {
+    const m = document.createElement('u');
+    if (type === 'guest') m.className = 'is-guest';
+    m.style.left = (it.at - MIN) / (MAX - MIN) * 100 + '%';
+    marks.append(m);
+  })));
+  $('tl-window').before(marks);
   root.querySelectorAll('.tl__track > i').forEach(i => {
     i.style.left = (i.dataset.from - MIN) / (MAX - MIN) * 100 + '%';
     i.style.width = (i.dataset.to - i.dataset.from) / (MAX - MIN) * 100 + '%';
   });
-  $('tl-years').classList.toggle('is-long', MAX - MIN > 9);   // phones then show every second year
-  for (let y = MIN; y <= MAX; y++) {
+  $('tl-years').classList.toggle('is-long', MAX - MIN > 9 && MAX - MIN < 18 || MAX - MIN > 50);   // phones then show every second label
+  for (let y = MIN; y <= MAX; y += MAX - MIN >= 18 ? 5 : 1) {   // long careers: every fifth year
     const s = document.createElement('span');
     s.textContent = y; s.style.left = (y - MIN) / (MAX - MIN) * 100 + '%';
     $('tl-years').append(s);

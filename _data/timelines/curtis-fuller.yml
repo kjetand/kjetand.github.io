@@ -1,0 +1,48 @@
+# Timeline of Curtis Fuller. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1955, 1991]
+start: [1955, 1971]     # the years wide screens start with
+phone: [1956.5, 1958.1]  # the years phones start with
+eras:
+  - { name: "Detroit to New York", from: 1955, to: 1959.2, color: c }
+  - { name: "Golson and the Jazztet", from: 1959.2, to: 1961.4, color: a }
+  - { name: "Jazz Messenger", from: 1961.4, to: 1966, color: d }
+  - { name: "Big Bands and Later", from: 1966, to: 1991, color: b }
+
+records:
+  - { art: cf-new, title: "New Trombone", date: 1957-05-11, issue: "Prestige PRLP 7107, 1957", discogs: master/544637, text: "His first album, made a month after he came to New York." }
+  - { art: cf-opener, title: "The Opener", date: 1957-06-16, issue: "Blue Note BLP 1567, 1957", discogs: master/208495, text: "With Hank Mobley and Bobby Timmons." }
+  - { art: cf-bari, title: "Bone & Bari", date: 1957-08-04, issue: "Blue Note BLP 1572, 1958", shop: 3366212, discogs: release/3366212, text: "Trombone and Tate Houston's baritone." }
+  - { art: cf-vol3, title: "Curtis Fuller, Volume 3", date: 1957-12-01, issue: "Blue Note BLP 1583, 1960", discogs: master/467317, text: "With Art Farmer and Sonny Clark." }
+  - { art: cf-sliding, title: "Sliding Easy", date: 1959-03-09, sessions: "March 1959", issue: "United Artists UAL 4041, 1959", discogs: master/223295, text: "With Lee Morgan and Hank Mobley." }
+  - { art: cf-ette, title: "Blues-ette", date: 1959-05-21, issue: "Savoy MG 12141, 1959", shop: 5519793, discogs: release/5519793, text: "Five Spot After Dark, with Benny Golson. In Japan it is one of the best-loved jazz records of all." }
+  - { art: cf-imag, title: "Imagination", date: 1959-12-17, issue: "Savoy MG 12144, 1960", discogs: master/370038, text: "McCoy Tyner on one of his first record dates." }
+  - { art: cf-images, title: "Images of Curtis Fuller", date: 1960-06-06, sessions: "6 and 7 June 1960", issue: "Savoy MG 12151, 1960", discogs: master/370036, text: "With Lee Morgan, Wilbur Harden, Yusef Lateef and McCoy Tyner." }
+  - { art: cf-soul, title: "Soul Trombone", date: 1961-11-15, sessions: "15 to 17 November 1961", issue: "Impulse! A-13, 1962", discogs: master/208494, text: "With Freddie Hubbard, Jimmy Heath and Cedar Walton." }
+  - { art: cf-cabin, title: "Cabin in the Sky", date: 1962-04-24, sessions: "24 and 25 April 1962", issue: "Impulse! A-22, 1962", discogs: master/558082, text: "Songs from the musical, with strings and brass." }
+
+live:
+  - { art: l-fivespot59, title: "Five Spot", date: 1959-11-17, text: "The quartet comes to New York and splits the town in two. The Jazztet shares the bill. Two weeks became more than two months." }
+  - { art: l-fuller-tokyo, title: "With the Messengers", date: 1963-01, text: "Art Blakey's sextet returns to Japan." }
+  - { art: l-fuller-berlin, title: "Berlin", date: 1968-11-07, text: "In Dizzy Gillespie's big band for a European tour." }
+
+guest:
+  - { art: q-cliff, title: "Cliff Jordan", by: "Clifford Jordan", date: 1957-06-02, issue: "Blue Note BLP 1565, 1957", discogs: master/244977, text: "A septet with Lee Morgan and Curtis Fuller." }
+  - { art: g-crib, title: "Sonny's Crib", by: "Sonny Clark", date: 1957-09-01, issue: "Blue Note 1576, 1958", discogs: master/218694, text: "Two weeks before Blue Train, with Curtis Fuller and Paul Chambers in both bands." }
+  - { art: bluetrain, title: "Blue Train", by: "John Coltrane", date: 1957-09-15, issue: "Blue Note 1577, 1958", shop: 22374112, discogs: release/22374112, text: "The only Blue Note album as a leader. With Lee Morgan, Curtis Fuller, Kenny Drew, Paul Chambers and Philly Joe Jones." }
+  - { art: af-meet, title: "Meet the Jazztet", by: "Art Farmer", date: 1960-02-06, when: "6, 9 and 10 February 1960", issue: "Argo LP 664, 1960", discogs: master/120765, text: "The first record by the band he led with Benny Golson, and McCoy Tyner's first big job." }
+  - { art: b-mosaic, title: "Mosaic", by: "Art Blakey", date: 1961-10-02, issue: "Blue Note BLP 4090, 1962", discogs: master/62494, text: "Freddie Hubbard and Cedar Walton are new in the band." }
+  - { art: b-buhaina, title: "Buhaina's Delight", by: "Art Blakey", date: 1961-11-28, when: "28 November and 18 December 1961", issue: "Blue Note BLP 4104, 1963", discogs: master/62701, text: "Buhaina was Blakey's Muslim name, and Bu his nickname." }
+  - { art: f-artistry, title: "The Artistry of Freddie Hubbard", by: "Freddie Hubbard", date: 1962-07-02, issue: "Impulse! A-27, 1962", shop: 1227081, discogs: release/1227081, text: "With John Gilmore from Sun Ra's band, Curtis Fuller and Tommy Flanagan." }
+  - { art: b-free, title: "Free for All", by: "Art Blakey", date: 1964-02-10, issue: "Blue Note BLP 4170, 1965", discogs: master/209379, text: "The sextet at its loudest." }
+  - { art: o-caddy, title: "A Caddy for Daddy", by: "Hank Mobley", date: 1965-12-18, issue: "Blue Note BLP 4230, 1967", discogs: master/239711, text: "With Lee Morgan, Curtis Fuller and McCoy Tyner." }
+
+milestones:
+  - { title: "Born in Detroit", date: 1955-01, when: "15 December 1932", text: "He grew up in an orphanage and later gave 1934 as his birth year." }
+  - { title: "In the army", date: 1955-01, when: "1953 to 1955", text: "Plays in a band with Cannonball Adderley." }
+  - { title: "To New York", date: 1957-04, text: "With Yusef Lateef's quintet. He makes four albums as a leader before the summer is over." }
+  - { title: "Joins Art Blakey", date: 1961-06 }
+  - { title: "With Count Basie", date: 1975, when: "1975 to 1977" }
+  - { title: "NEA Jazz Master", date: 1990-12, when: "2007" }
+  - { title: "Dies in Detroit", date: 1990-12, when: "8 May 2021", text: "Eighty-eight years old." }

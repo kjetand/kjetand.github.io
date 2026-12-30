@@ -1,0 +1,46 @@
+<svg class="tl__art tl-davis" viewBox="0 0 800 340" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="Cut-paper portrait of Nathan Davis playing the soprano saxophone, with the Eiffel Tower behind him">
+  <!-- A flat, hand-drawn figure; the covers in davis-covers.svg reuse its parts. Its colours are set in style.css. -->
+  <defs>
+    <g id="nd-body">
+      <path class="d-suit" d="M-60 440C60 390 200 380 330 345L560 440C680 520 790 580 815 720C830 850 850 930 880 1080H-120Z"/>
+      <path class="d-shirt" d="M345 420L375 480L440 520L520 500L565 440L590 500L520 640L420 620L350 500Z"/>
+      <path class="d-ink" d="M440 500L500 500L530 640L450 700L420 620Z"/>
+      <path class="d-line" d="M330 380L300 520L420 900M590 450L600 560L520 900" stroke-width="6"/>
+    </g>
+    <g id="nd-head"><g transform="translate(230 0) scale(.64)">
+      <path class="d-sk1" d="M200 540L230 700L400 800L540 690L580 540Z"/>
+      <path class="d-sk1" d="M134 290C112 330 122 440 160 470L180 300Z"/>
+      <path class="d-ink" d="M130 320C120 200 130 100 210 30C270 -20 460 -30 540 50C620 110 630 220 612 330L560 280L200 280Z"/>
+      <path class="d-sk3" d="M160 300C160 230 180 160 220 130C290 100 470 100 540 140C590 180 606 240 608 310C610 400 600 500 570 590C540 660 480 730 400 740C300 730 230 660 190 570C160 500 154 400 160 300Z"/>
+      <path class="d-sk2" d="M160 300C160 230 180 160 220 130C240 122 280 114 320 112C290 170 310 220 300 270C240 300 220 380 250 440C290 480 270 560 300 610C320 680 350 720 400 740C300 730 230 660 190 570C160 500 154 400 160 300Z"/>
+      <path class="d-line" d="M320 176C370 160 430 160 476 178M330 206C370 192 430 192 466 208M372 246C374 262 376 272 372 284M416 244C412 260 412 270 416 282" stroke-width="8" style="stroke:var(--d-2)"/>
+      <path class="d-sk1" d="M222 330C260 290 340 300 366 342C356 384 270 398 222 330ZM430 340C460 298 540 296 572 336C548 390 460 390 430 340Z"/>
+      <path class="d-sk2" d="M236 330C270 304 330 312 352 344C310 352 270 350 236 330ZM444 342C470 312 534 308 560 334C530 352 480 354 444 342Z"/>
+      <path class="d-ink" d="M206 300C240 252 320 250 362 288L356 306C310 280 256 282 206 300ZM416 282C460 244 540 250 580 300C536 280 470 278 424 302Z"/>
+      <path class="d-shirt" d="M246 352C280 362 320 362 344 352C326 374 268 378 246 352ZM458 354C490 362 530 358 550 346C536 374 480 378 458 354Z"/><circle class="d-ink" cx="300" cy="362" r="12"/><circle class="d-ink" cx="508" cy="360" r="12"/>
+      <path class="d-line" d="M236 338C270 360 320 362 352 350M446 350C480 364 530 358 560 340" stroke-width="10"/>
+      <path class="d-line" d="M250 392C280 404 310 402 334 392M470 392C500 402 526 396 546 384" stroke-width="6" style="stroke:var(--d-1)"/>
+      <path class="d-sk2" d="M392 300C410 360 420 410 452 440C480 460 480 490 450 500C420 516 350 512 330 494C360 470 390 400 392 300Z"/>
+      <path class="d-line" d="M340 430C306 452 314 496 346 498C376 520 420 518 440 498C478 494 484 456 452 434" stroke-width="10"/>
+      <path class="d-ink" d="M334 486C350 474 370 480 376 498C360 504 342 500 334 486ZM414 498C420 480 442 474 460 484C450 502 430 504 414 498ZM306 580C320 536 366 520 396 532C440 518 494 544 512 594C480 562 440 552 396 556C360 552 330 562 306 580Z"/>
+      <path class="d-sk1" d="M318 602C350 566 460 566 498 602C480 644 440 660 400 656C360 656 334 640 318 602Z"/>
+      <path class="d-shirt" d="M352 596L416 592L404 690L338 684Z"/>
+    </g></g>
+    <g id="nd-horn">
+      <path class="d-brass" d="M446 436L492 438L482 700C486 790 440 940 330 960C240 960 220 860 280 800C340 750 380 640 402 540Z"/>
+      <circle class="d-brass" cx="326" cy="862" r="96"/><circle class="d-ink" cx="322" cy="864" r="72"/>
+      <path class="d-line" d="M270 830C290 800 340 796 366 816" stroke-width="9" style="stroke:var(--d-brass)"/>
+      <g class="d-ink"><circle cx="440" cy="590" r="13"/><circle cx="430" cy="640" r="14"/><circle cx="416" cy="694" r="15"/><circle cx="452" cy="740" r="13"/></g>
+      <path class="d-shirt" d="M66 866L160 872L130 960L50 930ZM650 776L764 760L756 836L700 820Z"/>
+      <path class="d-sk3" d="M160 872L66 866C90 780 140 720 176 650C180 560 240 500 330 486C380 500 430 540 428 566C420 590 380 584 350 588C370 606 350 626 320 620C290 680 230 700 210 770Z"/>
+      <path class="d-sk3" d="M412 470C420 440 460 446 490 440C560 436 640 464 676 510C700 580 710 660 764 760L650 776C620 690 590 640 540 604C510 590 500 570 510 552C480 560 460 540 470 520C440 520 420 500 412 470Z"/>
+      <path class="d-line" d="M250 536C310 520 370 540 420 566M250 586C290 574 320 580 350 588M440 462C500 462 550 474 590 500M470 520C510 506 550 512 580 536M510 552C540 548 560 556 580 572" stroke-width="6" style="stroke:var(--d-1)"/>
+      <path class="d-ink" d="M632 752C680 750 730 734 754 716L766 742C730 766 690 780 640 782Z"/>
+    </g>
+  </defs>
+  <circle cx="600" cy="170" r="156" style="fill:var(--tl-b)"/>
+  <path style="fill:var(--tl-a)" d="M0 341V295l13 -14h47l13 14V341Z"/><path style="fill:var(--tl-e)" d="M70 341V267l11 -14h38l11 14V341Z"/><path style="fill:var(--tl-c)" d="M126 341V303l12 -14h42l12 14V341Z"/><path style="fill:var(--tl-a)" d="M330 341V279l13 -14h45l13 14V341Z"/><path style="fill:var(--tl-e)" d="M392 341V249l10 -14h37l10 14V341Z"/><path style="fill:var(--tl-c)" d="M446 341V287l16 -14h58l16 14V341Z"/>
+  <path d="M14 304h7v11h-7ZM14 324h7v11h-7ZM32 304h7v11h-7ZM32 324h7v11h-7ZM50 304h7v11h-7ZM50 324h7v11h-7ZM82 276h7v11h-7ZM82 296h7v11h-7ZM82 316h7v11h-7ZM100 276h7v11h-7ZM100 296h7v11h-7ZM100 316h7v11h-7ZM344 290h7v11h-7ZM344 310h7v11h-7ZM362 290h7v11h-7ZM362 310h7v11h-7ZM380 290h7v11h-7ZM380 310h7v11h-7ZM402 260h7v11h-7ZM402 280h7v11h-7ZM402 300h7v11h-7ZM402 320h7v11h-7ZM420 260h7v11h-7ZM420 280h7v11h-7ZM420 300h7v11h-7ZM420 320h7v11h-7Z" fill="#f8e8d2" opacity=".75"/>
+  <g transform="translate(248 4)"><path style="fill:var(--tl-d)" d="M0 0L4 60L9 130L21 206L44 270L84 341H50C46 296 -46 296 -50 341H-84L-44 270L-21 206L-9 130L-4 60Z"/><path style="fill:var(--tl-d)" d="M-27 200H27V212H-27ZM-52 264H52V277H-52Z"/><path d="M-6 80L7 104M6 80L-8 128M-9 140L14 176M9 140L-15 176M-16 184L18 200M-22 220L30 256M22 220L-30 256" stroke="#f8e8d2" stroke-width="2.200" opacity=".7"/></g>
+  <g transform="translate(436 6) scale(.345)"><use href="#nd-body"/><use href="#nd-head"/><use href="#nd-horn"/></g>
+</svg>

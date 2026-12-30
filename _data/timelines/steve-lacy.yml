@@ -1,0 +1,38 @@
+# Timeline of Steve Lacy. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1954, 2005]
+start: [1957, 1973]     # the years wide screens start with
+phone: [1957.5, 1959.1]  # the years phones start with
+eras:
+  - { name: "Dixieland to Monk", from: 1954, to: 1961.5, color: c }
+  - { name: "School Days", from: 1961.5, to: 1966, color: a }
+  - { name: "First Years in Europe", from: 1966, to: 1970, color: d }
+  - { name: "Paris", from: 1970, to: 2005, color: b }
+
+records:
+  - { art: y-soprano, title: "Soprano Sax", date: 1957-11-01, issue: "Prestige PRLP 7125, 1958", discogs: master/248430, text: "His first album. Hardly any modern player was using the soprano then." }
+  - { art: y-reflect, title: "Reflections", date: 1958-10-17, issue: "New Jazz NJLP 8206, 1959", discogs: "search/?q=Steve+Lacy+Reflections&type=master", text: "Nothing but Monk tunes, with Mal Waldron and Elvin Jones." }
+  - { art: y-horn, title: "The Straight Horn of Steve Lacy", date: 1960-11-19, issue: "Candid CJM 8007, 1961", shop: 6465828, discogs: release/6465828, text: "With Charles Davis on baritone and no piano." }
+  - { art: y-evidence, title: "Evidence", date: 1961-11-01, issue: "New Jazz NJLP 8271, 1962", shop: 519417, discogs: release/519417, text: "With Don Cherry, Carl Brown and Billy Higgins." }
+  - { art: y-forest, title: "The Forest and the Zoo", date: 1966-10-08, issue: "ESP-Disk 1060, 1967", discogs: master/177307, text: "Two long free pieces live in Buenos Aires with Enrico Rava." }
+  - { art: y-moon, title: "Moon", date: 1969-09, issue: "BYG Actuel, 1971", discogs: "search/?q=Steve+Lacy+Moon&type=master", text: "From his first years in Europe." }
+  - { art: y-trickles, title: "Trickles", date: 1976-03-11, sessions: "11 and 14 March 1976", issue: "Black Saint BSR 0008, 1976", discogs: master/54328, text: "With Roswell Rudd, Kent Carter and Beaver Harris." }
+  - { art: y-way, title: "The Way", date: 1979-01-23, issue: "hat Hut, 1979", discogs: "search/?q=Steve+Lacy+The+Way&type=master", text: "His cycle on the Tao Te Ching, live in Basel with Irene Aebi singing." }
+
+live:
+  - { art: l-lacy-monk, title: "Jazz Gallery", date: 1960-07, when: "summer 1960", text: "Sixteen weeks as a member of Thelonious Monk's band." }
+  - { art: l-lacy-school, title: "School Days", date: 1963-03, text: "A quartet with Roswell Rudd that plays only Monk tunes, for next to no money." }
+  - { art: l-philharmonic63, title: "Philharmonic Hall", date: 1963-12-30, text: "Thelonious Monk's second big-band concert, issued by Columbia as Big Band and Quartet." }
+  - { art: l-lacy-ba, title: "Buenos Aires", date: 1966-10-08, text: "The concert on The Forest and the Zoo. The band was stranded in Argentina for months." }
+
+guest:
+  - { art: g-advance, title: "Jazz Advance", by: "Cecil Taylor", date: 1956-09-14, issue: "Transition TRLP 19, 1957", discogs: "search/?q=Cecil+Taylor+Jazz+Advance&type=master", text: "The first record for both of them. Lacy plays on two tracks." }
+  - { art: g-gilten, title: "Gil Evans & Ten", by: "Gil Evans", date: 1957-09-06, when: "6, 27 September and 10 October 1957", issue: "Prestige PRLP 7120, 1958", discogs: "search/?q=Gil+Evans+Gil+Evans+++Ten&type=master", text: "Evans gave the unknown soprano player most of the solo space." }
+
+milestones:
+  - { title: "Born in New York", date: 1954-01, when: "23 July 1934", text: "As Steven Lackritz. He bought a soprano after hearing Sidney Bechet." }
+  - { title: "Settles in Paris", date: 1970, text: "And stays for thirty-two years." }
+  - { title: "MacArthur Fellow", date: 1992 }
+  - { title: "Back to America", date: 2002, text: "Teaches at the New England Conservatory in Boston." }
+  - { title: "Dies in Boston", date: 2004-06-04, text: "Sixty-nine years old." }

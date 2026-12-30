@@ -1,0 +1,70 @@
+# Timeline of Sonny Rollins. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1949, 2015]
+start: [1953, 1967]     # the years wide screens start with
+phone: [1955.8, 1957.3]  # the years phones start with
+eras:
+  - { name: Apprentice, from: 1949, to: 1955.8, color: c }
+  - { name: Colossus, from: 1955.8, to: 1959.6, color: a }
+  - { name: The Bridge, from: 1959.6, to: 1961.85, color: e }
+  - { name: RCA and Impulse, from: 1961.85, to: 1969, color: d }
+  - { name: Away Again, from: 1969, to: 1971.5, color: e }
+  - { name: Milestone Years, from: 1971.5, to: 2006, color: b }
+  - { name: Late Years, from: 2006, to: 2015, color: c }
+
+records:
+  - { art: g-movingout, title: "Moving Out", date: 1954-08-18, sessions: "18 August and 25 October 1954", issue: "Prestige, 1956", discogs: master/217830, text: "With Kenny Dorham and Elmo Hope, and one ballad with Thelonious Monk." }
+  - { art: r-work, title: "Work Time", date: 1955-12-02, issue: "Prestige PRLP 7020, 1956", discogs: master/256167, text: "A quartet with Ray Bryant, George Morrow and Max Roach." }
+  - { art: r-plus4, title: "Plus 4", date: 1956-03-22, issue: "Prestige PRLP 7038, 1956", discogs: release/24184658, text: "The Clifford Brown and Max Roach quintet under another name. Valse Hot and Pent-Up House come from here." }
+  - { art: g-tenormad, title: "Tenor Madness", date: 1956-05-24, issue: "Prestige PRLP 7047, 1956", discogs: master/242177, text: "The title track is the only recording of Rollins and Coltrane together." }
+  - { art: r-colossus, title: "Saxophone Colossus", date: 1956-06-22, issue: "Prestige PRLP 7079, 1957", discogs: master/174519, text: "St. Thomas and Blue 7, with Tommy Flanagan, Doug Watkins and Max Roach." }
+  - { art: g-playsbird, title: "Plays for Bird", date: 1956-10-05, issue: "Prestige, 1957. Esquire 32-075 in Britain", shop: 10645640, discogs: release/10645640, text: "A long medley of tunes linked to Charlie Parker, with Kenny Dorham." }
+  - { art: r-tour, title: "Tour de Force", date: 1956-12-07, issue: "Prestige PRLP 7126, 1958. Esquire 32-085 in Britain", shop: 7027001, discogs: release/7027001, text: "Very fast tempos, and Earl Coleman sings two ballads." }
+  - { art: g-rollins1, title: "Volume 1", date: 1956-12-16, issue: "Blue Note BLP 1542, 1957", discogs: master/225611, text: "His first for Blue Note, with Donald Byrd." }
+  - { art: r-west, title: "Way Out West", date: 1957-03-07, issue: "Contemporary, 1957", discogs: master/174528, text: "Cowboy songs with only Ray Brown and Shelly Manne. William Claxton took the photograph in the desert." }
+  - { art: r-vol2, title: "Volume 2", date: 1957-04-14, issue: "Blue Note BLP 1558, 1957", discogs: master/225610, text: "Both Horace Silver and Thelonious Monk play the piano, with J. J. Johnson and Art Blakey." }
+  - { art: r-newk, title: "Newk's Time", date: 1957-09-22, issue: "Blue Note BLP 4001, 1959", shop: 25977544, discogs: release/25977544, text: "With Wynton Kelly, Doug Watkins and Philly Joe Jones. Newk was his nickname." }
+  - { art: r-vanguard, title: "A Night at the Village Vanguard", date: 1957-11-03, issue: "Blue Note BLP 1581, 1958", discogs: master/169232, text: "Saxophone, bass and drums. The first live album from the club." }
+  - { art: r-freedom, title: "Freedom Suite", date: 1958-02-11, sessions: "11 February and 7 March 1958", issue: "Riverside RLP 12-258, 1958", discogs: master/285417, text: "One side is a single long piece about freedom, with Oscar Pettiford and Max Roach." }
+  - { art: r-brass, title: "Brass / Trio", date: 1958-07-10, sessions: "10 and 11 July 1958", issue: "Verve V-8430, 1962", shop: 3012255, discogs: release/3012255, text: "One side with brass and one with a trio. It first came out on MetroJazz as Sonny Rollins and the Big Brass." }
+  - { art: r-bridge, title: "The Bridge", date: 1962-01-30, sessions: "30 January, 13 and 14 February 1962", issue: "RCA Victor, 1962", discogs: master/170468, text: "The return after two years of practising on the Williamsburg Bridge. Jim Hall is on guitar." }
+  - { art: r-ourman, title: "Our Man in Jazz", date: 1962-07-27, sessions: "27 to 30 July 1962", issue: "RCA Victor, 1962", discogs: master/235785, text: "Live with Don Cherry, Bob Cranshaw and Billy Higgins." }
+  - { art: r-hawk, title: "Sonny Meets Hawk!", date: 1963-07-15, sessions: "July 1963", issue: "RCA Victor LPM-2712, 1963", discogs: master/120755, text: "With his hero Coleman Hawkins." }
+  - { art: r-alfie, title: "Alfie", date: 1966-01-26, issue: "Impulse! A-9111, 1966", discogs: master/164692, text: "Music for the film with Michael Caine, arranged by Oliver Nelson." }
+  - { art: r-east, title: "East Broadway Run Down", date: 1966-05-09, issue: "Impulse! A-9121, 1967", shop: 5254982, discogs: release/5254982, text: "With Freddie Hubbard, Jimmy Garrison and Elvin Jones. The last album before six years away from the studio." }
+  - { art: r-next, title: "Sonny Rollins' Next Album", date: 1972-07, sessions: "July 1972", issue: "Milestone, 1972", discogs: master/293470, text: "The first of many albums for Milestone." }
+
+live:
+  - { art: l-r-vanguard, title: "Village Vanguard", date: 1957-11-03, text: "An afternoon and an evening set at the club in New York." }
+  - { art: l-trane-1, title: "Carnegie Hall", date: 1957-11-29, text: "His first time there, on the same bill as Thelonious Monk’s quartet with John Coltrane." }
+  - { art: l-r-stockholm, title: "Stockholm", date: 1959-03-04, text: "A trio tour of Europe, taped by Swedish radio." }
+  - { art: l-r-gate, title: "Village Gate", date: 1962-07-27, when: "27 to 30 July 1962", text: "Four nights with Don Cherry." }
+  - { art: l-r-scotts65, title: "Ronnie Scott’s", date: 1965-01, when: "January 1965", text: "His first engagement in London." }
+  - { art: l-r-kongsberg, title: "Kongsberg", date: 1971-06, when: "1971", text: "He returns to the stage at the jazz festival in Norway." }
+  - { art: l-r-scotts74, title: "Ronnie’s Again", date: 1974-07, when: "1974", text: "Filmed by the BBC. The film was found and shown again in 2012." }
+  - { art: l-r-moma, title: "Museum of Modern Art", date: 1985-07-19, text: "Nearly an hour alone with the saxophone, released as The Solo Album." }
+  - { art: l-r-boston, title: "Boston", date: 2001-09-15, text: "Four days after the attacks on New York, where he had to leave his flat. Released as Without a Song." }
+  - { art: l-r-carnegie07, title: "Carnegie Hall again", date: 2007-09-18, text: "Fifty years after the first time." }
+
+guest:
+  - { art: g-powell, title: "The Amazing Bud Powell", by: "Bud Powell", date: 1949-08-09, issue: "Blue Note BLP 1503, 1956", discogs: master/224363, text: "Eighteen years old, next to Fats Navarro." }
+  - { art: m-dig, title: "Dig", by: "Miles Davis", date: 1951-10-05, issue: "Prestige PRLP 7012, 1956", discogs: release/2259957, text: "The sleeve says “featuring Sonny Rollins”." }
+  - { art: m-bags, title: "Bags' Groove", by: "Miles Davis", date: 1954-06-29, when: "29 June and 24 December 1954", issue: "Prestige PRLP 7109, 1957", discogs: master/62294, text: "Three of his own tunes, Oleo, Airegin and Doxy, are on it." }
+  - { art: g-basin, title: "At Basin Street", by: "Clifford Brown and Max Roach", date: 1956-01-04, when: "4 January, 16 and 17 February 1956", issue: "EmArcy MG-36070, 1956", shop: 6487881, discogs: release/6487881, text: "His first studio album with the quintet." }
+  - { art: g-brilliant, title: "Brilliant Corners", by: "Thelonious Monk", date: 1956-10-09, when: "9 and 15 October, 7 December 1956", issue: "Riverside RLP 12-226, 1957", discogs: master/120705, text: "The title track was so hard that it had to be put together from several takes." }
+  - { art: contrasts, title: "Jazz Contrasts", by: "Kenny Dorham", date: 1957-05-21, when: "21 and 27 May 1957", issue: "Riverside RLP 12-239, 1957", discogs: master/155859, text: "With Dorham, Hank Jones, Oscar Pettiford and Max Roach." }
+  - { art: g-sonnyside, title: "Sonny Side Up", by: "Dizzy Gillespie", date: 1957-12-19, issue: "Verve, 1959", discogs: master/259350, text: "A friendly battle with Sonny Stitt." }
+  - { art: g-tattoo, title: "Tattoo You", by: "The Rolling Stones", date: 1981-05, when: "1981", issue: "Rolling Stones Records, 1981", discogs: master/38549, text: "He plays on three songs, including Waiting on a Friend." }
+
+milestones:
+  - { title: "Harlem", date: 1949-01, when: "1949", text: "A teenager from Harlem makes his first recordings." }
+  - { title: "Lexington", date: 1955-02, when: "1955", text: "He goes into hospital to get rid of his drug habit, and succeeds." }
+  - { title: "With Brown and Roach", date: 1955-11, when: "1955", text: "He joins the quintet in Chicago." }
+  - { title: "Clifford Brown dies", date: 1956-06-26, text: "The trumpeter and Richie Powell are killed in a car accident." }
+  - { title: "To the bridge", date: 1959-08, when: "Summer 1959", text: "He stops performing and practises alone on the Williamsburg Bridge." }
+  - { title: "Back again", date: 1961-11, when: "November 1961", text: "The first long break ends." }
+  - { title: "Second break", date: 1969-09, when: "1969", text: "Two more years away." }
+  - { title: "Milestone Jazzstars", date: 1978-09, when: "1978", text: "On tour with McCoy Tyner, Ron Carter and Al Foster." }
+  - { title: "National Medal of Arts", date: 2011-03, when: "2011", text: "Presented by Barack Obama." }
+  - { title: "Retires", date: 2014-06, when: "2014", text: "He had last played in public in 2012. He died on 25 May 2026, 95 years old." }

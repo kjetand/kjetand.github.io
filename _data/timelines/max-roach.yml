@@ -1,0 +1,58 @@
+# Timeline of Max Roach. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1943, 2002]
+start: [1953, 1969]     # the years wide screens start with
+phone: [1953.75, 1955.35]  # the years phones start with
+eras:
+  - { name: "Bebop", from: 1943, to: 1954, color: c }
+  - { name: "With Clifford Brown", from: 1954, to: 1956.5, color: a }
+  - { name: "After Brownie", from: 1956.5, to: 1960.5, color: b }
+  - { name: "Freedom Now", from: 1960.5, to: 1966, color: d }
+  - { name: "Teacher and Explorer", from: 1966, to: 2002, color: e }
+
+records:
+  - { art: x-brownroach, title: "Clifford Brown & Max Roach", date: 1954-08-02, sessions: "August 1954 and February 1955", issue: "EmArcy MG 36036, 1955", shop: 19125328, discogs: release/19125328, text: "Daahoud, Joy Spring, Jordu and Parisian Thoroughfare on one record." }
+  - { art: x-inc, title: "Brown and Roach Incorporated", date: 1954-08-03, sessions: "2 to 6 August 1954", issue: "EmArcy MG 36008, 1955", shop: 2370629, discogs: release/2370629, text: "The new quintet in Los Angeles, with Harold Land on tenor and Richie Powell on piano." }
+  - { art: x-bestcoast, title: "Best Coast Jazz", date: 1954-08-11, issue: "EmArcy MG 36039, 1956", discogs: master/410997, text: "A long studio jam with Herb Geller, Joe Maini and Walter Benton." }
+  - { art: x-strings, title: "Clifford Brown with Strings", date: 1955-01-18, sessions: "18 to 20 January 1955", issue: "EmArcy MG 36005, 1955", discogs: master/269219, text: "Ballads with strings arranged by Neal Hefti, a record nearly every trumpeter has studied." }
+  - { art: x-study, title: "Study in Brown", date: 1955-02-23, sessions: "23 to 25 February 1955", issue: "EmArcy MG 36037, 1955", shop: 1146247, discogs: release/1146247, text: "Cherokee, Sandu and Jacqui by the quintet at full strength." }
+  - { art: g-basin, title: "At Basin Street", date: 1956-01-04, sessions: "4 January, 16 and 17 February 1956", issue: "EmArcy MG-36070, 1956", shop: 6487881, discogs: release/6487881, text: "His first studio album with the quintet." }
+  - { art: g-roach4, title: "Max Roach + 4", date: 1956-09-17, sessions: "17, 19 and 20 September 1956", issue: "EmArcy MG 36098, 1956", discogs: master/328850, text: "The first band after the crash that killed Clifford Brown and Richie Powell, with Kenny Dorham and Sonny Rollins." }
+  - { art: x-34, title: "Jazz in 3/4 Time", date: 1957-03, sessions: "September 1956 and March 1957", issue: "EmArcy MG 36108, 1957", discogs: master/299563, text: "A whole album of waltzes, with Sonny Rollins and Kenny Dorham, at a time when almost no jazz was played in three." }
+  - { art: x-chicago, title: "On the Chicago Scene", date: 1958-06-03, issue: "EmArcy MG 36132, 1958", shop: 4337783, discogs: release/4337783, text: "With the young Booker Little on trumpet and George Coleman on tenor. There is no piano on most of it." }
+  - { art: x-newport, title: "At Newport", date: 1958-07-06, issue: "EmArcy MG 36140, 1958", shop: 7198829, discogs: release/7198829, text: "Ray Draper's tuba takes the place of the piano. Recorded at the festival." }
+  - { art: x-deeds, title: "Deeds, Not Words", date: 1958-09-04, issue: "Riverside RLP 12-280, 1958", discogs: master/183535, text: "Trumpet, tenor and tuba over the drums. The album ends with a duet for drums and bass." }
+  - { art: x-insist, title: "We Insist! Freedom Now Suite", date: 1960-08-31, sessions: "31 August and 6 September 1960", issue: "Candid CJM 8002, 1960", discogs: master/64368, text: "The civil rights struggle set to music with Abbey Lincoln and Coleman Hawkins. The sleeve shows a lunch counter sit-in." }
+  - { art: g-bittersweet, title: "Percussion Bitter Sweet", date: 1961-08-01, issue: "Impulse! A-8, 1961", discogs: master/186220, text: "Roach and his friends play music for a changing Africa and America, with Eric Dolphy, Clifford Jordan, Booker Little and Abbey Lincoln." }
+  - { art: x-time, title: "It's Time", date: 1962-02, issue: "Impulse! A-16, 1962", discogs: master/204897, text: "A sextet and a sixteen-voice choir, with Mal Waldron and Clifford Jordan." }
+  - { art: g-money, title: "Money Jungle", date: 1962-09-17, issue: "United Artists UAJ 14017, 1963", discogs: master/129362, text: "Duke Ellington, Charles Mingus and Max Roach in one room for one day." }
+  - { art: x-drums, title: "Drums Unlimited", date: 1965-10-14, sessions: "14 and 20 October 1965, 25 April 1966", issue: "Atlantic 1467, 1966", discogs: master/259324, text: "Three of the six pieces are for drums alone, among them For Big Sid." }
+  - { art: x-members, title: "Members, Don't Git Weary", date: 1968-06-25, sessions: "25 and 26 June 1968", issue: "Atlantic SD 1510, 1968", discogs: master/183533, text: "With Charles Tolliver, Gary Bartz and Stanley Cowell, all at the start of their careers." }
+  - { art: x-lift, title: "Lift Every Voice and Sing", date: 1971-04-07, sessions: "7 and 8 April 1971", issue: "Atlantic SD 1587, 1971", discogs: master/185289, text: "Spirituals with the J. C. White Singers." }
+  - { art: x-birth, title: "Birth and Rebirth", date: 1978-09-07, issue: "Black Saint BSR 0024, 1978", discogs: master/243950, text: "Duets with Anthony Braxton, made up on the spot." }
+
+live:
+  - { art: l-massey, title: "Massey Hall", date: 1953-05-15, text: "Charlie Parker, Dizzy Gillespie, Bud Powell and Charles Mingus with Max Roach, in a half-empty hall. The tape became one of the best-known live records in jazz." }
+  - { art: l-newport60, title: "Newport Rebels", date: 1960-07-01, when: "1 to 3 July 1960", text: "Mingus and Roach ran their own festival a few streets from the big one, in protest at how musicians were paid." }
+  - { art: l-roach-gate, title: "Village Gate", date: 1961-01-15, text: "The first public performance of the Freedom Now Suite." }
+  - { art: l-roach-paris, title: "With Dizzy", date: 1989-03-23, text: "A duo concert with Dizzy Gillespie near Paris, forty-odd years after they first worked together." }
+
+guest:
+  - { art: m-birth, title: "Birth of the Cool", by: "Miles Davis", date: 1949-01-21, when: "21 January and 22 April 1949, 9 March 1950", issue: "Capitol T-762, 1957", discogs: master/62308, text: "Three sessions with a nine-piece band, collected on one LP years later. Gerry Mulligan, Lee Konitz, John Lewis and Gil Evans were all part of it." }
+  - { art: a-giant, title: "Jazz Giant", by: "Bud Powell", date: 1949-02-23, when: "February 1949 and February 1950", issue: "Norgran MG N-1063, 1956", discogs: master/309862, text: "With Ray Brown or Curly Russell, and Max Roach. Tempus Fugue-It and Celia." }
+  - { art: g-massey, title: "Jazz at Massey Hall", by: "The Quintet", date: 1953-05-15, issue: "Debut DLP-2, 1953", discogs: "search/?q=The+Quintet+Jazz+at+Massey+Hall&type=master", text: "Charlie Parker, Dizzy Gillespie, Bud Powell, Charles Mingus and Max Roach. Mingus and Roach put it out on their own label." }
+  - { art: r-bohemia, title: "Mingus at the Bohemia", by: "Charles Mingus", date: 1955-12-23, issue: "Debut DEB 123, 1956", discogs: master/249350, text: "Live, with Max Roach sitting in on Percussion Discussion." }
+  - { art: r-colossus, title: "Saxophone Colossus", by: "Sonny Rollins", date: 1956-06-22, issue: "Prestige PRLP 7079, 1957", discogs: master/174519, text: "St. Thomas and Blue 7, with Tommy Flanagan, Doug Watkins and Max Roach." }
+  - { art: g-brilliant, title: "Brilliant Corners", by: "Thelonious Monk", date: 1956-10-09, when: "9 and 15 October, 7 December 1956", issue: "Riverside RLP 12-226, 1957", discogs: master/120705, text: "The title track was so hard that it had to be put together from several takes." }
+  - { art: contrasts, title: "Jazz Contrasts", by: "Kenny Dorham", date: 1957-05-21, when: "21 and 27 May 1957", issue: "Riverside RLP 12-239, 1957", discogs: master/155859, text: "With Sonny Rollins, Hank Jones, Oscar Pettiford and Max Roach, and Betty Glamann on harp." }
+  - { art: r-freedom, title: "Freedom Suite", by: "Sonny Rollins", date: 1958-02-11, when: "11 February and 7 March 1958", issue: "Riverside RLP 12-258, 1958", discogs: master/285417, text: "One side is a single long piece about freedom, with Oscar Pettiford and Max Roach." }
+
+milestones:
+  - { title: "Born in North Carolina", date: 1943-01, when: "10 January 1924", text: "In Newland Township. He grew up in Brooklyn." }
+  - { title: "First record date", date: 1943-12, text: "With Coleman Hawkins, at nineteen." }
+  - { title: "Debut Records", date: 1952, text: "Starts his own label with Charles Mingus." }
+  - { title: "Clifford Brown dies", date: 1956-06-26, text: "Brown, Richie Powell and Nancy Powell are killed in a car crash on the way to Chicago." }
+  - { title: "Teaching in Massachusetts", date: 1972, text: "He joins the faculty at Amherst and stays for many years." }
+  - { title: "MacArthur Fellow", date: 1988, text: "The first jazz musician to receive the grant." }
+  - { title: "Dies in New York", date: 2001-12, when: "16 August 2007", text: "Eighty-three years old." }

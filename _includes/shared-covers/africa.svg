@@ -1,0 +1,31 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="art-africa" viewBox="0 0 100 100"><rect width="100" height="100" fill="#1a0f0d"/><svg x="0" y="12" width="62" height="89" viewBox="-330 -60 1500 2153" preserveAspectRatio="xMidYMid slice" style="--d-ink:#170c0a;--d-1:#5a2414;--d-2:#8a3a1c;--d-3:#b5702c;--d-shirt:#d9562a;--d-brass:#d9c13a;--d-suit:#2a1713" overflow="visible"><g ><g>
+      <path class="d-suit" d="M130 540C80 570 -120 610 -230 680C-330 770 -380 1100 -400 2100H1000L900 1300C880 1000 800 760 690 680C600 650 500 660 440 680Z"/>
+      <path class="d-sk1" d="M215 480L230 640L330 790L470 740L520 640Z"/>
+      <path class="d-shirt" d="M130 540C170 620 210 670 260 700L340 780L470 700L490 720L570 1000L640 2100H480L270 860L190 660L100 690Z"/>
+      <path d="M150 680L445 2100M186 680L481 2100M222 680L517 2100M258 680L553 2100M294 680L589 2100M330 680L625 2100M366 680L661 2100M402 680L697 2100M438 680L733 2100M474 680L769 2100M510 680L805 2100M546 680L841 2100" clip-path="url(#play-rib)" fill="none" stroke-width="9" style="stroke:var(--d-2)" opacity=".6"/>
+      <path class="d-line" d="M100 690L190 660L270 860L480 2100" stroke-width="8"/>
+    </g><g>
+      <path class="d-ink" d="M216 330C216 200 244 120 310 68C360 34 420 22 480 28C570 36 640 100 654 190C662 220 664 250 660 280L420 330L280 440Z"/>
+      <path class="d-sk3" d="M412 152C480 140 560 144 610 170C640 190 654 220 658 260C652 290 662 320 654 348C646 376 636 400 632 430C630 480 616 520 592 556C580 620 540 680 480 704C400 720 300 690 236 630C216 580 214 500 220 420L284 400C296 340 330 296 424 276C430 230 424 190 412 152Z"/>
+      <path class="d-sk2" d="M284 400C296 340 330 296 424 276C400 330 390 380 420 430C440 470 420 520 410 560C420 620 440 670 480 704C400 720 300 690 236 630C216 580 214 500 220 420Z"/>
+      <path class="d-sk2" d="M248 284C206 280 194 350 212 402C224 440 262 436 274 410C288 380 292 300 248 284Z"/>
+      <path class="d-line" d="M236 380C222 340 232 306 250 310C270 322 266 370 248 400" stroke-width="9" style="stroke:var(--d-1)"/>
+      <path class="d-sk1" d="M396 340C420 306 500 306 532 344C530 372 500 386 466 384C430 382 404 368 396 340ZM580 346C600 326 640 326 654 342C652 366 640 382 620 384C600 382 586 368 580 346Z"/>
+      <path class="d-ink" d="M340 312C390 272 480 276 540 324L534 338C480 306 410 300 340 312ZM576 330C600 304 636 302 660 320L656 334C632 324 604 326 580 342Z"/>
+      <path class="d-line" d="M398 348C424 392 500 396 528 360M588 362C604 386 632 386 648 364" stroke-width="11"/>
+      <path class="d-sk2" d="M548 340C552 390 540 420 500 440C470 450 466 480 490 492C530 500 580 500 600 474C570 470 556 440 560 410Z"/>
+      <path class="d-line" d="M490 436C464 452 466 484 494 490C520 512 566 508 580 492C606 488 610 458 596 440" stroke-width="10"/>
+      <path class="d-line" d="M452 460C424 490 412 520 414 552" stroke-width="7" style="stroke:var(--d-1)"/>
+      <path class="d-ink" d="M426 566C430 526 480 510 526 520C560 514 596 524 606 548C570 540 530 538 500 542C470 544 450 556 444 572C438 580 428 576 426 566Z"/>
+      <path class="d-sk1" d="M446 570C470 548 540 544 590 556C598 590 570 624 520 624C486 620 458 600 446 570Z"/>
+    </g><g>
+      <path class="d-horn" d="M590 606C700 660 760 560 850 566C940 576 940 690 905 800" stroke-width="54"/>
+      <path class="d-ink" d="M488 560L618 578L634 640L590 636Z"/>
+      <path class="d-brass" d="M860 800H950L850 1500C830 1640 850 1720 900 1700C930 1690 930 1650 920 1600L1130 1560C1160 1760 1060 1960 880 1960C720 1960 660 1840 690 1640Z"/>
+      <path class="d-ink" d="M846 780H966V812H842ZM918 1598C980 1540 1080 1530 1132 1562C1090 1620 990 1640 918 1598Z"/>
+      <g class="d-ink"><circle cx="866" cy="950" r="25"/><circle cx="848" cy="1050" r="27"/><circle cx="830" cy="1150" r="27"/><circle cx="780" cy="1480" r="30"/><circle cx="764" cy="1590" r="32"/></g>
+      <path class="d-sk3" d="M990 1290C950 1230 880 1240 780 1270C760 1290 780 1306 800 1304L760 1330C750 1350 770 1364 790 1358L764 1390C760 1410 780 1420 800 1412L890 1420C950 1420 1000 1370 990 1290Z"/>
+      <path class="d-line" d="M800 1304L890 1290M790 1358L890 1342M800 1412L880 1392" stroke-width="7" style="stroke:var(--d-1)"/>
+    </g></g></svg><text x="96" y="26.5" font-family="Barlow Condensed,sans-serif" font-weight="600" font-size="6.2" fill="#e2702c" textLength="40" lengthAdjust="spacingAndGlyphs" text-anchor="end" >AFRICA/BRASS THE</text><text x="96" y="33" font-family="Barlow Condensed,sans-serif" font-weight="600" font-size="6.2" fill="#d8402a" textLength="32" lengthAdjust="spacingAndGlyphs" text-anchor="end" >JOHN COLTRANE</text><text x="96" y="39.5" font-family="Barlow Condensed,sans-serif" font-weight="600" font-size="6.2" fill="#d8402a" textLength="19" lengthAdjust="spacingAndGlyphs" text-anchor="end" >QUARTET</text><g transform="translate(90 10) scale(1.0)"><circle r="5" fill="#fff8ea"/><path d="M-1.300 -2.900H-.400V-.700H-1.300ZM-1.300 -4H-.400V-3.200H-1.300ZM.400 -4H1.300V-1.800H.400ZM.400 -1.500H1.300V-.700H.400Z" fill="#171412"/><text x="0" y="1.6" font-family="Barlow Condensed,sans-serif" font-weight="600" font-size="2.6" fill="#c92a10" textLength="8" lengthAdjust="spacingAndGlyphs" text-anchor="middle" >impulse!</text></g></symbol>
+</svg>

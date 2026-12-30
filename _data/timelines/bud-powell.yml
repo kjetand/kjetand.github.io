@@ -1,0 +1,40 @@
+# Timeline of Bud Powell. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1943, 1967]
+start: [1948, 1964]     # the years wide screens start with
+phone: [1961.75, 1963.35]  # the years phones start with
+eras:
+  - { name: "Bebop", from: 1943, to: 1951.5, color: c }
+  - { name: "Birdland", from: 1951.5, to: 1959.2, color: a }
+  - { name: "Paris", from: 1959.2, to: 1964.6, color: d }
+  - { name: "Back in New York", from: 1964.6, to: 1966.8, color: b }
+
+records:
+  - { art: a-giant, title: "Jazz Giant", date: 1949-02-23, sessions: "February 1949 and February 1950", issue: "Norgran MG N-1063, 1956", discogs: master/309862, text: "With Ray Brown or Curly Russell, and Max Roach. Tempus Fugue-It and Celia." }
+  - { art: g-powell, title: "The Amazing Bud Powell", date: 1949-08-09, issue: "Blue Note BLP 1503, 1956", discogs: master/224363, text: "A quintet with Fats Navarro and an eighteen-year-old Sonny Rollins. Bouncing with Bud and Dance of the Infidels come from here." }
+  - { art: a-genius, title: "The Genius of Bud Powell", date: 1951-02, sessions: "July 1950 and February 1951", issue: "Verve MG V-8115, 1957", discogs: "search/?q=Bud+Powell+The+Genius+of+Bud+Powell&type=master", text: "Mostly solo piano, with Parisian Thoroughfare and Hallucinations." }
+  - { art: a-amaz2, title: "The Amazing Bud Powell, Vol. 2", date: 1953-08-14, issue: "Blue Note BLP 5041, 1954", discogs: master/283505, text: "With George Duvivier and Art Taylor. Glass Enclosure is named after the flat he was kept in." }
+  - { art: a-time, title: "Time Waits", date: 1958-05-24, issue: "Blue Note BLP 1598, 1958", shop: 3388029, discogs: release/3388029, text: "Seven of his own tunes, with Sam Jones and Philly Joe Jones." }
+  - { art: a-scene, title: "The Scene Changes", date: 1958-12-29, issue: "Blue Note BLP 4009, 1959", discogs: master/283506, text: "Cleopatra's Dream. The boy on the sleeve is his son." }
+  - { art: a-portrait, title: "A Portrait of Thelonious", date: 1961-12-17, issue: "Columbia CL 2292, 1965", discogs: master/200380, text: "Made in Paris with Pierre Michelot and Kenny Clarke. Cannonball Adderley produced it." }
+  - { art: a-bounce, title: "Bouncing with Bud", date: 1962-04-26, issue: "Sonet SLP 31, 1962", shop: 3815570, discogs: release/3815570, text: "Copenhagen, with Niels-Henning Ørsted Pedersen, who was fifteen." }
+  - { art: a-paris, title: "Bud Powell in Paris", date: 1963-02, issue: "Reprise R-6098, 1964", discogs: "search/?q=Bud+Powell+Bud+Powell+in+Paris&type=master", text: "Produced by Duke Ellington." }
+
+live:
+  - { art: l-powell-birdland, title: "Birdland", date: 1953-02, when: "spring 1953", text: "Weeks on end at the club, much of it broadcast on the radio." }
+  - { art: l-massey, title: "Massey Hall", date: 1953-05-15, text: "Charlie Parker, Dizzy Gillespie, Bud Powell and Charles Mingus with Max Roach, in a half-empty hall. The tape became one of the best-known live records in jazz." }
+  - { art: l-powell-essen, title: "Essen", date: 1960-04-02, text: "With Oscar Pettiford and Kenny Clarke. Coleman Hawkins sits in." }
+  - { art: l-griffin-3, title: "Edenville", date: 1964-08-08, when: "August 1964", text: "A week by the sea in Normandy with Bud Powell, taped by a friend." }
+  - { art: l-powell-return, title: "Birdland Again", date: 1964-08-25, text: "His homecoming. The audience claps for a quarter of an hour before he plays." }
+
+guest:
+  - { art: g-massey, title: "Jazz at Massey Hall", by: "The Quintet", date: 1953-05-15, issue: "Debut DLP-2, 1953", discogs: "search/?q=The+Quintet+Jazz+at+Massey+Hall&type=master", text: "Charlie Parker, Dizzy Gillespie, Bud Powell, Charles Mingus and Max Roach. Mingus and Roach put it out on their own label." }
+  - { art: d-paris, title: "Our Man in Paris", by: "Dexter Gordon", date: 1963-05-23, issue: "Blue Note BLP 4146, 1963", discogs: release/15015675, text: "With Bud Powell, Pierre Michelot and Kenny Clarke." }
+
+milestones:
+  - { title: "Born in New York", date: 1943-01, when: "27 September 1924", text: "His father, brother and grandfather were musicians." }
+  - { title: "Beaten by police", date: 1945-01, text: "In Philadelphia. The headaches and breakdowns that follow mark the rest of his life." }
+  - { title: "Un Poco Loco", date: 1951-05-01, text: "Recorded for Blue Note in one day with Night in Tunisia and Parisian Thoroughfare." }
+  - { title: "Moves to Paris", date: 1959-03, text: "Works at the Blue Note club with Pierre Michelot and Kenny Clarke. Francis Paudras takes care of him from 1962." }
+  - { title: "Dies in Brooklyn", date: 1966-07-31, text: "Forty-one years old. Thousands follow the funeral through Harlem." }

@@ -10,39 +10,39 @@ eras:
   - { name: Last months, from: 1964, to: 1965, color: d }
 
 records:
-  - { title: Outward Bound, date: 1960-04-01, issue: "New Jazz 8236, 1960", art: outward, shop: 2973552, text: "The debut as a leader, with Freddie Hubbard, Jaki Byard, George Tucker and Roy Haynes." }
-  - { title: Out There, date: 1960-08-15, issue: "New Jazz 8252, 1961", art: outthere, shop: 2648659, text: "No piano and no trumpet. Ron Carter plays cello, with George Duvivier on bass and Roy Haynes on drums." }
-  - { title: Far Cry, date: 1960-12-21, issue: "New Jazz 8270, 1962", art: farcry, shop: 4232992, text: "With Booker Little, Jaki Byard, Ron Carter and Roy Haynes. Recorded the same day as Ornette Coleman's Free Jazz." }
-  - { title: At the Five Spot, date: 1961-07-16, issue: "New Jazz 8260, 1961", art: fivespot, shop: 7474080, text: "One night with Booker Little, Mal Waldron, Richard Davis and Ed Blackwell. It filled Volume 1, Volume 2 and the Memorial Album." }
-  - { title: In Europe, date: 1961-09-08, issue: "Debut DEB-136, 1962", art: europe, shop: 3039966, text: "Recorded in Copenhagen on 6 and 8 September with Danish musicians. Prestige later issued three volumes." }
-  - { title: Conversations, date: 1963-07-01, issue: "FM 308, 1963", art: conversations, text: "Produced by Alan Douglas. A solo “Love Me”, a long duet with bassist Richard Davis, and a band with the young Woody Shaw." }
-  - { title: Iron Man, date: 1963-07-03, issue: "Douglas SD 785, 1968", art: ironman, shop: 10959660, text: "From the same two days as Conversations, but not released until 1968. With Bobby Hutcherson, Woody Shaw and Richard Davis among others." }
-  - { title: "Out to Lunch!", date: 1964-02-25, issue: "Blue Note 4163, 1964", art: lunch, text: "With Freddie Hubbard, Bobby Hutcherson, Richard Davis and Tony Williams. Released in August 1964, two months after Dolphy's death." }
-  - { title: Last Date, date: 1964-06-02, issue: "Fontana / Limelight, 1965", art: lastdate, text: "A radio session in Hilversum with Misha Mengelberg, Jacques Schols and Han Bennink, 27 days before Dolphy died." }
+  - { title: Outward Bound, date: 1960-04-01, issue: "New Jazz 8236, 1960", art: outward, shop: 2973552, discogs: release/2973552, text: "The debut as a leader, with Freddie Hubbard, Jaki Byard, George Tucker and Roy Haynes." }
+  - { title: Out There, date: 1960-08-15, issue: "New Jazz 8252, 1961", art: outthere, shop: 2648659, discogs: release/2648659, text: "No piano and no trumpet. Ron Carter plays cello, with George Duvivier on bass and Roy Haynes on drums." }
+  - { title: Far Cry, date: 1960-12-21, issue: "New Jazz 8270, 1962", art: farcry, shop: 4232992, discogs: release/4232992, text: "With Booker Little, Jaki Byard, Ron Carter and Roy Haynes. Recorded the same day as Ornette Coleman's Free Jazz." }
+  - { title: At the Five Spot, date: 1961-07-16, issue: "New Jazz 8260, 1961", art: fivespot, shop: 7474080, discogs: release/7474080, text: "One night with Booker Little, Mal Waldron, Richard Davis and Ed Blackwell. It filled Volume 1, Volume 2 and the Memorial Album." }
+  - { title: In Europe, date: 1961-09-08, issue: "Debut DEB-136, 1962", art: europe, shop: 3039966, discogs: release/3039966, text: "Recorded in Copenhagen on 6 and 8 September with Danish musicians. Prestige later issued three volumes." }
+  - { title: Conversations, date: 1963-07-01, issue: "FM 308, 1963", art: conversations, discogs: master/247626, text: "Produced by Alan Douglas. A solo “Love Me”, a long duet with bassist Richard Davis, and a band with the young Woody Shaw." }
+  - { title: Iron Man, date: 1963-07-03, issue: "Douglas SD 785, 1968", art: ironman, shop: 10959660, discogs: release/10959660, text: "From the same two days as Conversations, but not released until 1968. With Bobby Hutcherson, Woody Shaw and Richard Davis among others." }
+  - { title: "Out to Lunch!", date: 1964-02-25, issue: "Blue Note 4163, 1964", art: lunch, discogs: master/64167, text: "With Freddie Hubbard, Bobby Hutcherson, Richard Davis and Tony Williams. Released in August 1964, two months after Dolphy's death." }
+  - { title: Last Date, date: 1964-06-02, issue: "Fontana / Limelight, 1965", art: lastdate, discogs: master/172685, text: "A radio session in Hilversum with Misha Mengelberg, Jacques Schols and Han Bennink, 27 days before Dolphy died." }
 
 live:
-  - { title: Newport, date: 1958-07-07, text: "With the Chico Hamilton Quintet at the Newport Jazz Festival, filmed for Jazz on a Summer's Day." }
-  - { title: Mingus at Antibes, date: 1960-07-13, text: "Charles Mingus' group at the festival in Antibes. Atlantic waited until the 1970s to release the tapes." }
-  - { title: The Five Spot, date: 1961-07-16, shop: 7474080, text: "The quintet Dolphy led with Booker Little, recorded for Prestige at the Five Spot in New York." }
-  - { title: "Berlin, Copenhagen, Stockholm", date: 1961-08-30, to: 1961-09-25, text: "A few weeks on the road with local rhythm sections: Berlin on 30 August, Copenhagen on 6 and 8 September, Stockholm on 25 September." }
-  - { title: Village Vanguard, date: 1961-11-01, to: 1961-11-05, shop: 7085686, text: "With John Coltrane's group in New York. Dolphy plays bass clarinet on “Spiritual” and “India”." }
-  - { title: Illinois Concert, date: 1963-03-10, text: "At the University of Illinois with a 22-year-old Herbie Hancock on piano. Blue Note released it in 1999." }
-  - { title: Cornell and Town Hall, date: 1964-03-18, to: 1964-04-04, text: "The Mingus sextet with Johnny Coles, Clifford Jordan, Jaki Byard and Dannie Richmond, just before the European tour." }
-  - { title: Europe with Mingus, date: 1964-04-10, to: 1964-04-28, text: "The sextet tours Europe. Dolphy tells Mingus he is not going back to New York with the band." }
+  - { art: l-dolphy-0, title: Newport, date: 1958-07-07, text: "With the Chico Hamilton Quintet at the Newport Jazz Festival, filmed for Jazz on a Summer's Day." }
+  - { art: l-dolphy-1, title: Mingus at Antibes, date: 1960-07-13, text: "Charles Mingus' group at the festival in Antibes. Atlantic waited until the 1970s to release the tapes." }
+  - { art: l-dolphy-2, title: The Five Spot, date: 1961-07-16, shop: 7474080, text: "The quintet Dolphy led with Booker Little, recorded for Prestige at the Five Spot in New York." }
+  - { art: l-dolphy-3, title: "Berlin, Copenhagen, Stockholm", date: 1961-08-30, to: 1961-09-25, text: "A few weeks on the road with local rhythm sections: Berlin on 30 August, Copenhagen on 6 and 8 September, Stockholm on 25 September." }
+  - { art: l-vanguard-1961, title: Village Vanguard, date: 1961-11-01, to: 1961-11-05, shop: 7085686, text: "With John Coltrane's group in New York. Dolphy plays bass clarinet on “Spiritual” and “India”." }
+  - { art: l-dolphy-5, title: Illinois Concert, date: 1963-03-10, text: "At the University of Illinois with a 22-year-old Herbie Hancock on piano. Blue Note released it in 1999." }
+  - { art: l-dolphy-6, title: Cornell and Town Hall, date: 1964-03-18, to: 1964-04-04, text: "The Mingus sextet with Johnny Coles, Clifford Jordan, Jaki Byard and Dannie Richmond, just before the European tour." }
+  - { art: l-dolphy-7, title: Europe with Mingus, date: 1964-04-10, to: 1964-04-28, text: "The sextet tours Europe. Dolphy tells Mingus he is not going back to New York with the band." }
 
 guest:
-  - { title: "Gongs East!", by: Chico Hamilton, date: 1958-12-29, issue: "Warner Bros. 1271, 1959" }
-  - { title: "Screamin' the Blues", by: Oliver Nelson, date: 1960-05-27, issue: "New Jazz 8243, 1961", shop: 4828163 }
-  - { title: Caribé, by: The Latin Jazz Quintet, date: 1960-08-19, issue: "New Jazz 8251, 1961" }
-  - { title: Presents Charles Mingus, by: Charles Mingus, date: 1960-10-20, issue: "Candid 8005, 1960" }
-  - { title: Free Jazz, by: Ornette Coleman, date: 1960-12-21, issue: "Atlantic 1364, 1961" }
-  - { title: Blues and the Abstract Truth, by: Oliver Nelson, date: 1961-02-23, issue: "Impulse! A-5, 1961" }
-  - { title: Out Front, by: Booker Little, date: 1961-03-17, issue: "Candid 8027, 1961" }
-  - { title: Ezz-thetics, by: George Russell, date: 1961-05-08, issue: "Riverside 375, 1961" }
-  - { title: Olé Coltrane, by: John Coltrane, date: 1961-05-25, issue: "Atlantic 1373, 1961", text: "Dolphy is credited as “George Lane” on the sleeve." }
-  - { title: Percussion Bitter Sweet, by: Max Roach, date: 1961-08-01, issue: "Impulse! A-8, 1961" }
-  - { title: "Mingus Mingus Mingus…", by: Charles Mingus, date: 1963-09-20, issue: "Impulse! A-54, 1964" }
-  - { title: Point of Departure, by: Andrew Hill, date: 1964-03-21, issue: "Blue Note 4167, 1965" }
+  - { art: g-gongs, title: "Gongs East!", by: Chico Hamilton, date: 1958-12-29, issue: "Warner Bros. 1271, 1959", discogs: master/252919 }
+  - { art: g-screamin, title: "Screamin' the Blues", by: Oliver Nelson, date: 1960-05-27, issue: "New Jazz 8243, 1961", shop: 4828163, discogs: release/4828163 }
+  - { art: g-caribe, title: Caribé, by: The Latin Jazz Quintet, date: 1960-08-19, issue: "New Jazz 8251, 1961", discogs: master/287964 }
+  - { art: g-presents, title: Presents Charles Mingus, by: Charles Mingus, date: 1960-10-20, issue: "Candid 8005, 1960", discogs: master/176932 }
+  - { art: g-freejazz, title: Free Jazz, by: Ornette Coleman, date: 1960-12-21, issue: "Atlantic 1364, 1961", discogs: master/28578 }
+  - { art: g-bluestruth, title: Blues and the Abstract Truth, by: Oliver Nelson, date: 1961-02-23, issue: "Impulse! A-5, 1961", discogs: master/56196 }
+  - { art: g-outfront, title: Out Front, by: Booker Little, date: 1961-03-17, issue: "Candid 8027, 1961", discogs: master/314400 }
+  - { art: g-ezz, title: Ezz-thetics, by: George Russell, date: 1961-05-08, issue: "Riverside 375, 1961", discogs: master/274260 }
+  - { art: g-ole, title: Olé Coltrane, by: John Coltrane, date: 1961-05-25, issue: "Atlantic 1373, 1961", discogs: master/32318, text: "Dolphy is credited as “George Lane” on the sleeve." }
+  - { art: g-bittersweet, title: Percussion Bitter Sweet, by: Max Roach, date: 1961-08-01, issue: "Impulse! A-8, 1961", discogs: master/186220 }
+  - { art: g-mingusx5, title: "Mingus Mingus Mingus…", by: Charles Mingus, date: 1963-09-20, issue: "Impulse! A-54, 1964", discogs: master/176923 }
+  - { art: g-departure, title: Point of Departure, by: Andrew Hill, date: 1964-03-21, issue: "Blue Note 4167, 1965", discogs: master/140559 }
 
 milestones:
   - { title: Joins Chico Hamilton, date: 1958, text: "At 29 or 30, Dolphy leaves Los Angeles with drummer Chico Hamilton's quintet." }

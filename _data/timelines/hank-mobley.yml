@@ -1,0 +1,49 @@
+# Timeline of Hank Mobley. Dates are RECORDING / event dates (year-month-day; month or day may be left out).
+# Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
+# when / sessions: shown instead of the date when the exact day is not known.
+range: [1951, 1987]
+start: [1954, 1970]     # the years wide screens start with
+phone: [1956, 1957.6]  # the years phones start with
+eras:
+  - { name: "Messenger", from: 1951, to: 1956.6, color: c }
+  - { name: "Prolific Years", from: 1956.6, to: 1959, color: a }
+  - { name: "Soul Station", from: 1959, to: 1962, color: d }
+  - { name: "Later Blue Note", from: 1962, to: 1972.5, color: b }
+  - { name: "Silence", from: 1972.5, to: 1987, color: e }
+
+records:
+  - { art: o-quintet, title: "Hank Mobley Quartet", date: 1955-03-27, issue: "Blue Note BLP 5066, 1955", discogs: master/606541, text: "His first record as a leader, a ten-inch LP with Horace Silver, Doug Watkins and Art Blakey." }
+  - { art: o-message, title: "Mobley's Message", date: 1956-07-20, issue: "Prestige PRLP 7061, 1957", shop: 6663948, discogs: release/6663948, text: "With Donald Byrd and Barry Harris. Jackie McLean sits in on one tune. Barclay issued it in France as Le Message." }
+  - { art: o-allstars, title: "Hank Mobley and His All Stars", date: 1957-01-13, issue: "Blue Note BLP 1544, 1957", shop: 16694598, discogs: release/16694598, text: "Milt Jackson, Horace Silver, Doug Watkins and Art Blakey." }
+  - { art: o-hank, title: "Hank", date: 1957-04-21, issue: "Blue Note BLP 1560, 1957", discogs: master/221439, text: "A sextet with Donald Byrd and John Jenkins." }
+  - { art: o-peckin, title: "Peckin' Time", date: 1958-02-09, issue: "Blue Note BLP 1574, 1959", discogs: master/298364, text: "With Lee Morgan and Wynton Kelly." }
+  - { art: o-soul, title: "Soul Station", date: 1960-02-07, issue: "Blue Note BLP 4031, 1960", discogs: master/62796, text: "A quartet with Wynton Kelly, Paul Chambers and Art Blakey, and the record most people start with." }
+  - { art: o-roll, title: "Roll Call", date: 1960-11-13, issue: "Blue Note BLP 4058, 1961", discogs: master/166306, text: "The Soul Station band with Freddie Hubbard added." }
+  - { art: o-workout, title: "Workout", date: 1961-03-26, issue: "Blue Note BLP 4080, 1962", shop: 10542346, discogs: release/10542346, text: "With Grant Green and Philly Joe Jones, made in the same week as his sessions with Miles Davis." }
+  - { art: g-noroom, title: "No Room for Squares", date: 1963-03-07, issue: "Blue Note BLP 4149, 1964", discogs: master/62800, text: "Taken from two sessions, one with Donald Byrd and Herbie Hancock and one with Lee Morgan and Andrew Hill." }
+  - { art: o-turn, title: "The Turnaround!", date: 1965-02-05, sessions: "7 March 1963 and 5 February 1965", issue: "Blue Note BLP 4186, 1965", discogs: master/145603, text: "Two bands: one with Donald Byrd and Herbie Hancock, one with Freddie Hubbard and Barry Harris." }
+  - { art: o-dippin, title: "Dippin'", date: 1965-06-18, issue: "Blue Note BLP 4209, 1966", discogs: master/62808, text: "Recado Bossa Nova is on it, a favourite with dancers ever since." }
+  - { art: o-caddy, title: "A Caddy for Daddy", date: 1965-12-18, issue: "Blue Note BLP 4230, 1967", discogs: master/239711, text: "With Lee Morgan, Curtis Fuller and McCoy Tyner." }
+  - { art: o-flip, title: "The Flip", date: 1969-07-12, issue: "Blue Note BST 84329, 1970", discogs: master/62825, text: "Recorded in Paris with Dizzy Reece and Slide Hampton." }
+
+live:
+  - { art: l-m-blackhawk, title: "Blackhawk", date: 1961-04-21, when: "21 and 22 April 1961", text: "Two nights in San Francisco with Hank Mobley, released on two albums." }
+  - { art: l-m-carnegie61, title: "Carnegie Hall", date: 1961-05-19, text: "With the quintet and an orchestra led by Gil Evans, to raise money for charity." }
+  - { art: l-mobley-chat, title: "Le Chat Qui Pêche", date: 1969-07, when: "summer 1969", text: "He works in Paris for a long stretch and records The Flip there." }
+
+guest:
+  - { art: s-vol4, title: "Horace Silver Quintet, Vol. 4", by: "Horace Silver", date: 1955-02-06, issue: "Blue Note BLP 5062, 1955", shop: 8632474, discogs: release/8632474, text: "Ten-inch LP with The Preacher. Alfred Lion first thought that tune too old-fashioned to put out." }
+  - { art: b-bohemia, title: "At the Cafe Bohemia, Vol. 1", by: "Art Blakey", date: 1955-11-23, issue: "Blue Note BLP 1507, 1956", discogs: "search/?q=Art+Blakey+At+the+Cafe+Bohemia%2C+Vol.+1&type=master", text: "The first Jazz Messengers, with Kenny Dorham, Hank Mobley and Horace Silver." }
+  - { art: g-messengers, title: "The Jazz Messengers", by: "Art Blakey", date: 1956-04-06, issue: "Columbia CL 897, 1956", discogs: master/155022, text: "The Messengers with Hank Mobley, Horace Silver and Doug Watkins." }
+  - { art: g-silver, title: "6 Pieces of Silver", by: "Horace Silver", date: 1956-11-10, issue: "Blue Note BLP 1539, 1956", discogs: master/155013, text: "The album with “Señor Blues”." }
+  - { art: s-stylings, title: "The Stylings of Silver", by: "Horace Silver", date: 1957-05-08, issue: "Blue Note BLP 1562, 1957", shop: 8476532, discogs: release/8476532, text: "With Art Farmer, Hank Mobley and Teddy Kotick." }
+  - { art: cf-opener, title: "The Opener", by: "Curtis Fuller", date: 1957-06-16, issue: "Blue Note BLP 1567, 1957", discogs: master/208495, text: "With Hank Mobley and Bobby Timmons." }
+  - { art: f-goin, title: "Goin' Up", by: "Freddie Hubbard", date: 1960-11-06, issue: "Blue Note BLP 4056, 1961", shop: 3395209, discogs: release/3395209, text: "With Hank Mobley and McCoy Tyner." }
+  - { art: g-prince, title: "Someday My Prince Will Come", by: "Miles Davis", date: 1961-03-07, when: "7, 20 and 21 March 1961", issue: "Columbia, 1961", discogs: master/122262, text: "With Hank Mobley on tenor. Coltrane comes back as a guest on two tracks." }
+
+milestones:
+  - { title: "Born in Eastman", date: 1951-01, when: "7 July 1930", text: "In Georgia. He grew up in Elizabeth, New Jersey." }
+  - { title: "With Max Roach", date: 1951, text: "Roach hears him in a Newark club and hires him." }
+  - { title: "With Miles Davis", date: 1961, text: "He takes over the tenor chair after John Coltrane and Sonny Stitt." }
+  - { title: "Last own album", date: 1972-02-22, text: "Breakthrough! with Cedar Walton. Lung trouble makes him stop playing not long after." }
+  - { title: "Dies in Philadelphia", date: 1986-05-30, text: "Fifty-five years old." }

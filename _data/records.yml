@@ -3121,7 +3121,7 @@
   condition_vinyl: EX
   condition_cover: NM
   price: 1000
-  sold: false
+  sold: true
   for_sale: true
   label: Delmark Records
   catalog: DS-419

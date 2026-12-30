@@ -7,38 +7,21 @@
   <meta name="description" content="{{ site.description }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Courier+Prime:wght@400;700&family=DM+Serif+Display:ital@0;1&family=Libre+Franklin:wght@400;600&family=Libre+Caslon+Text:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alike&family=Anton&family=Archivo:wdth,wght@62..125,900&family=Barlow+Condensed:wght@500;600&family=Bebas+Neue&family=Besley:wght@700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
 </head>
 <body>
-  <header class="marquee">
-    <div class="marquee__inner">
-      <a class="logo" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} – home">
-        {% include logo.svg %}
+  <header class="topbar">
+    <h1 class="logo">
+      <a href="{{ '/' | relative_url }}">
+        <span class="logo__main">{{ site.logo.main }}</span>
+        <span class="logo__slash" aria-hidden="true">/</span>
+        <span class="logo__sub">{{ site.logo.script }}</span>
       </a>
-      <div class="wordmark">
-        <h1 class="marquee__title">
-          <a href="{{ '/' | relative_url }}">
-            <span class="wordmark__main">{{ site.logo.main }}</span>
-            <span class="wordmark__script">{{ site.logo.script }}</span>
-          </a>
-        </h1>
-        {%- assign parts = site.strapline | split: ' · ' %}
-        {%- comment -%}
-          Strapline: CSS sizes it to exactly the width of MIDNIGHT SUN (container query units),
-          using its measured width in em (strapline_em) and character count.
-        {%- endcomment %}
-        <p class="marquee__est" style="--est-a: {{ site.strapline_em }}; --est-n: {{ site.strapline | size }};"><span class="est__line" id="est-line">
-          {%- for part in parts -%}
-            {%- unless forloop.first %}<span class="est__sep"> &#x2726; </span>{% endunless -%}
-            <span class="est__part">{{ part }}</span>
-          {%- endfor -%}
-        </span></p>
-      </div>
-    </div>
-    <nav class="marquee__nav">
-      <a href="#bins">Records</a>
+    </h1>
+    <nav class="topbar__nav">
+      <a class="is-current" href="#bins">Records</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -50,6 +33,10 @@
   {% include contact.html %}
 
   <footer class="footer">
+    <a class="footer__logo" href="#" aria-label="{{ site.title }} – back to top">
+      {% include logo.svg %}
+      <span class="footer__name">{{ site.logo.main }} <i>/</i> <b>{{ site.logo.script }}</b></span>
+    </a>
     <p>&copy; {{ 'now' | date: '%Y' }} {{ site.title }} · All prices in {{ site.currency }} · Grading per Goldmine standard</p>
   </footer>
 

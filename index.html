@@ -4,28 +4,50 @@ layout: default
 {% assign records = site.data.records %}
 <section id="bins" class="bins">
   {% assign sold = records | where: "sold", true %}
-  <p class="bins__count">
-    <span id="count">{{ records.size }}</span> records
-    <span class="bins__sep">·</span> {{ records.size | minus: sold.size }} available
-    <span class="bins__sep">·</span> {{ sold.size }} sold
-  </p>
+  <div class="bins__head">
+    <h2 class="bins__title">In the Bins</h2>
+    <div class="bins__intro">
+      <p>{{ site.strapline | replace: ' · ', ' • ' }}</p>
+      <p class="bins__count"><span id="count">{{ records.size }}</span> records • {{ records.size | minus: sold.size }} available • {{ sold.size }} sold</p>
+    </div>
+    <label class="search">
+      <span class="sr-only">Search</span>
+      <input type="search" id="q" placeholder="Artist, title, catalog…" autocomplete="off">
+    </label>
+  </div>
 
   <button type="button" class="filters-toggle" id="filters-toggle" aria-expanded="false" aria-controls="filters">
-    <span>Search &amp; filter</span>
+    <span>Filter &amp; sort</span>
     <span class="filters-toggle__count" id="filters-active" hidden></span>
     <span class="filters-toggle__icon" aria-hidden="true"></span>
   </button>
   <form class="filters" id="filters" onsubmit="return false">
-    <label class="filters__field filters__field--search">
-      <span>Search</span>
-      <input type="search" id="q" placeholder="Artist, title, catalog…" autocomplete="off">
+    <fieldset class="tabs">
+      <legend class="sr-only">Decade</legend>
+      <label><input type="radio" name="decade" value="" checked><span>All records</span></label>
+      <label><input type="radio" name="decade" value="1950"><span>1950s</span></label>
+      <label><input type="radio" name="decade" value="1960"><span>1960s</span></label>
+      <label><input type="radio" name="decade" value="1970"><span>1970s &amp; later</span></label>
+    </fieldset>
+    <label class="filters__field">
+      <span class="sr-only">Label</span>
+      <select id="label"><option value="">Label</option></select>
     </label>
     <label class="filters__field">
-      <span>Label</span>
-      <select id="label"><option value="">All labels</option></select>
+      <span class="sr-only">Vinyl condition</span>
+      <select id="condition">
+        <option value="">Condition</option>
+        <option value="NM">Vinyl NM or better</option>
+        <option value="EX">Vinyl EX or better</option>
+        <option value="VG+">Vinyl VG+ or better</option>
+        <option value="VG">Vinyl VG or better</option>
+      </select>
     </label>
-    <label class="filters__field">
-      <span>Sort</span>
+    <label class="filters__check">
+      <input type="checkbox" id="hide-sold"> <span>Hide sold</span>
+    </label>
+    <label class="filters__field filters__field--sort">
+      <span>Sort:</span>
       <select id="sort">
         <option value="">Shop order</option>
         <option value="price-asc">Price: low to high</option>
@@ -34,9 +56,6 @@ layout: default
         <option value="year-desc">Year: newest first</option>
         <option value="title-asc">Title: A–Z</option>
       </select>
-    </label>
-    <label class="filters__check">
-      <input type="checkbox" id="hide-sold"> <span>Hide sold</span>
     </label>
   </form>
 
@@ -57,6 +76,7 @@ layout: default
           data-label="{{ label | escape }}"
           data-price="{{ r.price }}"
           data-year="{{ r.year }}"
+          data-vinyl="{{ r.condition_vinyl }}"
           data-title="{{ r.title | escape }}"
           data-search="{{ r.title | append: ' ' | append: label | append: ' ' | append: r.catalog | append: ' ' | append: r.year | downcase | escape }}">
         <a class="sleeve__link" href="#{{ slug }}">
@@ -64,17 +84,16 @@ layout: default
             <span class="sleeve__disc" aria-hidden="true"></span>
             <img src="{{ r.front_image | relative_url }}" alt="{{ r.title | escape }} cover" loading="lazy"
                  onerror="this.onerror=null;this.src='{{ '/assets/img/no-cover.svg' | relative_url }}'">
-            {% if r.sold %}<span class="tag tag--sold">Sold</span>{% else %}<span class="tag">{{ r.price }},-</span>{% endif %}
+            {% if r.sold %}<span class="tag tag--sold">Sold</span>{% else %}<span class="tag{% if r.price > 9999 %} tag--long{% endif %}">{{ r.price }},-</span>{% endif %}
           </div>
-          <div class="sleeve__meta">
-            <p class="sticker__no"><span class="sticker__no-label">No.</span> <span class="sticker__cat">{{ r.catalog | split: ', ' | first }}</span> <span class="sticker__year">{{ r.year }}</span></p>
-            {% if artist %}<p class="sleeve__artist">{{ artist }}</p>{% endif %}
-            <h3 class="sleeve__title">{{ album }}</h3>
-            <p class="sticker__fine">
-              <span class="sticker__label">{{ label }}</span>
-              <span class="grade" title="Vinyl condition"><b>Vinyl</b> {{ r.condition_vinyl }}</span>
-              <span class="grade" title="Cover condition"><b>Cover</b> {{ r.condition_cover }}</span>
-            </p>
+          <div class="slip">
+            <p class="slip__band"><span class="slip__cat">{{ r.catalog | split: ', ' | first }}</span> <span>{{ r.year }}</span></p>
+            <div class="slip__body">
+              <h3 class="sleeve__title">{{ album }}</h3>
+              {% if artist %}<p class="sleeve__artist">{{ artist }}</p>{% endif %}
+              <p class="slip__label"><b>Label</b> {{ label }}</p>
+              <p class="slip__grades"><span><b>Vinyl</b> {{ r.condition_vinyl }}</span> <span><b>Cover</b> {{ r.condition_cover }}</span></p>
+            </div>
           </div>
         </a>
       </li>
@@ -93,8 +112,9 @@ layout: default
     <div class="detail__info">
       <p class="detail__label" id="detail-label"></p>
       <h2 class="detail__title" id="detail-title"></h2>
+      <p class="detail__artist" id="detail-artist"></p>
       <p class="detail__price" id="detail-pricebox"><span id="detail-price"></span> <small>{{ site.currency }}</small></p>
-      <p class="detail__sold" id="detail-sold" hidden>Sold</p>
+      <p class="detail__price detail__sold" id="detail-sold" hidden>Sold</p>
       <dl class="detail__specs">
         <dt>Label</dt><dd id="detail-labelname"></dd>
         <dt>Catalog</dt><dd id="detail-catalog"></dd>

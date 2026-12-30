@@ -1,13 +1,10 @@
-title: Midnight Sun Records
-# Wordmark in the header: big condensed words + script word
+title: Andresen Records
+# Wordmark in the header: heavy words / light spaced word
 logo:
-  main: Midnight Sun
+  main: Andresen
   script: Records
-# Small line under the name
+# Small line next to the "In the Bins" heading
 strapline: Collectible Jazz Pressings · Shipped from Tromsø
-# Width of the strapline text in em (Courier Prime Bold caps, no letter-spacing). Used by CSS to make the
-# line exactly as wide as MIDNIGHT SUN. Must be re-measured if the strapline text changes.
-strapline_em: 28.2443
 description: A small shop of vintage jazz vinyl. Original and early pressings, honestly graded.
 url: https://kjetand.github.io
 baseurl: ""

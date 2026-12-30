@@ -14,7 +14,9 @@
     bySlug.set(slug, c);
   });
   const $ = id => document.getElementById(id);
-  const q = $('q'), labelSel = $('label'), sortSel = $('sort'), hideSold = $('hide-sold');
+  const q = $('q'), labelSel = $('label'), sortSel = $('sort'), hideSold = $('hide-sold'), condition = $('condition');
+  const GRADES = ['G+', 'VG', 'VG(+)', 'VG+', 'VG++', 'EX', 'NM', 'M'];   // worst to best
+  const decades = Array.from(document.querySelectorAll('input[name="decade"]'));
 
   // ---- Label dropdown, built from the records ----
   const labels = [...new Set(cards.map(c => c.dataset.label))].sort((a, b) => a.localeCompare(b));
@@ -24,6 +26,12 @@
   function apply() {
     const term = q.value.trim().toLowerCase();
     const label = labelSel.value;
+    const decade = +decades.find(d => d.checked)?.value || 0;
+    // the last tab is open-ended ("1970s & later")
+    const inDecade = c => {
+      const y = +c.dataset.year || 0;
+      return !decade || (y >= decade && (decade === 1970 || y < decade + 10));
+    };
     const [key, dir] = (sortSel.value || 'index-asc').split('-');
     const sign = dir === 'desc' ? -1 : 1;
     const val = c => key === 'index' ? +c.dataset.index
@@ -37,7 +45,8 @@
 
     let shown = 0;
     sorted.forEach(c => {
-      const ok = (!term || c.dataset.search.includes(term)) && (!label || c.dataset.label === label)
+      const ok = (!term || c.dataset.search.includes(term)) && (!label || c.dataset.label === label) && inDecade(c)
+        && (!condition.value || GRADES.indexOf(c.dataset.vinyl) >= GRADES.indexOf(condition.value))
         && !(hideSold.checked && c.dataset.sold === 'true');
       c.hidden = !ok;
       if (ok) shown++;
@@ -45,8 +54,8 @@
     });
     $('count').textContent = shown;
 
-    // badge on the mobile "Search & filter" button: how many filters are in use
-    const active = [term, label, sortSel.value, hideSold.checked].filter(Boolean).length;
+    // badge on the mobile "Filter & sort" button: how many filters are in use
+    const active = [label, condition.value, decade, sortSel.value, hideSold.checked].filter(Boolean).length;
     $('filters-active').hidden = !active;
     $('filters-active').textContent = active;
     $('empty').hidden = shown > 0;
@@ -54,7 +63,9 @@
   q.addEventListener('input', apply);
   labelSel.addEventListener('change', apply);
   sortSel.addEventListener('change', apply);
+  condition.addEventListener('change', apply);
   hideSold.addEventListener('change', apply);
+  decades.forEach(d => d.addEventListener('change', apply));
 
   // Mobile: filters start collapsed behind a toggle (always visible on desktop via CSS)
   const toggle = $('filters-toggle'), form = $('filters');
@@ -83,7 +94,8 @@
     const images = [r.front_image, ...folderPhotos].filter(Boolean);
 
     $('detail-label').textContent = `${card.dataset.label} · ${r.catalog}`;
-    $('detail-title').textContent = r.title;
+    $('detail-title').textContent = card.querySelector('.sleeve__title').textContent;
+    $('detail-artist').textContent = card.querySelector('.sleeve__artist')?.textContent || '';
     $('detail-price').textContent = `${r.price},-`;
     $('detail-labelname').textContent = card.dataset.label;
     $('detail-catalog').textContent = r.catalog;

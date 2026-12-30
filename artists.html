@@ -1,0 +1,21 @@
+---
+layout: default
+title: Artists
+description: Jazz musicians and their records on interactive timelines.
+permalink: /artists/
+---
+<div class="bins__head">
+  <h1 class="bins__title">Artists</h1>
+  <div class="bins__intro">
+    <p>Careers on record, year by year</p>
+    <p class="bins__count">2 timelines</p>
+  </div>
+</div>
+<a class="tl-banner" href="{{ '/artists/eric-dolphy/' | relative_url }}">
+  <div><h2>Eric Dolphy</h2><p>A career timeline, 1958–1964</p></div>
+  {% include dolphy-portrait.svg %}
+</a>
+<a class="tl-banner" href="{{ '/artists/john-coltrane/' | relative_url }}">
+  <div><h2>John Coltrane</h2><p>A career timeline, 1955–1967</p></div>
+  {% include coltrane-portrait.svg %}
+</a>

@@ -1,0 +1,69 @@
+---
+layout: default
+---
+{%- comment -%} Interactive timeline. Content comes from _data/timelines/<page.data_file>.yml, positions from assets/js/timeline.js. {%- endcomment -%}
+{%- assign tl = site.data.timelines[page.data_file] -%}
+{% include timeline-art.svg %}
+{% include {{ page.covers }} %}
+<article class="tl {{ page.palette }}" id="tl" data-from="{{ tl.range[0] }}" data-to="{{ tl.range[1] }}"{% if tl.phone %} data-phone="{{ tl.phone | join: ',' }}"{% endif %}>
+  <header class="tl__head">
+    {% assign words = page.title | split: ' ' %}
+    {% assign long = false %}{% for w in words %}{% if w.size > 6 %}{% assign long = true %}{% endif %}{% endfor %}
+    <h1 class="tl__title{% if long %} tl__title--long{% endif %}">{% for w in words %}<span>{{ w }}</span> {% endfor %}</h1>
+    <p class="tl__sub">{{ page.subtitle }}</p>
+    {% include {{ page.portrait }} %}
+    <div class="tl__tools">
+      <label><span class="sr-only">Jump to</span>
+        <select id="tl-jump"><option value="{{ tl.range[0] }},{{ tl.range[1] }}">Overview</option>
+          {% for e in tl.eras %}<option value="{{ e.from }},{{ e.to }}">{{ e.name }}</option>{% endfor %}
+          <option value="" hidden>Custom view</option></select></label>
+      <button type="button" id="tl-out" aria-label="Zoom out">&minus;</button>
+      <button type="button" id="tl-in" aria-label="Zoom in">+</button>
+    </div>
+  </header>
+
+  <div class="tl__chart" id="tl-chart">
+    <div class="tl__stage" id="tl-stage">
+      {% for e in tl.eras %}<div class="tl__era tl--{{ e.color }}" data-from="{{ e.from }}" data-to="{{ e.to }}"><b>{{ e.name }}</b></div>{% endfor %}
+      <div id="tl-ticks" aria-hidden="true"></div>
+    </div>
+    {% assign rows = "records,live,guest,milestones" | split: "," %}
+    {% for key in rows %}
+    <section class="tl__row tl__row--{{ key }}">
+      <h2>{% case key %}{% when "records" %}Records{% when "live" %}Live{% when "guest" %}With others{% else %}Milestones{% endcase %}</h2>
+      <ul data-row="{{ key }}">
+        {% for i in tl[key] %}
+        <li data-date="{{ i.date }}"{% if i.to %} data-to="{{ i.to }}"{% endif %}>
+          <button type="button" class="tl__item">
+            {% if key == "records" %}<svg class="tl__cover" aria-hidden="true"><use href="#art-{{ i.art }}"/></svg>{% endif %}
+            <b>{{ i.title }}</b> {% if key == "guest" %}<span>{{ i.by }}</span>{% else %}<span>{% if i.when %}{{ i.when }}{% else %}{{ i.date | slice: 0, 4 }}{% endif %}</span>{% endif %}
+          </button>
+          <div class="tl__info" hidden>
+            <svg aria-hidden="true"><use href="#art-{% case key %}{% when "records" %}{{ i.art }}{% when "live" %}live{% when "guest" %}guest{% else %}milestone{% endcase %}"/></svg>
+            <div>
+              <h3>{{ i.title }}</h3>
+              <p class="tl__meta">{% if i.by %}{{ i.by }} · {% endif %}{% if key == "records" or key == "guest" %}Recorded {% endif %}<time data-label="{{ i.sessions | default: i.when }}">{{ i.date }}</time>{% if i.issue %} · {{ i.issue }}{% endif %}</p>
+              {% if i.text %}<p>{{ i.text }}</p>{% endif %}
+              {% if i.shop %}{% capture folder %}/img/{{ i.shop }}/{% endcapture %}{% for r in site.data.records %}{% if r.front_image contains folder %}{% unless r.sold %}{% capture slug %}{{ r.title | append: ' ' | append: r.catalog | slugify }}{% endcapture %}<p><a class="tl__shop" href="{{ '/' | relative_url }}#{{ slug }}">For sale here: {{ r.label | split: ', ' | first }} {{ r.catalog | split: ', ' | first }}, {{ r.price }},-</a></p>{% endunless %}{% endif %}{% endfor %}{% endif %}
+            </div>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </div>
+
+  <div class="tl__pop" id="tl-pop" role="dialog" aria-labelledby="tl-pop-title" tabindex="-1" hidden>
+    <button type="button" class="tl__close" id="tl-close" aria-label="Close">&times;</button>
+    <div class="tl__pop-body" id="tl-pop-body"></div>
+  </div>
+
+  <div class="tl__map" id="tl-map" aria-hidden="true">
+    <div class="tl__track">{% for e in tl.eras %}<i class="tl--{{ e.color }}" data-from="{{ e.from }}" data-to="{{ e.to }}"></i>{% endfor %}
+      <div class="tl__window" id="tl-window"><s data-edge="from"></s><s data-edge="to"></s></div></div>
+    <div class="tl__years" id="tl-years"></div>
+  </div>
+  <p class="tl__source">{{ page.sources }}</p>
+</article>
+<script src="{{ '/assets/js/timeline.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

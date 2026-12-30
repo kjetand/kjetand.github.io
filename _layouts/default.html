@@ -4,24 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
-  <meta name="description" content="{{ site.description }}">
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alike&family=Anton&family=Archivo:wdth,wght@62..125,900&family=Barlow+Condensed:wght@500;600&family=Bebas+Neue&family=Besley:wght@700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alike&family=Anton&family=Archivo:wdth,wght@62..125,900&family=Barlow+Condensed:wght@500;600&family=Bebas+Neue&family=Besley:wght@700&family=Courier+Prime:wght@400;700&family=Jost:wght@400;600&family=Sorts+Mill+Goudy&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
 </head>
 <body>
   <header class="topbar">
-    <h1 class="logo">
+    {%- comment -%} The shop name is the main heading on the front page only {%- endcomment %}
+    {% if page.url == "/" %}{% assign tag = "h1" %}{% else %}{% assign tag = "p" %}{% endif -%}
+    <{{ tag }} class="logo">
       <a href="{{ '/' | relative_url }}">
         <span class="logo__main">{{ site.logo.main }}</span>
         <span class="logo__slash" aria-hidden="true">/</span>
         <span class="logo__sub">{{ site.logo.script }}</span>
       </a>
-    </h1>
+    </{{ tag }}>
     <nav class="topbar__nav">
-      <a class="is-current" href="#bins">For sale</a>
+      {%- assign in_artists = false %}{% if page.url contains "/artists/" %}{% assign in_artists = true %}{% endif %}
+      <a{% unless in_artists %} class="is-current"{% endunless %} href="{{ '/' | relative_url }}#bins">For sale</a>
+      <a{% if in_artists %} class="is-current"{% endif %} href="{{ '/artists/' | relative_url }}">Artists</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>

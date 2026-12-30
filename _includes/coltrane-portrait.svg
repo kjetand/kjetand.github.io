@@ -1,0 +1,52 @@
+<svg class="tl__art tl-coltrane" viewBox="0 0 800 340" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="Cut-paper portrait of John Coltrane playing the tenor saxophone, eyes closed">
+  <!-- A flat, hand-drawn figure; the covers in coltrane-covers.svg reuse its parts. Its colours are set in style.css. -->
+  <defs>
+    <g id="trane-body">
+      <path class="d-suit" d="M1085 655C1230 662 1370 640 1470 682C1560 722 1611 800 1611 880V1262H690L800 1050Z"/>
+      <path class="d-shirt" d="M1010 770L850 930L775 1090L705 1262H850L935 1010Z"/>
+      <path class="d-ink" d="M856 958L902 1012L868 1070L846 1262H748L826 1064Z"/>
+    </g>
+    <g id="trane-head">
+      <path class="d-sk1" d="M740 870L930 630H1100L1122 700L915 1010L780 1100L712 1170Z"/>
+      <path class="d-ink" d="M558 340C562 268 606 196 680 138C740 92 830 58 910 64C1080 74 1196 205 1184 385C1176 500 1138 585 1102 650L930 645L820 440L640 330Z"/>
+      <path class="d-sk3" d="M562 324C596 290 640 270 690 262C720 276 744 310 776 326C804 346 812 390 826 420C838 448 850 464 866 466C882 466 896 454 912 448L950 490H972V650C964 756 906 856 812 910C776 930 742 926 722 900C704 876 694 856 694 838L708 812L640 786C620 778 616 762 628 748L594 738C570 726 566 702 578 676L602 606C580 592 556 566 549 526C540 466 546 390 562 324Z"/>
+      <path class="d-sk2" d="M776 326C804 346 812 390 826 420C838 448 850 464 866 466C882 466 896 454 912 448L950 490H972V650C964 756 906 856 812 910C794 920 776 924 760 922C832 850 850 750 826 630C806 540 800 420 776 326Z"/>
+      <path class="d-sk2" d="M572 524C610 500 684 498 726 511C706 543 676 570 638 580C624 590 612 598 603 605C586 592 574 562 572 524Z"/>
+      <path class="d-line" d="M632 580C670 574 704 546 728 512" stroke-width="13"/>
+      <path class="d-ink" d="M574 488C602 464 650 456 692 464C726 470 752 484 768 500C732 490 692 484 654 484C622 484 594 492 574 488Z"/>
+      <path class="d-line" d="M664 650C684 670 682 700 658 710" stroke-width="9"/>
+      <path class="d-sk2" d="M676 690C716 700 760 734 772 790C762 760 728 722 676 690Z"/>
+      <path class="d-ink" d="M596 724C610 706 636 704 650 714C636 728 612 736 596 724Z"/>
+      <path class="d-ink" d="M642 758C672 746 716 750 744 770C712 765 676 767 644 773Z"/>
+      <path class="d-sk1" d="M632 778C668 767 712 770 748 790C760 820 742 852 702 858C692 846 692 834 708 812Z"/>
+      <path class="d-sk3" d="M955 482C950 402 1060 382 1066 482C1070 552 1020 602 965 584Z"/>
+      <path class="d-line" d="M992 472C1000 432 1040 442 1034 492C1030 522 1010 537 995 547" stroke-width="16"/>
+    </g>
+    <g id="trane-lips">
+      <path class="d-sk3" d="M640 786L716 796L700 842L690 838Z"/>
+      <path class="d-sk1" d="M636 783C664 790 694 792 722 788C722 812 706 832 684 832C660 828 642 808 636 783Z"/>
+      <path class="d-line" d="M636 783C666 790 700 790 740 782" stroke-width="8"/>
+    </g>
+    <g id="trane-horn">
+      <path class="d-horn" d="M500 868C410 856 300 836 236 884C186 924 174 980 168 1050" stroke-width="58"/>
+      <path class="d-brass" d="M132 1000H206L236 1262H96Z"/>
+      <path class="d-ink" d="M736 788L640 784L492 822L474 906L540 906L716 836ZM126 1014H210V1042H122ZM330 830L336 886L318 888L312 832Z"/>
+      <g class="d-ink"><circle cx="166" cy="1100" r="19"/><circle cx="168" cy="1158" r="21"/><circle cx="170" cy="1220" r="23"/></g>
+      <path class="d-suit" d="M720 1262L640 1130L430 1096L400 1210L470 1262Z"/>
+      <path class="d-shirt" d="M440 1092L392 1086L364 1204L408 1216Z"/>
+      <path class="d-sk3" d="M396 1088C340 1060 270 1058 214 1084L206 1112L262 1112L212 1130L208 1156L268 1150L216 1174L216 1200L280 1190L238 1214L250 1232C300 1230 340 1218 368 1202Z"/>
+    </g>
+  </defs>
+  <!-- background: giant steps, and a sun behind him -->
+  <circle cx="600" cy="176" r="158" style="fill:var(--tl-e)"/>
+  <g>
+    <path style="fill:var(--tl-a)" d="M86 306l50 -7V341h-50Z"/>
+    <path style="fill:var(--tl-b)" d="M136 268l50 -7V341h-50Z"/>
+    <path style="fill:var(--tl-c)" d="M186 230l50 -7V341h-50Z"/>
+    <path style="fill:var(--tl-e)" d="M236 192l50 -7V341h-50Z"/>
+    <path style="fill:var(--tl-d)" d="M286 154l50 -7V341h-50Z"/>
+    <path style="fill:var(--tl-b)" d="M336 116l50 -7V341h-50Z"/>
+    <path style="fill:var(--tl-c)" d="M386 78l50 -7V341h-50Z"/>
+  </g>
+  <g transform="translate(366 0) scale(.27)"><use href="#trane-body"/><use href="#trane-head"/><use href="#trane-horn"/></g>
+</svg>

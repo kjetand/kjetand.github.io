@@ -8,6 +8,16 @@ A vintage jazz record shop, built with Jekyll and hosted on GitHub Pages.
 - **Shop name and contact info:** edit `_config.yml`.
 - **Look:** `assets/css/style.css`. The colours and fonts are set at the top, in `:root`.
 
+## Artists and timelines
+
+`artists.html` is the `/artists/` page, with one banner per musician. Each timeline is made of:
+
+- `artists/eric-dolphy.html`: the page itself (title, description, which files to use)
+- `_data/timelines/eric-dolphy.yml`: all dates and texts. `shop:` links an item to a record in the shop.
+- `_includes/dolphy-portrait.svg` and `_includes/dolphy-covers.svg`: the drawings
+
+To add a musician, copy these four files, change the names in the page file, and add a banner (and the new count) in `artists.html`. `palette:` in the page file picks a set of colours from "timeline palette" in `assets/css/style.css`.
+
 ## Preview locally
 
     jekyll serve      # then open http://localhost:4000

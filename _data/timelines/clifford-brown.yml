@@ -11,18 +11,15 @@ eras:
 
 records:
   - { art: x-memorial, title: "Memorial Album", date: 1953-06-09, sessions: "9 June and 28 August 1953", issue: "Blue Note BLP 1526, 1956", shop: 24381488, discogs: release/24381488, text: "His first two Blue Note sessions, put together as a twelve-inch LP in the year he died." }
+  - { art: v-stockholm, title: "With the Swedish All Stars", date: 1953-09-15, issue: "Prestige PRLP 167, 1954", discogs: release/10343700, text: "On tour with Lionel Hampton, the two trumpeters slip out to record, although Hampton had forbidden it. Quincy Jones wrote the arrangements." }
   - { art: x-brownroach, title: "Clifford Brown & Max Roach", date: 1954-08-02, sessions: "August 1954 and February 1955", issue: "EmArcy MG 36036, 1955", shop: 19125328, discogs: release/19125328, text: "Daahoud, Joy Spring, Jordu and Parisian Thoroughfare on one record." }
   - { art: x-inc, title: "Brown and Roach Incorporated", date: 1954-08-03, sessions: "2 to 6 August 1954", issue: "EmArcy MG 36008, 1955", shop: 2370629, discogs: release/2370629, text: "The new quintet in Los Angeles, with Harold Land on tenor and Richie Powell on piano." }
   - { art: x-bestcoast, title: "Best Coast Jazz", date: 1954-08-11, issue: "EmArcy MG 36039, 1956", discogs: master/410997, text: "A long studio jam with Herb Geller, Joe Maini and Walter Benton." }
+  - { art: v-gnp, title: "In Concert", date: 1954-08-30, sessions: "April and August 1954", issue: "Gene Norman Presents Vol. 5, 1955", discogs: master/574784, text: "The quintet's first big concerts in California." }
   - { art: x-strings, title: "Clifford Brown with Strings", date: 1955-01-18, sessions: "18 to 20 January 1955", issue: "EmArcy MG 36005, 1955", discogs: master/269219, text: "Ballads with strings arranged by Neal Hefti, a record nearly every trumpeter has studied." }
   - { art: x-study, title: "Study in Brown", date: 1955-02-23, sessions: "23 to 25 February 1955", issue: "EmArcy MG 36037, 1955", shop: 1146247, discogs: release/1146247, text: "Cherokee, Sandu and Jacqui by the quintet at full strength." }
+  - { art: v-beehive, title: "Live at the Bee Hive", date: 1955-11-07, issue: "Columbia JG 35965, 1979", discogs: master/509186, text: "A long jam session in Chicago with Sonny Rollins, who joined the band soon after." }
   - { art: g-basin, title: "At Basin Street", date: 1956-01-04, sessions: "4 January, 16 and 17 February 1956", issue: "EmArcy MG-36070, 1956", shop: 6487881, discogs: release/6487881, text: "His first studio album with the quintet." }
-
-live:
-  - { art: l-brown-stock, title: "Stockholm", date: 1953-09-15, text: "On tour with Lionel Hampton he slips out to record with Art Farmer and Swedish musicians, although Hampton had forbidden it." }
-  - { art: l-brown-cal, title: "California", date: 1954-08-30, text: "The Brown and Roach quintet plays its first big concerts on the West Coast." }
-  - { art: l-brown-newport, title: "Newport", date: 1955-07-16, text: "The quintet plays the second Newport festival." }
-  - { art: l-brown-beehive, title: "Bee Hive", date: 1955-11-07, text: "A long jam session with Sonny Rollins, who was living in Chicago and joined the band soon after." }
 
 guest:
   - { art: b-birdland, title: "A Night at Birdland, Vol. 1", by: "Art Blakey", date: 1954-02-21, issue: "Blue Note BLP 5037, 1954", shop: 4293538, discogs: release/4293538, text: "Clifford Brown, Lou Donaldson, Horace Silver and Curly Russell, introduced by Pee Wee Marquette." }

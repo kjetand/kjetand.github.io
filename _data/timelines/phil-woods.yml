@@ -20,13 +20,9 @@ records:
   - { art: w-rights, title: "Rights of Swing", date: 1961-01-26, sessions: "26 January and 10 February 1961", issue: "Candid CJM 8016, 1961", discogs: master/327938, text: "One suite in five parts for eight players." }
   - { art: w-greek, title: "Greek Cooking", date: 1967-01-31, sessions: "31 January and 1 February 1967", issue: "Impulse! A-9143, 1967", discogs: master/414464, text: "With bouzouki and oud, made shortly before he moved to France." }
   - { art: w-alive, title: "Alive and Well in Paris", date: 1968-11-14, issue: "Pathé, 1968", discogs: "search/?q=Phil+Woods+Alive+and+Well+in+Paris&type=master", text: "The first record by the European Rhythm Machine, with George Gruntz, Henri Texier and Daniel Humair." }
+  - { art: v-woodsmontreux, title: "At the Montreux Jazz Festival", date: 1969-06-19, issue: "MGM SE-4695, 1970", discogs: "search/?q=Phil+Woods+At+the+Montreux+Jazz+Festival&type=master", text: "The European Rhythm Machine by the lake." }
   - { art: w-bois, title: "Musique du Bois", date: 1974-01-14, issue: "Muse MR 5037, 1974", discogs: master/390077, text: "Back in America, with Jaki Byard, Richard Davis and Alan Dawson." }
   - { art: w-showboat, title: "Live from the Showboat", date: 1976-11, issue: "RCA BGL2-2202, 1977", discogs: master/712835, text: "A double album from a club outside Washington. It won a Grammy." }
-
-live:
-  - { art: l-woods-dizzy, title: "Middle East", date: 1956-03-27, text: "The State Department sends Dizzy Gillespie's big band to Iran, Pakistan, Turkey and Greece. Woods is on lead alto." }
-  - { art: l-woods-montreux, title: "Montreux", date: 1969-06-19, text: "The European Rhythm Machine at the lake, issued on MGM." }
-  - { art: l-woods-showboat, title: "The Showboat", date: 1976-11, text: "The club that gave his Grammy-winning double album its name." }
 
 guest:
   - { art: gw-carriage, title: "Jazz for the Carriage Trade", by: "George Wallington", date: 1956-01-20, issue: "Prestige PRLP 7032, 1956", shop: 2186328, discogs: release/2186328, text: "With Donald Byrd and Phil Woods." }

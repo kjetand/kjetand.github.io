@@ -26,11 +26,6 @@ records:
   - { art: o-caddy, title: "A Caddy for Daddy", date: 1965-12-18, issue: "Blue Note BLP 4230, 1967", discogs: master/239711, text: "With Lee Morgan, Curtis Fuller and McCoy Tyner." }
   - { art: o-flip, title: "The Flip", date: 1969-07-12, issue: "Blue Note BST 84329, 1970", discogs: master/62825, text: "Recorded in Paris with Dizzy Reece and Slide Hampton." }
 
-live:
-  - { art: l-m-blackhawk, title: "Blackhawk", date: 1961-04-21, when: "21 and 22 April 1961", text: "Two nights in San Francisco with Hank Mobley, released on two albums." }
-  - { art: l-m-carnegie61, title: "Carnegie Hall", date: 1961-05-19, text: "With the quintet and an orchestra led by Gil Evans, to raise money for charity." }
-  - { art: l-mobley-chat, title: "Le Chat Qui Pêche", date: 1969-07, when: "summer 1969", text: "He works in Paris for a long stretch and records The Flip there." }
-
 guest:
   - { art: s-vol4, title: "Horace Silver Quintet, Vol. 4", by: "Horace Silver", date: 1955-02-06, issue: "Blue Note BLP 5062, 1955", shop: 8632474, discogs: release/8632474, text: "Ten-inch LP with The Preacher. Alfred Lion first thought that tune too old-fashioned to put out." }
   - { art: b-bohemia, title: "At the Cafe Bohemia, Vol. 1", by: "Art Blakey", date: 1955-11-23, issue: "Blue Note BLP 1507, 1956", discogs: "search/?q=Art+Blakey+At+the+Cafe+Bohemia%2C+Vol.+1&type=master", text: "The first Jazz Messengers, with Kenny Dorham, Hank Mobley and Horace Silver." }
@@ -40,6 +35,8 @@ guest:
   - { art: cf-opener, title: "The Opener", by: "Curtis Fuller", date: 1957-06-16, issue: "Blue Note BLP 1567, 1957", discogs: master/208495, text: "With Hank Mobley and Bobby Timmons." }
   - { art: f-goin, title: "Goin' Up", by: "Freddie Hubbard", date: 1960-11-06, issue: "Blue Note BLP 4056, 1961", shop: 3395209, discogs: release/3395209, text: "With Hank Mobley and McCoy Tyner." }
   - { art: g-prince, title: "Someday My Prince Will Come", by: "Miles Davis", date: 1961-03-07, when: "7, 20 and 21 March 1961", issue: "Columbia, 1961", discogs: master/122262, text: "With Hank Mobley on tenor. Coltrane comes back as a guest on two tracks." }
+  - { art: v-friday, title: "Friday Night at the Blackhawk", by: "Miles Davis", date: 1961-04-21, sessions: "21 and 22 April 1961", issue: "Columbia CL 1669, 1961", discogs: master/271431, text: "In Person in San Francisco, with Hank Mobley on tenor. Saturday Night came out at the same time." }
+  - { art: v-carnegie61, title: "At Carnegie Hall", by: "Miles Davis", date: 1961-05-19, issue: "Columbia CL 1812, 1962", discogs: master/65076, text: "The quintet, and an orchestra led by Gil Evans. The concert raised money for a medical charity." }
 
 milestones:
   - { title: "Born in Eastman", date: 1951-01, when: "7 July 1930", text: "In Georgia. He grew up in Elizabeth, New Jersey." }

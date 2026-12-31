@@ -18,20 +18,18 @@ records:
   - { art: g-hardbop, title: "Hard Bop", date: 1956-12-12, sessions: "12 and 13 December 1956", issue: "Columbia CL 1040, 1957", discogs: master/264956, text: "With Jackie McLean and Bill Hardman." }
   - { art: g-withmonk, title: "Jazz Messengers with Monk", date: 1957-05-14, issue: "Atlantic 1278, 1958", discogs: master/687395, text: "Thelonious Monk sits in with the Messengers and brings his own tunes." }
   - { art: b-moanin, title: "Moanin'", date: 1958-10-30, issue: "Blue Note BLP 4003, 1959", shop: 757945, discogs: release/757945, text: "Bobby Timmons wrote the title tune, Benny Golson most of the rest, and Lee Morgan was twenty." }
+  - { art: v-stgermain, title: "Au Club Saint-Germain, Vol. 1", date: 1958-12-21, issue: "RCA 430.043, 1959", discogs: master/510266, text: "Moanin' was a craze in Paris. RCA recorded three LPs in the cellar, with Lee Morgan and Benny Golson." }
   - { art: b-bigbeat, title: "The Big Beat", date: 1960-03-06, issue: "Blue Note BLP 4029, 1960", discogs: master/62448, text: "The first Blue Note album with Wayne Shorter in the band. Dat Dere is on it." }
   - { art: b-tunisia, title: "A Night in Tunisia", date: 1960-08-07, sessions: "7 and 14 August 1960", issue: "Blue Note BLP 4049, 1961", discogs: master/176732, text: "The title track runs for eleven minutes and is mostly drums." }
   - { art: b-corner, title: "Meet You at the Jazz Corner of the World, Vol. 1", date: 1960-09-14, issue: "Blue Note BLP 4054, 1961", discogs: master/392817, text: "Birdland again, now with Wayne Shorter as musical director." }
+  - { art: v-firstflight, title: "First Flight to Tokyo", date: 1961-01-14, issue: "Blue Note, 2021", discogs: master/2386798, text: "From the first tour of Japan, where thousands met the band at the airport. The tapes came out sixty years later." }
   - { art: b-album, title: "Art Blakey!!!!! Jazz Messengers!!!!!", date: 1961-06-13, sessions: "13 and 14 June 1961", issue: "Impulse! A-7, 1961", discogs: master/176733, text: "The first sextet, with Curtis Fuller added." }
   - { art: b-mosaic, title: "Mosaic", date: 1961-10-02, issue: "Blue Note BLP 4090, 1962", discogs: master/62494, text: "Freddie Hubbard and Cedar Walton are new in the band." }
   - { art: b-buhaina, title: "Buhaina's Delight", date: 1961-11-28, sessions: "28 November and 18 December 1961", issue: "Blue Note BLP 4104, 1963", discogs: master/62701, text: "Buhaina was Blakey's Muslim name, and Bu his nickname." }
   - { art: b-caravan, title: "Caravan", date: 1962-10-23, sessions: "23 and 24 October 1962", issue: "Riverside RLP 438, 1963", discogs: master/62733, text: "The sextet's first album for Riverside." }
   - { art: b-free, title: "Free for All", date: 1964-02-10, issue: "Blue Note BLP 4170, 1965", discogs: master/209379, text: "The sextet at its loudest." }
   - { art: b-indes, title: "Indestructible", date: 1964-04-24, sessions: "24 April and 15 May 1964", issue: "Blue Note BLP 4193, 1966", discogs: master/62559, text: "Lee Morgan is back. It was the band's last Blue Note session with Wayne Shorter." }
-
-live:
-  - { art: l-blakey-paris58, title: "Club Saint-Germain", date: 1958-12-21, text: "Moanin' is a craze in Paris. RCA recorded three LPs in the cellar." }
-  - { art: l-blakey-tokyo, title: "Tokyo", date: 1961-01, text: "Thousands meet the band at the airport. He called it one of the high points of his life." }
-  - { art: l-blakey-keystone, title: "Keystone Korner", date: 1978-05, text: "A new set of young Messengers, recorded as In This Korner." }
+  - { art: v-korner, title: "In This Korner", date: 1978-05-08, issue: "Concord Jazz CJ-68, 1978", discogs: "search/?q=Art+Blakey+In+This+Korner&type=master", text: "A new set of young Messengers at Keystone Korner in San Francisco." }
 
 guest:
   - { art: m-dig, title: "Dig", by: "Miles Davis", date: 1951-10-05, issue: "Prestige PRLP 7012, 1956", discogs: release/2259957, text: "With Sonny Rollins and a nineteen-year-old Jackie McLean, on his first record date." }

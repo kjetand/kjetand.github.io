@@ -19,6 +19,8 @@ records:
   - { art: g-freejazz, title: "Free Jazz", date: 1960-12-21, issue: "Atlantic 1364, 1961", discogs: master/28578, text: "Two quartets, one in each stereo channel, improvise together for thirty-seven minutes. The first copies have a hole in the sleeve with a Jackson Pollock painting behind it." }
   - { art: g-ornette, title: "Ornette!", date: 1961-01-31, issue: "Atlantic 1378, 1962", discogs: master/183269, text: "With Scott LaFaro. The titles are initials of works by Freud." }
   - { art: z-tenor, title: "Ornette on Tenor", date: 1961-03-22, sessions: "22 and 27 March 1961", issue: "Atlantic 1394, 1962", discogs: master/61688, text: "The tenor was his first horn back in Texas." }
+  - { art: v-townhall62, title: "Town Hall, 1962", date: 1962-12-21, issue: "ESP-Disk 1006, 1965", discogs: master/61734, text: "He rented the hall himself, and then stopped playing in public for two years." }
+  - { art: v-croydon, title: "An Evening with Ornette Coleman", date: 1965-08-29, issue: "Polydor International 623 246/247, 1967", discogs: master/202938, text: "Fairfield Hall in Croydon, the first concert of his European tour. A wind quintet plays one of his pieces." }
   - { art: z-circle, title: "At the \"Golden Circle\" Stockholm, Vol. 1", date: 1965-12-03, sessions: "3 and 4 December 1965", issue: "Blue Note BLP 4224, 1966", discogs: "search/?q=Ornette+Coleman+At+the+%22Golden+Circle%22+Stockholm%2C+Vol.+1&type=master", text: "A trio in the snow, with David Izenzon and Charles Moffett." }
   - { art: z-foxhole, title: "The Empty Foxhole", date: 1966-09-09, issue: "Blue Note BST 84246, 1967", discogs: master/171309, text: "His son Denardo plays drums. He was ten." }
   - { art: z-newyork, title: "New York Is Now!", date: 1968-04-29, sessions: "29 April and 7 May 1968", issue: "Blue Note BST 84287, 1968", discogs: master/61681, text: "With Dewey Redman and Coltrane's old rhythm section, Jimmy Garrison and Elvin Jones." }
@@ -26,12 +28,6 @@ records:
   - { art: z-skies, title: "Skies of America", date: 1972-04-17, sessions: "17 to 20 April 1972", issue: "Columbia KC 31562, 1972", discogs: master/61701, text: "His symphony, with the London Symphony Orchestra." }
   - { art: z-dancing, title: "Dancing in Your Head", date: 1975-12-28, sessions: "January 1973 and December 1975", issue: "Horizon SP-722, 1977", discogs: master/46741, text: "The first record with the electric band, later called Prime Time." }
   - { art: z-grammar, title: "Sound Grammar", date: 2005-10-14, issue: "Sound Grammar, 2006", discogs: master/257256, text: "A live album with two basses. It won the Pulitzer Prize for Music." }
-
-live:
-  - { art: l-fivespot59, title: "Five Spot", date: 1959-11-17, text: "The quartet comes to New York and splits the town in two. The Jazztet shares the bill. Two weeks became more than two months." }
-  - { art: l-coleman-town, title: "Town Hall", date: 1962-12-21, text: "He rents the hall himself, and then stops playing in public for two years." }
-  - { art: l-coleman-croydon, title: "Croydon", date: 1965-08-29, text: "The first concert of his European tour. He plays trumpet and violin too." }
-  - { art: l-coleman-meltdown, title: "Meltdown", date: 2009-06, text: "He is director of the London festival." }
 
 guest:
   - { art: g-abstractions, title: "Jazz Abstractions", by: "John Lewis", date: 1960-12-19, when: "19 and 20 December 1960", issue: "Atlantic 1365, 1961", discogs: "search/?q=John+Lewis+Jazz+Abstractions&type=master", text: "Gunther Schuller's pieces for jazz players and strings, with Eric Dolphy and Bill Evans." }

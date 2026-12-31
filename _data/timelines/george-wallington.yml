@@ -19,10 +19,6 @@ records:
   - { art: gw-scene, title: "The New York Scene", date: 1957-03-01, issue: "New Jazz NJLP 8207, 1959", discogs: "search/?q=George+Wallington+The+New+York+Scene&type=master", text: "The quintet with Donald Byrd and Phil Woods again." }
   - { art: gw-presti, title: "The Prestidigitator", date: 1957-04, issue: "East-West 4004, 1958", discogs: "search/?q=George+Wallington+The+Prestidigitator&type=master", text: "One of his last records before he left music for the family business." }
 
-live:
-  - { art: l-walling-onyx, title: "Onyx Club", date: 1944-01, when: "early 1944", text: "In Dizzy Gillespie and Oscar Pettiford's quintet, often called the first bebop band on the Street." }
-  - { art: l-walling-europe, title: "With Lionel Hampton", date: 1953-09, text: "A short time in the band that also had Clifford Brown, Art Farmer and Gigi Gryce." }
-
 guest:
   - { art: g-mulligan, title: "Mulligan Plays Mulligan", by: "Gerry Mulligan", date: 1951-08-27, issue: "Prestige PRLP 7006, 1956", discogs: "search/?q=Gerry+Mulligan+Mulligan+Plays+Mulligan&type=master", text: "Wallington is at the piano in Mulligan's ten-piece New Stars." }
 

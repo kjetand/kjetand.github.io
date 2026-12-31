@@ -2,7 +2,7 @@
 # Sources: English Wikipedia (biography, discography and album pages), Discogs, MusicBrainz and the sleeves. Checked December 2026.
 # when / sessions: shown instead of the date when the exact day is not known.
 range: [1956, 1992]
-start: [1962, 1978]     # the years wide screens start with
+start: [1966, 1982]     # the years wide screens start with
 phone: [1969.25, 1970.85]  # the years phones start with
 eras:
   - { name: "Early Years", from: 1956, to: 1967, color: c }
@@ -12,11 +12,8 @@ eras:
 records:
   - { art: ea-coin, title: "Cointreau", date: 1969, issue: "Jazzaggression, 2018", shop: 12748950, discogs: release/12748950, text: "Recorded in 1969 but not released until 2018." }
   - { art: ea-gip, title: "Gip", date: 1970, issue: "Flower, 1971", shop: 9447646, discogs: release/9447646, text: "The quartet: Roy Hellvin, piano, Tore Nordlie, bass, and Svein Christiansen, drums." }
-
-live:
-  - { art: l-andresen-montreux, title: "Montreux", date: 1969-06, text: "At the festival with trombonist Frode Thingnæs, whose quintet he had been in since 1961." }
-  - { art: l-andresen-kongsberg, title: "Kongsberg", date: 1970-06, text: "The quartet is the festival's jam-session band." }
-  - { art: l-andresen-molde, title: "Molde", date: 1970-08, text: "House band at Norway's other big jazz festival too." }
+  - { art: ea-dt, title: "Live at Down Town", date: 1978-06-27, issue: "EMI, 1978", discogs: release/9848955, text: "Appaloosa Mainstream Ensemble at the Down Town Key Club in Oslo. Andresen plays alto and arranges, and wrote the tunes Appaloosa and Normoll." }
+  - { art: ea-sb, title: "Andresen Songbook", date: 1979-09-08, issue: "RCA Victor, 1979", discogs: release/8991727, text: "Appaloosa Mainstream Ensemble at Talent Studio in Oslo on 8 and 9 September, playing only Andresen's own tunes. Einar Iversen, piano, Bjørn Pedersen, bass, and Gunnar Moreite, drums." }
 
 guest: []
 
@@ -28,6 +25,6 @@ milestones:
   - { title: "Army band", date: 1961, when: "1961 to 1967", text: "Professional musician in the Norwegian army's staff band." }
   - { title: "Oslo Philharmonic", date: 1967, text: "Solo clarinettist in the orchestra for the rest of his life." }
   - { title: "EBU Big Band", date: 1973 }
-  - { title: "Appaloosa", date: 1977, when: "1977 to 1985", text: "Regular member of Appaloosa Mainstream Ensemble. Live at Downtown came out in 1978 and Andresen Songbook in 1979." }
+  - { title: "Appaloosa", date: 1977, when: "1977 to 1985", text: "Leads Appaloosa Mainstream Ensemble, which makes two records: Live at Down Town and Andresen Songbook." }
   - { title: "With Laila Dalseth", date: 1978, text: "Plays on one of the singer's records." }
   - { title: "Dies in Oslo", date: 1991-08-08, text: "Fifty years old." }

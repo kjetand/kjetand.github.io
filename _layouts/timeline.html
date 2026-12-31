@@ -36,11 +36,11 @@ layout: default
       {% for e in tl.eras %}<div class="tl__era tl--{{ e.color }}" data-from="{{ e.from }}" data-to="{{ e.to }}"><b>{{ e.name }}</b></div>{% endfor %}
       <div id="tl-ticks" aria-hidden="true"></div>
     </div>
-    {% assign rows = "records,live,guest,milestones" | split: "," %}
+    {% assign rows = "records,guest,milestones" | split: "," %}
     {% for key in rows %}
     {% if tl[key].size == 0 %}{% continue %}{% endif %}
     <section class="tl__row tl__row--{{ key }}">
-      <h2>{% case key %}{% when "records" %}Records{% when "live" %}Live{% when "guest" %}With others{% else %}Milestones{% endcase %}</h2>
+      <h2>{% case key %}{% when "records" %}Records{% when "guest" %}With others{% else %}Milestones{% endcase %}</h2>
       <ul data-row="{{ key }}">
         {% for i in tl[key] %}
         <li data-date="{{ i.date }}"{% if i.to %} data-to="{{ i.to }}"{% endif %}>
@@ -49,7 +49,7 @@ layout: default
             <b>{{ i.title }}</b> {% if key == "guest" %}<span>{{ i.by }}</span>{% else %}<span>{% if i.when %}{{ i.when }}{% else %}{{ i.date | slice: 0, 4 }}{% endif %}</span>{% endif %}
           </button>
           <div class="tl__info" hidden>
-            <svg aria-hidden="true"><use href="#art-{% if i.art %}{{ i.art }}{% else %}{% case key %}{% when "live" %}live{% when "guest" %}guest{% else %}milestone{% endcase %}{% endif %}"/></svg>
+            <svg aria-hidden="true"><use href="#art-{% if i.art %}{{ i.art }}{% else %}{% case key %}{% when "guest" %}guest{% else %}milestone{% endcase %}{% endif %}"/></svg>
             <div>
               <h3>{{ i.title }}</h3>
               <p class="tl__meta">{% if i.by %}{{ i.by }} · {% endif %}{% if key == "records" or key == "guest" %}Recorded {% endif %}<time data-label="{{ i.sessions | default: i.when }}">{{ i.date }}</time>{% if i.issue %} · {{ i.issue }}{% endif %}</p>

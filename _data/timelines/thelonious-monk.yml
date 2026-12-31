@@ -20,25 +20,22 @@ records:
   - { art: g-brilliant, title: "Brilliant Corners", date: 1956-10-09, sessions: "9 and 15 October, 7 December 1956", issue: "Riverside RLP 12-226, 1957", discogs: master/120705, text: "The title track was so hard that it had to be put together from several takes." }
   - { art: p-himself, title: "Thelonious Himself", date: 1957-04-12, sessions: "April 1957", issue: "Riverside RLP 12-235, 1957", discogs: master/233663, text: "Solo, except for Monk's Mood, where John Coltrane and Wilbur Ware join in." }
   - { art: g-monksmusic, title: "Monk's Music", date: 1957-06-25, issue: "Riverside, 1957", discogs: master/120732, text: "Coltrane next to Coleman Hawkins in Monk's septet." }
+  - { art: v-carnegie57, title: "At Carnegie Hall", date: 1957-11-29, issue: "Blue Note, 2005", discogs: master/71667, text: "Monk's quartet with John Coltrane, taped by Voice of America. The tape lay unnoticed in the Library of Congress until 2005." }
   - { art: p-action, title: "Thelonious in Action", date: 1958-08-07, issue: "Riverside RLP 12-262, 1958", discogs: master/178128, text: "At the Five Spot with Johnny Griffin." }
   - { art: g-misterioso, title: "Misterioso", date: 1958-08-07, issue: "Riverside RLP 12-279, 1958", discogs: master/214903, text: "Live at the Five Spot with Johnny Griffin on tenor. The painting on the sleeve is by Giorgio de Chirico." }
+  - { art: v-discovery, title: "Discovery! Live at the Five Spot", date: 1958-09-11, issue: "Blue Note, 1993", discogs: master/763903, text: "Coltrane back in Monk's quartet for one night, a year after their long summer there. Naima Coltrane made the tape." }
   - { art: p-townhall, title: "Orchestra at Town Hall", date: 1959-02-28, issue: "Riverside RLP 12-300, 1959", discogs: master/200738, text: "His music arranged for ten pieces by Hall Overton, with Phil Woods, Donald Byrd and Charlie Rouse." }
   - { art: g-fivebymonk, title: "5 by Monk by 5", date: 1959-06-01, issue: "Riverside, 1959", discogs: release/3077692, text: "With Thad Jones on cornet and Charlie Rouse on tenor. All five tunes are by Monk." }
   - { art: p-alone, title: "Alone in San Francisco", date: 1959-10-21, sessions: "21 and 22 October 1959", issue: "Riverside RLP 12-312, 1959", discogs: master/175046, text: "Solo piano in an empty hall." }
   - { art: p-dream, title: "Monk's Dream", date: 1962-10-31, sessions: "31 October to 6 November 1962", issue: "Columbia CL 1965, 1963", discogs: master/147910, text: "The first album for Columbia and his best seller." }
   - { art: p-criss, title: "Criss-Cross", date: 1962-11-06, sessions: "November 1962 to March 1963", issue: "Columbia CL 2038, 1963", discogs: master/120706, text: "The same quartet with Charlie Rouse, John Ore and Frankie Dunlop." }
+  - { art: v-monktokyo, title: "Monk in Tokyo", date: 1963-05-21, issue: "CBS/Sony, 1973", discogs: master/355922, text: "From his first tour of Japan." }
+  - { art: v-bigband, title: "Big Band and Quartet in Concert", date: 1963-12-30, issue: "Columbia CL 2164, 1964", discogs: master/274690, text: "At Philharmonic Hall in New York, arranged by Hall Overton. Thad Jones and Steve Lacy are in the band." }
   - { art: p-time, title: "It's Monk's Time", date: 1964-01-29, sessions: "January to March 1964", issue: "Columbia CL 2184, 1964", discogs: master/260384, text: "In the year he was on the cover of Time." }
   - { art: p-chaser, title: "Straight, No Chaser", date: 1966-11-14, sessions: "November 1966 to January 1967", issue: "Columbia CL 2651, 1967", discogs: master/120742, text: "With Larry Gales and Ben Riley." }
+  - { art: v-nonet, title: "The Nonet: Live!", date: 1967-11-03, issue: "France's Concert, 1988", discogs: master/489752, text: "Salle Pleyel in Paris. The quartet grows to nine players for a European tour." }
   - { art: p-under, title: "Underground", date: 1967-12-14, sessions: "December 1967 to December 1968", issue: "Columbia CS 9632, 1968", discogs: master/120750, text: "Monk as a French resistance fighter. The sleeve won a Grammy." }
   - { art: g-monksblues, title: "Monk's Blues", date: 1968-11-19, sessions: "19 and 20 November 1968", issue: "Columbia CS 9806, 1969", discogs: master/120731, text: "Nelson arranged and conducted a Los Angeles big band around Monk." }
-
-live:
-  - { art: l-monk-pleyel, title: "Salle Pleyel", date: 1954-06-01, text: "His first trip abroad. The audience did not quite know what to make of him." }
-  - { art: l-trane-0, title: "Five Spot with Monk", date: 1957-07, text: "Half a year in Thelonious Monk's quartet at the Five Spot in New York." }
-  - { art: l-trane-1, title: "Carnegie Hall", date: 1957-11-29, text: "Thelonious Monk's quartet, taped by Voice of America. The tape was found much later, and Blue Note released it in 2005." }
-  - { art: l-monk-tokyo, title: "Tokyo", date: 1963-05-21, text: "From his first tour of Japan." }
-  - { art: l-philharmonic63, title: "Philharmonic Hall", date: 1963-12-30, text: "Thelonious Monk's second big-band concert, issued by Columbia as Big Band and Quartet." }
-  - { art: l-monk-paris67, title: "Paris Nonet", date: 1967-11-03, text: "The quartet grows to nine players for a European tour." }
 
 guest:
   - { art: v-wizard, title: "Wizard of the Vibes", by: "Milt Jackson", date: 1948-07-02, when: "2 July 1948 and 7 April 1952", issue: "Blue Note BLP 5011, 1952", discogs: master/178126, text: "With Thelonious Monk on one session and the men who became the Modern Jazz Quartet on the other." }

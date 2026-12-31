@@ -15,6 +15,7 @@ eras:
 
 records:
   - { art: m-birth, title: "Birth of the Cool", date: 1949-01-21, sessions: "21 January and 22 April 1949, 9 March 1950", issue: "Capitol T-762, 1957", discogs: master/62308, text: "Three sessions with a nine-piece band, collected on one LP years later. Gerry Mulligan, Lee Konitz, John Lewis and Gil Evans were all part of it." }
+  - { art: v-paris49, title: "In Paris Festival International de Jazz", date: 1949-05-08, sessions: "8 to 15 May 1949", issue: "Columbia JC 34804, 1977", discogs: master/277215, text: "With Tadd Dameron and James Moody on his first trip abroad. From radio recordings." }
   - { art: m-dig, title: "Dig", date: 1951-10-05, issue: "Prestige PRLP 7012, 1956", discogs: release/2259957, text: "With Sonny Rollins and a nineteen-year-old Jackie McLean, on his first record date." }
   - { art: m-vol1, title: "Volume 1", date: 1952-05-09, sessions: "9 May 1952, 20 April 1953 and 6 March 1954", issue: "Blue Note BLP 1501, 1956", shop: 12122237, discogs: release/12122237, text: "Three Blue Note sessions with J. J. Johnson, Jackie McLean, Horace Silver and Art Blakey." }
   - { art: m-vol2, title: "Volume 2", date: 1953-04-20, sessions: "9 May 1952, 20 April 1953 and 6 March 1954", issue: "Blue Note BLP 1502, 1956", shop: 2108054, discogs: release/2108054, text: "More from the same three sessions. The sleeve is the same photograph with blue lettering." }
@@ -31,31 +32,28 @@ records:
   - { art: m-porgy, title: "Porgy and Bess", date: 1958-07-22, sessions: "22 July to 18 August 1958", issue: "Columbia CL 1274, 1959", discogs: master/65105, text: "Gershwin’s opera, arranged by Gil Evans." }
   - { art: g-kindofblue, title: "Kind of Blue", date: 1959-03-02, sessions: "2 March and 22 April 1959", issue: "Columbia CL 1355, 1959", discogs: master/5460, text: "Two sessions with Coltrane, Adderley, Bill Evans, Wynton Kelly, Paul Chambers and Jimmy Cobb." }
   - { art: m-spain, title: "Sketches of Spain", date: 1959-11-15, sessions: "15 and 20 November 1959, 10 March 1960", issue: "Columbia, 1960", discogs: master/48172, text: "The third album with Gil Evans, built around the Concierto de Aranjuez." }
+  - { art: v-finaltour, title: "The Final Tour", date: 1960-03-21, sessions: "March 1960", issue: "Columbia/Legacy, 2018", discogs: master/1336254, text: "The last tour with John Coltrane. In Paris parts of the audience whistle at his long solos." }
   - { art: g-prince, title: "Someday My Prince Will Come", date: 1961-03-07, sessions: "7, 20 and 21 March 1961", issue: "Columbia, 1961", discogs: master/122262, text: "With Hank Mobley on tenor. Coltrane comes back as a guest on two tracks." }
+  - { art: v-friday, title: "Friday Night at the Blackhawk", date: 1961-04-21, sessions: "21 and 22 April 1961", issue: "Columbia CL 1669, 1961", discogs: master/271431, text: "In Person in San Francisco, with Hank Mobley on tenor. Saturday Night came out at the same time." }
+  - { art: v-carnegie61, title: "At Carnegie Hall", date: 1961-05-19, issue: "Columbia CL 1812, 1962", discogs: master/65076, text: "The quintet, and an orchestra led by Gil Evans. The concert raised money for a medical charity." }
   - { art: m-steps, title: "Seven Steps to Heaven", date: 1963-04-16, sessions: "16 April to 14 May 1963", issue: "Columbia CL 2051, 1963", discogs: master/65108, text: "Ron Carter, Herbie Hancock and Tony Williams appear with him for the first time." }
+  - { art: v-ineurope, title: "In Europe", date: 1963-07-27, issue: "Columbia CL 2183, 1964", discogs: master/199015, text: "The festival in Antibes, with the new rhythm section of Hancock, Ron Carter and Tony Williams and George Coleman on tenor." }
+  - { art: v-valentine, title: "My Funny Valentine", date: 1964-02-12, issue: "Columbia CL 2306, 1965", discogs: master/65094, text: "The ballads from one evening at Philharmonic Hall in New York." }
+  - { art: v-fourmore, title: "Four & More", date: 1964-02-12, issue: "Columbia CL 2453, 1966", discogs: master/198980, text: "The fast tunes from the same evening as My Funny Valentine." }
   - { art: m-esp, title: "E.S.P.", date: 1965-01-20, sessions: "20 to 22 January 1965", issue: "Columbia, 1965", discogs: master/62363, text: "The first studio album by the quintet with Wayne Shorter." }
+  - { art: v-plugged, title: "Live at the Plugged Nickel", date: 1965-12-22, sessions: "22 and 23 December 1965", issue: "Columbia C2 38266, 1982", discogs: master/62386, text: "Two nights in a small Chicago club, with the second quintet taking every tune apart." }
   - { art: m-smiles, title: "Miles Smiles", date: 1966-10-24, sessions: "24 and 25 October 1966", issue: "Columbia, 1967", discogs: master/65601, text: "Footprints and Freedom Jazz Dance, with the second quintet." }
   - { art: m-nefertiti, title: "Nefertiti", date: 1967-06-07, sessions: "7 June to 19 July 1967", issue: "Columbia, 1968", discogs: master/33067, text: "On the title track the horns repeat the tune while the rhythm section does the improvising." }
   - { art: m-silent, title: "In a Silent Way", date: 1969-02-18, issue: "Columbia, 1969", discogs: master/8408, text: "Three electric keyboards and John McLaughlin on guitar, edited by Teo Macero from one session." }
   - { art: m-bitches, title: "Bitches Brew", date: 1969-08-19, sessions: "19 to 21 August 1969", issue: "Columbia, 1970", discogs: master/8260, text: "A double album made with a large electric band. The sleeve painting is by Mati Klarwein." }
   - { art: m-johnson, title: "Jack Johnson", date: 1970-02-18, sessions: "18 February and 7 April 1970", issue: "Columbia, 1971", discogs: master/8364, text: "Music for a documentary about the boxer." }
+  - { art: v-fillmore, title: "At Fillmore", date: 1970-06-17, sessions: "17 to 20 June 1970", issue: "Columbia G 30038, 1970", discogs: master/65664, text: "Four nights for a rock audience in New York, with both Chick Corea and Keith Jarrett on keyboards." }
+  - { art: v-bblive, title: "Bitches Brew Live", date: 1970-08-29, sessions: "July 1969 and 29 August 1970", issue: "Columbia/Legacy, 2011", discogs: master/324196, text: "Newport 1969 and the Isle of Wight 1970, where he played for hundreds of thousands of people." }
   - { art: m-corner, title: "On the Corner", date: 1972-06-01, sessions: "1 and 6 June, 7 July 1972", issue: "Columbia, 1972", discogs: master/51303, text: "Funk rhythms, with a sleeve drawn by Corky McCoy." }
+  - { art: v-agharta, title: "Agharta", date: 1975-02-01, issue: "CBS/Sony SOPJ 92–93, 1975", discogs: master/62283, text: "The afternoon concert in Osaka. The sleeve is by Tadanori Yokoo." }
+  - { art: v-pangaea, title: "Pangaea", date: 1975-02-01, issue: "CBS/Sony SOPZ 96–97, 1976", discogs: master/163835, text: "The evening concert on the same day as Agharta. A few months later he stopped playing for five years." }
   - { art: m-tutu, title: "Tutu", date: 1986-02-06, sessions: "6 February to 25 March 1986", issue: "Warner Bros., 1986", discogs: master/63355, text: "Mostly written and played by Marcus Miller. Named after Desmond Tutu." }
-
-live:
-  - { art: l-m-roost, title: "Royal Roost", date: 1948-09, when: "September 1948", text: "The nine-piece band plays in public for the first time, at the club on Broadway." }
-  - { art: l-m-paris49, title: "Paris", date: 1949-05, when: "May 1949", text: "The Paris jazz festival, with Tadd Dameron." }
-  - { art: l-m-newport55, title: "Newport", date: 1955-07-17, text: "The comeback. His solo on ’Round Midnight led to the contract with Columbia." }
-  - { art: l-m-olympia, title: "Olympia", date: 1960-03-21, text: "In Paris on the last tour with John Coltrane." }
-  - { art: l-m-blackhawk, title: "Blackhawk", date: 1961-04-21, when: "21 and 22 April 1961", text: "Two nights in San Francisco with Hank Mobley, released on two albums." }
-  - { art: l-m-carnegie61, title: "Carnegie Hall", date: 1961-05-19, text: "With the quintet and an orchestra led by Gil Evans, to raise money for charity." }
-  - { art: l-m-antibes, title: "Antibes", date: 1963-07, when: "July 1963", text: "The new rhythm section in the south of France, with George Coleman on tenor." }
-  - { art: l-m-philharmonic, title: "Philharmonic Hall", date: 1964-02-12, text: "One evening in New York that became two albums, My Funny Valentine and Four & More." }
-  - { art: l-m-plugged, title: "Plugged Nickel", date: 1965-12-22, when: "22 and 23 December 1965", text: "Two nights with the second quintet in a small Chicago club." }
-  - { art: l-m-fillmore, title: "Fillmore", date: 1970-06, when: "1970", text: "Rock audiences at the Fillmore East and Fillmore West." }
-  - { art: l-m-wight, title: "Isle of Wight", date: 1970-08-29, text: "About 600,000 people, the largest crowd of his career." }
-  - { art: l-m-osaka, title: "Osaka", date: 1975-02-01, text: "The afternoon concert became Agharta and the evening one Pangaea." }
-  - { art: l-m-montreux91, title: "Montreux", date: 1991-07-08, text: "Quincy Jones talks him into playing the old Gil Evans arrangements again." }
+  - { art: v-quincy, title: "Miles & Quincy Live at Montreux", date: 1991-07-08, issue: "Warner Bros., 1993", discogs: master/188032, text: "Quincy Jones talked him into playing the old Gil Evans arrangements again. He died less than three months later." }
 
 guest:
   - { art: g-vaughan, title: "Sarah Vaughan in Hi-Fi", by: "Sarah Vaughan", date: 1950-05, when: "May 1950", issue: "Columbia CL 745, 1955", discogs: master/211013, text: "Davis plays behind the singer in a small band." }

@@ -22,11 +22,6 @@ records:
   - { art: t-proof, title: "100% Proof", date: 1966, issue: "Fontana, 1967", discogs: "search/?q=Tubby+Hayes+100%25+Proof&type=master", text: "The big band's last album." }
   - { art: t-mexican, title: "Mexican Green", date: 1967-02, sessions: "February and March 1967", issue: "Fontana, 1968", discogs: "search/?q=Tubby+Hayes+Mexican+Green&type=master", text: "His last quartet album, much freer than the earlier ones, with Mike Pyne, Ron Mathewson and Tony Levin." }
 
-live:
-  - { art: l-hayes-scotts, title: "Ronnie Scott's", date: 1959-10-30, text: "Hayes's quartet plays the first night of the club." }
-  - { art: l-hayes-halfnote, title: "Half Note", date: 1961-09, text: "The first British soloist booked at a New York club in a new exchange deal between the unions." }
-  - { art: l-hayes-duke, title: "With Duke Ellington", date: 1964-02-15, text: "Paul Gonsalves is missing, and Hayes is called up from the audience to take his place in the band." }
-
 guest:
   - { art: g-trinity, title: "Blues in Trinity", by: "Dizzy Reece", date: 1958-08-24, issue: "Blue Note BLP 4006, 1959", discogs: "search/?q=Dizzy+Reece+Blues+in+Trinity&type=master", text: "Recorded in London with Tubby Hayes, Donald Byrd and Art Taylor." }
 

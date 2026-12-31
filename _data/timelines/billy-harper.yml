@@ -17,13 +17,9 @@ records:
   - { art: h-soran, title: "Soran-Bushi, B.H.", date: 1977-12-15, sessions: "15 and 17 December 1977", issue: "Denon YX-7522, 1978", shop: 4590406, discogs: release/4590406, text: "The title track is a Japanese fishermen's song. Recorded in Tokyo." }
   - { art: h-europe, title: "Billy Harper Quintet in Europe", date: 1979-01-24, issue: "Soul Note SN 1001, 1979", discogs: "search/?q=Billy+Harper+Billy+Harper+Quintet+in+Europe&type=master", text: "Another number one: the first record on Soul Note." }
   - { art: h-heaven, title: "Trying to Make Heaven My Home", date: 1979-03-03, sessions: "3 and 4 March 1979", issue: "MPS, 1979", discogs: master/251575, text: "Three long pieces recorded in Germany." }
+  - { art: v-jamboree, title: "Billy Harper Quintet (Jazz Jamboree ’80)", date: 1980-10-26, issue: "Poljazz PSJ-99, 1981", discogs: master/1809848, text: "A concert in Warsaw, on a Polish label." }
   - { art: h-destiny, title: "Destiny Is Yours", date: 1989-12, issue: "SteepleChase, 1990", discogs: "search/?q=Billy+Harper+Destiny+Is+Yours&type=master", text: "The quintet with Eddie Henderson and Francesca Tanksley." }
-
-live:
-  - { art: l-harper-europe75, title: "On Tour in Europe", date: 1975-07, text: "The tour that ended in the studio session for Black Saint." }
-  - { art: l-harper-tokyo, title: "Tokyo", date: 1977-12, text: "Back in Japan with his quintet, and into the studio for Soran-Bushi, B.H." }
-  - { art: l-harper-poland, title: "Warsaw", date: 1980-10-26, text: "A concert issued on the Polish label PolJazz." }
-  - { art: l-harper-east, title: "Far East", date: 1991-04, text: "A long tour that filled three CDs on SteepleChase." }
+  - { art: v-fareast, title: "Live on Tour in the Far East, Vol. 1", date: 1991-04-27, issue: "SteepleChase, 1992", discogs: "search/?q=Billy+Harper+Live+on+Tour+in+the+Far+East%2C+Vol.+1&type=master", text: "The first of three CDs from a long tour." }
 
 guest:
   - { art: g-lastsession, title: "The Last Session", by: "Lee Morgan", date: 1971-09-17, when: "17 and 18 September 1971", issue: "Blue Note BST 84901, 1972", discogs: "search/?q=Lee+Morgan+The+Last+Session&type=master", text: "The trumpeter's last studio album. Harper wrote Capra Black for it." }

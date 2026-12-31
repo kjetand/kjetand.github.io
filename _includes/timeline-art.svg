@@ -1,6 +1,5 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <!-- Pictures shared by all timelines. The covers are in <name>-covers.svg. -->
-  <symbol id="art-live" viewBox="0 0 100 100"><rect width="100" height="100" fill="#211a17"/><path d="M50 0L92 100H8Z" style="fill:var(--tl-c)"/><ellipse cx="50" cy="86" rx="32" ry="8" fill="#f1e2ca"/><path d="M48 44H52V84H48Z" fill="#211a17"/><circle cx="50" cy="38" r="9" fill="#211a17"/></symbol>
   <symbol id="art-guest" viewBox="0 0 100 100"><rect width="100" height="100" style="fill:var(--tl-b)"/><circle cx="50" cy="50" r="40" fill="#211a17"/><g fill="none" stroke="#f1e2ca" stroke-opacity=".35"><circle cx="50" cy="50" r="34"/><circle cx="50" cy="50" r="28"/><circle cx="50" cy="50" r="22"/></g><circle cx="50" cy="50" r="15" style="fill:var(--tl-c)"/><circle cx="50" cy="50" r="2.5" fill="#f1e2ca"/></symbol>
   <symbol id="art-milestone" viewBox="0 0 100 100"><rect width="100" height="100" style="fill:var(--tl-c)"/><path d="M0 100L40 0H64L24 100Z" fill="#211a17"/><path d="M44 100L84 0H100V20L68 100Z" style="fill:var(--tl-e)"/></symbol>
 </svg>

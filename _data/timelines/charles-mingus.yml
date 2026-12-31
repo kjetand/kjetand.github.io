@@ -21,26 +21,23 @@ records:
   - { art: r-roots, title: "Blues & Roots", date: 1959-02-04, issue: "Atlantic 1305, 1960", discogs: master/176882, text: "Moanin' and Wednesday Night Prayer Meeting, straight out of church." }
   - { art: r-ahum, title: "Mingus Ah Um", date: 1959-05-05, sessions: "5 and 12 May 1959", issue: "Columbia CL 1370, 1959", shop: 10486052, discogs: release/10486052, text: "Goodbye Pork Pie Hat, Better Git It in Your Soul and Fables of Faubus. The painting is by S. Neil Fujita." }
   - { art: r-dynasty, title: "Mingus Dynasty", date: 1959-11-01, sessions: "1 and 13 November 1959", issue: "Columbia CL 1440, 1960", discogs: master/176888, text: "The follow-up. The sleeve is a joke on the title." }
+  - { art: v-antibes, title: "Mingus at Antibes", date: 1960-07-13, issue: "Atlantic SD 2-3001, 1976", discogs: master/65022, text: "With Eric Dolphy, Ted Curson and Booker Ervin, and Bud Powell as a guest on one tune. Atlantic waited sixteen years to release it." }
   - { art: g-presents, title: "Presents Charles Mingus", date: 1960-10-20, issue: "Candid 8005, 1960", discogs: master/176932, text: "A quartet without piano: Eric Dolphy, Ted Curson and Dannie Richmond. Mingus pretends to be in a club and tells the audience to be quiet." }
   - { art: r-ohyeah, title: "Oh Yeah", date: 1961-11-06, issue: "Atlantic 1377, 1962", discogs: master/176927, text: "Mingus plays piano and sings. Roland Kirk is in the band." }
   - { art: r-saint, title: "The Black Saint and the Sinner Lady", date: 1963-01-20, issue: "Impulse! A-35, 1963", discogs: master/65019, text: "One long ballet for eleven players. His psychologist wrote part of the liner notes." }
   - { art: r-piano, title: "Mingus Plays Piano", date: 1963-07-30, issue: "Impulse! A-60, 1964", discogs: master/176924, text: "Alone at the piano." }
   - { art: g-mingusx5, title: "Mingus Mingus Mingus…", date: 1963-09-20, issue: "Impulse! A-54, 1964", discogs: master/176923, text: "New versions of older pieces, with titles like II B.S. and Better Get Hit in Yo’ Soul, for an eleven-piece band." }
+  - { art: v-cornell, title: "Cornell 1964", date: 1964-03-18, issue: "Blue Note, 2007", discogs: master/272185, text: "The sextet with Eric Dolphy, Johnny Coles, Clifford Jordan and Jaki Byard, shortly before the European tour. The tape was forgotten for forty years." }
+  - { art: v-townhall64, title: "Town Hall Concert", date: 1964-04-04, issue: "Jazz Workshop JWS 005, 1964", discogs: "search/?q=Charles+Mingus+Town+Hall+Concert&type=master", text: "The same sextet a week before Europe. Mingus sold it himself by mail order." }
+  - { art: v-greatconcert, title: "The Great Concert of Charles Mingus", date: 1964-04-19, issue: "America 30 AM 003–005, 1971", discogs: master/239126, text: "Paris without Johnny Coles, who had fallen ill on stage two nights before. Three LPs." }
+  - { art: v-monterey, title: "Mingus at Monterey", date: 1964-09-20, issue: "Jazz Workshop JWS 001/002, 1965", discogs: "search/?q=Charles+Mingus+Mingus+at+Monterey&type=master", text: "An Ellington medley and Meditations with a bigger band. Another mail-order record." }
   - { art: r-children, title: "Let My Children Hear Music", date: 1971-09-23, sessions: "September to November 1971", issue: "Columbia KC 31039, 1972", discogs: master/239708, text: "Big orchestra. In the notes he called it the best album he had ever made." }
+  - { art: v-carnegie74, title: "Mingus at Carnegie Hall", date: 1974-01-19, issue: "Atlantic SD 1667, 1974", discogs: master/204917, text: "A jam on two Ellington tunes, with Roland Kirk, George Adams and other old members." }
   - { art: r-changes, title: "Changes One", date: 1974-12-27, sessions: "27 to 30 December 1974", issue: "Atlantic SD 1677, 1975", discogs: master/176883, text: "The last great quintet, with George Adams, Don Pullen, Jack Walrath and Dannie Richmond." }
-
-live:
-  - { art: l-massey, title: "Massey Hall", date: 1953-05-15, text: "Charlie Parker, Dizzy Gillespie, Bud Powell and Charles Mingus with Max Roach, in a half-empty hall. The tape became one of the best-known live records in jazz." }
-  - { art: l-newport60, title: "Newport Rebels", date: 1960-07-01, when: "1 to 3 July 1960", text: "Mingus and Roach ran their own festival a few streets from the big one, in protest at how musicians were paid." }
-  - { art: l-dolphy-1, title: "Mingus at Antibes", date: 1960-07-13, text: "Charles Mingus' group at the festival in Antibes. Atlantic waited until the 1970s to release the tapes." }
-  - { art: l-dolphy-6, title: "Cornell and Town Hall", date: 1964-03-18, text: "The Mingus sextet with Johnny Coles, Clifford Jordan, Jaki Byard and Dannie Richmond, just before the European tour." }
-  - { art: l-dolphy-7, title: "Europe with Mingus", date: 1964-04-10, text: "The sextet tours Europe. Dolphy tells Mingus he is not going back to New York with the band." }
-  - { art: l-mingus-monterey, title: "Monterey", date: 1964-09-20, text: "Meditations with a big band. The audience will not let him go." }
-  - { art: l-mingus-carnegie, title: "Carnegie Hall", date: 1974-01-19, text: "A jam session with Roland Kirk, George Adams and other old members." }
-  - { art: l-mingus-montreux, title: "Montreux", date: 1975-07-20, text: "The band from Changes, with Gerry Mulligan and Benny Bailey as guests." }
 
 guest:
   - { art: g-massey, title: "Jazz at Massey Hall", by: "The Quintet", date: 1953-05-15, issue: "Debut DLP-2, 1953", discogs: "search/?q=The+Quintet+Jazz+at+Massey+Hall&type=master", text: "Charlie Parker, Dizzy Gillespie, Bud Powell, Charles Mingus and Max Roach. Mingus and Roach put it out on their own label." }
+  - { art: v-rebels, title: "Newport Rebels", by: "Jazz Artists Guild", date: 1960-11-01, sessions: "1 and 11 November 1960", issue: "Candid 9022, 1961", discogs: master/283427, text: "In July Mingus and Roach ran their own festival in Newport, in protest at how musicians were paid. This is the studio album that came out of it." }
   - { art: g-money, title: "Money Jungle", by: "Duke Ellington", date: 1962-09-17, issue: "United Artists UAJ 14017, 1963", discogs: master/129362, text: "Duke Ellington, Charles Mingus and Max Roach in one room for one day." }
 
 milestones:

@@ -22,11 +22,6 @@ records:
   - { art: cf-soul, title: "Soul Trombone", date: 1961-11-15, sessions: "15 to 17 November 1961", issue: "Impulse! A-13, 1962", discogs: master/208494, text: "With Freddie Hubbard, Jimmy Heath and Cedar Walton." }
   - { art: cf-cabin, title: "Cabin in the Sky", date: 1962-04-24, sessions: "24 and 25 April 1962", issue: "Impulse! A-22, 1962", discogs: master/558082, text: "Songs from the musical, with strings and brass." }
 
-live:
-  - { art: l-fivespot59, title: "Five Spot", date: 1959-11-17, text: "The quartet comes to New York and splits the town in two. The Jazztet shares the bill. Two weeks became more than two months." }
-  - { art: l-fuller-tokyo, title: "With the Messengers", date: 1963-01, text: "Art Blakey's sextet returns to Japan." }
-  - { art: l-fuller-berlin, title: "Berlin", date: 1968-11-07, text: "In Dizzy Gillespie's big band for a European tour." }
-
 guest:
   - { art: q-cliff, title: "Cliff Jordan", by: "Clifford Jordan", date: 1957-06-02, issue: "Blue Note BLP 1565, 1957", discogs: master/244977, text: "A septet with Lee Morgan and Curtis Fuller." }
   - { art: g-crib, title: "Sonny's Crib", by: "Sonny Clark", date: 1957-09-01, issue: "Blue Note 1576, 1958", discogs: master/218694, text: "Two weeks before Blue Train, with Curtis Fuller and Paul Chambers in both bands." }
@@ -37,6 +32,7 @@ guest:
   - { art: f-artistry, title: "The Artistry of Freddie Hubbard", by: "Freddie Hubbard", date: 1962-07-02, issue: "Impulse! A-27, 1962", shop: 1227081, discogs: release/1227081, text: "With John Gilmore from Sun Ra's band, Curtis Fuller and Tommy Flanagan." }
   - { art: b-free, title: "Free for All", by: "Art Blakey", date: 1964-02-10, issue: "Blue Note BLP 4170, 1965", discogs: master/209379, text: "The sextet at its loudest." }
   - { art: o-caddy, title: "A Caddy for Daddy", by: "Hank Mobley", date: 1965-12-18, issue: "Blue Note BLP 4230, 1967", discogs: master/239711, text: "With Lee Morgan, Curtis Fuller and McCoy Tyner." }
+  - { art: v-reunion, title: "Reunion Big Band: 20th and 30th Anniversary", by: "Dizzy Gillespie", date: 1968-11-07, issue: "MPS 15 207 ST, 1969", discogs: master/259244, text: "Live at the Berlin jazz festival on the 20th anniversary of his first big-band tour of Europe. Curtis Fuller is in the trombones." }
 
 milestones:
   - { title: "Born in Detroit", date: 1955-01, when: "15 December 1932", text: "He grew up in an orphanage and later gave 1934 as his birth year." }

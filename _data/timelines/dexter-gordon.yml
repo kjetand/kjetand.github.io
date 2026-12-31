@@ -13,6 +13,7 @@ eras:
   - { name: Round Midnight, from: 1984, to: 1991, color: c }
 
 records:
+  - { art: v-hunt, title: "The Hunt", date: 1947-07-06, issue: "Savoy SJL 2222, 1977", discogs: "search/?q=Dexter+Gordon+The+Hunt&type=master", text: "A long tenor battle with Wardell Gray at the Elks Auditorium in Los Angeles. First sold as a stack of 78s." }
   - { art: d-daddy, title: "Daddy Plays the Horn", date: 1955-09-18, issue: "Bethlehem BCP-36, 1955", discogs: master/524516, text: "With Kenny Drew, Leroy Vinnegar and Larance Marable, in his only good year of the decade." }
   - { art: d-hotcool, title: "Dexter Blows Hot and Cool", date: 1955-11, sessions: "1955", issue: "Dootone DL-207, 1955", shop: 13402947, discogs: release/13402947, text: "On a small Los Angeles label, with Carl Perkins on piano. The original is very rare." }
   - { art: d-resurg, title: "The Resurgence of Dexter Gordon", date: 1960-10-13, issue: "Jazzland JLP 29, 1960", discogs: master/454248, text: "The first album after years in and out of prison, produced by Cannonball Adderley." }
@@ -22,23 +23,19 @@ records:
   - { art: d-affair, title: "A Swingin' Affair", date: 1962-08-29, issue: "Blue Note BLP 4133, 1964", discogs: release/23379581, text: "The same band as on Go!, two days later." }
   - { art: d-paris, title: "Our Man in Paris", date: 1963-05-23, issue: "Blue Note BLP 4146, 1963", discogs: release/15015675, text: "With Bud Powell, Pierre Michelot and Kenny Clarke." }
   - { art: g-oneflight, title: "One Flight Up", date: 1964-06-02, issue: "Blue Note BLP 4176, 1965", discogs: master/168324, text: "Recorded in Paris with Donald Byrd. Tanya fills a whole side." }
+  - { art: v-cheesecake, title: "Cheese Cake", date: 1964-06-11, issue: "SteepleChase SCC-6008, 1979", discogs: "search/?q=Dexter+Gordon+Cheese+Cake&type=master", text: "Danish radio taped him at the Montmartre in Copenhagen all summer." }
   - { art: d-club, title: "Clubhouse", date: 1965-05-27, issue: "Blue Note LT-989, 1979", discogs: master/332267, text: "With Freddie Hubbard and Barry Harris. It stayed in the vault for fourteen years." }
   - { art: d-around, title: "Gettin' Around", date: 1965-05-28, sessions: "28 and 29 May 1965", issue: "Blue Note BLP 4204, 1966", discogs: release/3380709, text: "With Bobby Hutcherson. His last album for Blue Note in the sixties." }
+  - { art: v-montmartrecol, title: "The Montmartre Collection, Vol. 1", date: 1967-07-20, issue: "Black Lion, 1971", discogs: master/344544, text: "Two nights with Kenny Drew, Niels-Henning Ørsted Pedersen and Albert Heath." }
+  - { art: v-dexmontreux, title: "At Montreux", date: 1970-06-18, issue: "Prestige PR 7861, 1970", discogs: "search/?q=Dexter+Gordon+At+Montreux&type=master", text: "With Junior Mance on piano." }
   - { art: d-panther, title: "The Panther!", date: 1970-07-07, issue: "Prestige PR 7829, 1970", discogs: master/332263, text: "Recorded in New York with Tommy Flanagan, Larry Ridley and Alan Dawson." }
   - { art: g-capurange, title: "Ca'Purange", date: 1972-06-22, issue: "Prestige PR 10051, 1973", discogs: master/588496, text: "With Thad Jones, Hank Jones and a young Stanley Clarke." }
   - { art: d-know, title: "More Than You Know", date: 1975-02-21, sessions: "21 to 23 February and 27 March 1975", issue: "SteepleChase SCS-1030, 1975", discogs: master/553166, text: "With an orchestra arranged by Palle Mikkelborg in Copenhagen." }
   - { art: d-home, title: "Homecoming", date: 1976-12-11, sessions: "11 and 12 December 1976", issue: "Columbia PG 34650, 1977", discogs: master/168319, text: "A double album from the Village Vanguard, with Woody Shaw’s band." }
   - { art: d-giant, title: "Sophisticated Giant", date: 1977-06, sessions: "June 1977", issue: "Columbia, 1977", discogs: master/168326, text: "Eleven musicians, arranged by Slide Hampton." }
+  - { art: v-keystone, title: "Nights at the Keystone", date: 1978-05, sessions: "1978 and 1979", issue: "Blue Note BABB-85112, 1985", discogs: release/2724160, text: "From several visits to Keystone Korner in San Francisco, with George Cables on piano." }
   - { art: d-manhattan, title: "Manhattan Symphonie", date: 1978-05-01, sessions: "1 to 4 May 1978", issue: "Columbia JC 35608, 1978", discogs: master/353279, text: "His working quartet with George Cables, Rufus Reid and Eddie Gladden." }
-
-live:
-  - { art: l-d-hunt, title: "The Hunt", date: 1947-07-06, text: "A long tenor battle with Wardell Gray at the Elks Auditorium in Los Angeles." }
-  - { art: l-d-montmartre64, title: "Montmartre", date: 1964-07, when: "1964", text: "Danish radio taped him at the club in Copenhagen all summer." }
-  - { art: l-d-montmartre67, title: "Back Home", date: 1967-07-20, when: "20 and 21 July 1967", text: "Two nights at the Montmartre with Kenny Drew, Niels-Henning Ørsted Pedersen and Albert Heath, released on Black Lion." }
-  - { art: l-d-montreux, title: "Montreux", date: 1970-06-18, text: "At the festival in Switzerland with Junior Mance." }
-  - { art: l-d-vanguard76, title: "Village Vanguard", date: 1976-12-11, when: "11 and 12 December 1976", text: "People queued round the block when he came home." }
-  - { art: l-d-keystone, title: "Keystone Korner", date: 1978-05, when: "May 1978", text: "A club in San Francisco. The tapes became Nights at the Keystone." }
-  - { art: l-griffin-7, title: "Carnegie Hall", date: 1978-09, when: "1978", text: "With Johnny Griffin as a guest." }
+  - { art: v-dexcarnegie, title: "Live at Carnegie Hall", date: 1978-09-23, issue: "Columbia, 1998", discogs: master/706677, text: "Johnny Griffin comes on as a guest for two tunes." }
 
 guest:
   - { art: g-levey, title: "This Time the Drum's on Me", by: "Stan Levey", date: 1955-09, when: "1955", issue: "Bethlehem BCP-37, 1956", discogs: master/582676, text: "With Conte Candoli and Frank Rosolino. It was later sold as Stanley the Steamer." }

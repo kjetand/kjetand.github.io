@@ -17,6 +17,7 @@ records:
   - { art: m-bags, title: "Bags' Groove", date: 1954-06-29, sessions: "29 June and 24 December 1954", issue: "Prestige PRLP 7109, 1957", discogs: master/62294, text: "One side with Milt Jackson and Thelonious Monk on Christmas Eve, the other with Sonny Rollins, who brought Oleo, Airegin and Doxy." }
   - { art: v-opus, title: "Opus de Jazz", date: 1955-10-28, issue: "Savoy MG 12036, 1956", discogs: master/178116, text: "With Frank Wess on flute and Hank Jones." }
   - { art: v-ballads, title: "Ballads & Blues", date: 1956-01, sessions: "January and February 1956", issue: "Atlantic 1242, 1956", discogs: "search/?q=Milt+Jackson+Ballads+++Blues&type=master", text: "His first album for Atlantic." }
+  - { art: v-musicinn, title: "At Music Inn", date: 1956-08-28, issue: "Atlantic 1247, 1956", discogs: master/271271, text: "From the summer school in the Berkshires, with Jimmy Giuffre as a guest on clarinet." }
   - { art: v-plenty, title: "Plenty, Plenty Soul", date: 1957-01-05, sessions: "5 and 7 January 1957", issue: "Atlantic 1269, 1957", discogs: master/338300, text: "With Cannonball Adderley, who appears under another name, and Lucky Thompson." }
   - { art: v-flutes, title: "Bags & Flutes", date: 1957-05-21, sessions: "May and June 1957", issue: "Atlantic 1294, 1958", discogs: "search/?q=Milt+Jackson+Bags+++Flutes&type=master", text: "With Bobby Jaspar and Frank Wess." }
   - { art: v-bean, title: "Bean Bags", date: 1958-09-12, issue: "Atlantic 1316, 1959", discogs: "search/?q=Milt+Jackson+Bean+Bags&type=master", text: "Bean was Coleman Hawkins, Bags was Milt Jackson." }
@@ -26,17 +27,15 @@ records:
   - { art: v-bigbags, title: "Big Bags", date: 1962-06-19, sessions: "19 and 20 June, 5 July 1962", issue: "Riverside RLP 429, 1962", discogs: "search/?q=Milt+Jackson+Big+Bags&type=master", text: "Big band with arrangements by Tadd Dameron and Ernie Wilkins." }
   - { art: v-samba, title: "Jazz 'n' Samba", date: 1964-08-06, sessions: "6 and 7 August 1964", issue: "Impulse! A-70, 1964", discogs: master/117340, text: "One side of jazz, one of samba." }
   - { art: v-sunflower, title: "Sunflower", date: 1972-12-12, sessions: "12 and 13 December 1972", issue: "CTI 6024, 1973", discogs: master/117334, text: "With Freddie Hubbard and Herbie Hancock." }
-
-live:
-  - { art: l-jackson-lenox, title: "Music Inn", date: 1956-08, when: "August 1956", text: "The Modern Jazz Quartet spends summers teaching and playing in the Berkshires." }
-  - { art: l-jackson-last, title: "The Last Concert", date: 1974-11-25, text: "The quartet says goodbye. It got back together a few years later." }
-  - { art: l-jackson-montreux, title: "Montreux", date: 1975-07-17, text: "With Joe Pass, Ray Brown and Mickey Roker." }
-  - { art: l-jackson-scotts, title: "Ronnie Scott's", date: 1982-04-28, text: "With Monty Alexander and Ray Brown." }
+  - { art: v-lastconcert, title: "The Last Concert", date: 1974-11-25, issue: "Atlantic SD 2-909, 1975", discogs: master/154857, text: "The quartet says goodbye at Avery Fisher Hall in New York. It got back together a few years later." }
+  - { art: v-big4, title: "Big 4 at Montreux", date: 1975-07-17, issue: "Pablo 2310 753, 1975", discogs: master/420243, text: "With Joe Pass, Ray Brown and Mickey Roker." }
+  - { art: v-memories, title: "Memories of Thelonious Sphere Monk", date: 1982-04-28, issue: "Pablo Live 2308-235, 1982", discogs: master/536217, text: "At Ronnie Scott's in London with Monty Alexander and Ray Brown, two months after Monk's death." }
 
 guest:
   - { art: p-genius, title: "Genius of Modern Music, Vol. 1", by: "Thelonious Monk", date: 1947-10-15, when: "October and November 1947", issue: "Blue Note BLP 1510, 1956", discogs: master/120707, text: "'Round Midnight, Ruby, My Dear and Well, You Needn't. The first ten-inch issue was in 1951." }
   - { art: m-quintsext, title: "Quintet / Sextet", by: "Miles Davis", date: 1955-08-05, issue: "Prestige PRLP 7034, 1956", discogs: release/1966614, text: "With Milt Jackson and, on two tracks, Jackie McLean." }
   - { art: o-allstars, title: "Hank Mobley and His All Stars", by: "Hank Mobley", date: 1957-01-13, issue: "Blue Note BLP 1544, 1957", shop: 16694598, discogs: release/16694598, text: "Milt Jackson, Horace Silver, Doug Watkins and Art Blakey." }
+  - { art: v-big7, title: "The Dizzy Gillespie Big 7 at Montreux", by: "Dizzy Gillespie", date: 1975-07-16, issue: "Pablo 2310 749, 1975", discogs: "search/?q=Dizzy+Gillespie+The+Dizzy+Gillespie+Big+7+at+Montreux&type=master", text: "Two tenors, Johnny Griffin and Eddie “Lockjaw” Davis, with Milt Jackson on vibes." }
 
 milestones:
   - { title: "Born in Detroit", date: 1945-01, when: "1 January 1923" }

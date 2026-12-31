@@ -24,7 +24,7 @@
     </{{ tag }}>
     <nav class="topbar__nav">
       {%- assign in_artists = false %}{% if page.url contains "/artists/" %}{% assign in_artists = true %}{% endif %}
-      <a{% unless in_artists %} class="is-current"{% endunless %} href="{{ '/' | relative_url }}#bins">For sale</a>
+      <a{% unless in_artists %} class="is-current"{% endunless %} href="{{ '/' | relative_url }}#bins">In the Bins</a>
       <a{% if in_artists %} class="is-current"{% endif %} href="{{ '/artists/' | relative_url }}">Artists</a>
       <a href="#contact">Contact</a>
     </nav>

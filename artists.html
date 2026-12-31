@@ -9,20 +9,14 @@ permalink: /artists/
   <h1 class="bins__title">Artists</h1>
   <div class="bins__intro">
     <p>Careers on record, year by year</p>
-    <p class="bins__count" id="artist-count" aria-live="polite">{{ artists.size }} timelines</p>
+    <p class="bins__count">{{ artists.size }} timelines</p>
   </div>
 </div>
-<form class="tl-find" id="artist-find" role="search" hidden>
-  <label>Find <input type="search" id="artist-search" placeholder="Name or instrument" autocomplete="off"></label>
-  <label>Sort by <select id="artist-sort"><option value="name">Last name</option><option value="year">First year</option></select></label>
-</form>
-<div class="tl-banners" id="artist-list">
+<div class="tl-banners">
 {% for a in artists %}
-<a class="tl-banner" href="{{ a.url | relative_url }}" data-year="{{ a.years | slice: 0, 4 }}" data-find="{{ a.title | append: ' ' | append: a.instrument | downcase | escape }}">
+<a class="tl-banner" href="{{ a.url | relative_url }}">
   <div><h2>{{ a.title }}</h2><p>{{ a.instrument }}, {{ a.years }}</p></div>
   {% include {{ a.portrait }} %}
 </a>
 {% endfor %}
 </div>
-<p class="tl-none" id="artist-none" hidden>No artist matches that. Try a shorter word.</p>
-<script src="{{ '/assets/js/artists.js' | relative_url }}" defer></script>

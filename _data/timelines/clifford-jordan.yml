@@ -24,15 +24,14 @@ records:
   - { art: q-glass, title: "Glass Bead Games", date: 1973-10-29, issue: "Strata-East SES 19737/8, 1974", shop: 488867, discogs: release/488867, text: "Two quartets over two LPs. The title is from Hermann Hesse's novel." }
   - { art: q-mark, title: "Night of the Mark VII", date: 1975-03-26, issue: "Muse MR 5076, 1975", discogs: "search/?q=Clifford+Jordan+Night+of+the+Mark+VII&type=master", text: "Live in Paris with the Magic Triangle: Cedar Walton, Sam Jones and Billy Higgins." }
 
-live:
-  - { art: l-dolphy-6, title: "Cornell and Town Hall", date: 1964-03-18, text: "The Mingus sextet with Johnny Coles, Clifford Jordan, Jaki Byard and Dannie Richmond, just before the European tour." }
-  - { art: l-dolphy-7, title: "Europe with Mingus", date: 1964-04-10, text: "The sextet tours Europe. Dolphy tells Mingus he is not going back to New York with the band." }
-  - { art: l-jordan-paris, title: "Paris", date: 1975-03-26, text: "The concert issued as Night of the Mark VII." }
-
 guest:
   - { art: s-further, title: "Further Explorations", by: "Horace Silver", date: 1958-01-13, issue: "Blue Note BLP 1589, 1958", discogs: master/239850, text: "Art Farmer again, now with Clifford Jordan on tenor." }
   - { art: g-bittersweet, title: "Percussion Bitter Sweet", by: "Max Roach", date: 1961-08-01, issue: "Impulse! A-8, 1961", discogs: master/186220, text: "Roach and his friends play music for a changing Africa and America, with Eric Dolphy, Clifford Jordan, Booker Little and Abbey Lincoln." }
   - { art: x-time, title: "It's Time", by: "Max Roach", date: 1962-02, issue: "Impulse! A-16, 1962", discogs: master/204897, text: "A sextet and a sixteen-voice choir, with Mal Waldron and Clifford Jordan." }
+  - { art: v-cornell, title: "Cornell 1964", by: "Charles Mingus", date: 1964-03-18, issue: "Blue Note, 2007", discogs: master/272185, text: "The sextet with Eric Dolphy, Johnny Coles, Clifford Jordan and Jaki Byard, shortly before the European tour. The tape was forgotten for forty years." }
+  - { art: v-townhall64, title: "Town Hall Concert", by: "Charles Mingus", date: 1964-04-04, issue: "Jazz Workshop JWS 005, 1964", discogs: "search/?q=Charles+Mingus+Town+Hall+Concert&type=master", text: "The same sextet a week before Europe. Mingus sold it himself by mail order." }
+  - { art: v-greatconcert, title: "The Great Concert of Charles Mingus", by: "Charles Mingus", date: 1964-04-19, issue: "America 30 AM 003–005, 1971", discogs: master/239126, text: "Paris without Johnny Coles, who had fallen ill on stage two nights before. Three LPs." }
+  - { art: v-boomers, title: "At Boomers", by: "Art Farmer", date: 1976-05-14, sessions: "14 and 15 May 1976", issue: "East Wind EW-8042, 1976", discogs: "search/?q=Art+Farmer+At+Boomers&type=master", text: "Live in New York with Clifford Jordan and Cedar Walton." }
   - { art: i-shades, title: "Shades", by: "Andrew Hill", date: 1986-07-03, when: "3 and 4 July 1986", issue: "Soul Note, 1987", discogs: "search/?q=Andrew+Hill+Shades&type=master", text: "With Clifford Jordan, Rufus Reid and Ben Riley." }
 
 milestones:

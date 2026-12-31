@@ -12,6 +12,7 @@ eras:
 
 records:
   - { art: hm-mgmj, title: "Howard McGhee and Milt Jackson", date: 1948-02, issue: "Savoy MG 12026, 1955", shop: 2760338, discogs: release/2760338, text: "Bebop sides from 1948, collected on an LP." }
+  - { art: v-pacific, title: "Jazz South Pacific", date: 1952-01, issue: "Regent MG 6001, 1956", discogs: master/907369, text: "Recorded on Guam during a USO tour for American soldiers, with Oscar Pettiford and J. J. Johnson." }
   - { art: hm-return, title: "The Return of Howard McGhee", date: 1955-10-22, issue: "Bethlehem BCP-42, 1956", shop: 8661864, discogs: release/8661864, text: "With Sahib Shihab and Duke Jordan, after some hard years away from the music." }
   - { art: hm-cherries, title: "Life Is Just a Bowl of Cherries", date: 1956-02-14, sessions: "14 and 15 February 1956", issue: "Bethlehem BCP-61, 1956", discogs: master/821281, text: "With a large band." }
   - { art: hm-dusty, title: "Dusty Blue", date: 1960-06-13, issue: "Bethlehem BCP-6055, 1961", discogs: master/546459, text: "With Bennie Green, Roland Alexander, Pepper Adams and Tommy Flanagan." }
@@ -20,13 +21,9 @@ records:
   - { art: hm-edge, title: "The Sharp Edge", date: 1961-12-08, issue: "Black Lion, 1970s", discogs: "search/?q=Howard+McGhee+The+Sharp+Edge&type=master", text: "With George Coleman and Junior Mance." }
   - { art: hm-cookin, title: "Cookin' Time", date: 1966-09-22, issue: "Hep, 1980s", discogs: "search/?q=Howard+McGhee+Cookin%27+Time&type=master", text: "A big band of his own that hardly got to record." }
 
-live:
-  - { art: l-mcghee-paris, title: "Paris", date: 1948-05, text: "With Jimmy and Percy Heath at the first big jazz weeks after the war." }
-  - { art: l-mcghee-uso, title: "Korea and Japan", date: 1951-12, when: "winter 1951–52", text: "Plays for American soldiers with Oscar Pettiford and J. J. Johnson." }
-  - { art: l-mcghee-newport, title: "Newport", date: 1963-07, text: "With Coleman Hawkins and Zoot Sims." }
-
 guest:
   - { art: g-heart, title: "Songs from the Heart", by: "Johnny Hartman", date: 1955-10, issue: "Bethlehem BCP-43, 1956", discogs: "search/?q=Johnny+Hartman+Songs+from+the+Heart&type=master", text: "McGhee is the only horn on the singer's first album." }
+  - { art: v-joewilliams, title: "At Newport '63", by: "Joe Williams", date: 1963-07-05, issue: "RCA Victor LSP-2762, 1963", discogs: "search/?q=Joe+Williams+At+Newport+%2763&type=master", text: "The singer with an all-star front line of McGhee, Clark Terry, Coleman Hawkins and Zoot Sims." }
 
 milestones:
   - { title: "Born in Tulsa", date: 1941-01, when: "6 March 1918", text: "In Oklahoma. He grew up in Detroit." }

@@ -15,10 +15,6 @@ records:
   - { art: l-time, title: "Booker Little", date: 1960-04-13, sessions: "13 and 15 April 1960", issue: "Time S/2011, 1960", shop: 4204393, discogs: release/4204393, text: "A quartet record with Scott LaFaro on bass and Roy Haynes on drums." }
   - { art: g-outfront, title: "Out Front", date: 1961-03-17, issue: "Candid 8027, 1961", discogs: master/314400, text: "Little wrote and arranged all the music. With Eric Dolphy, Julian Priester, Don Friedman and Max Roach." }
 
-live:
-  - { art: l-little-newport, title: "Newport", date: 1958-07-06, text: "He is twenty, and the band has a tuba instead of a piano." }
-  - { art: l-dolphy-2, title: "The Five Spot", date: 1961-07-16, text: "The quintet Dolphy led with Booker Little, recorded for Prestige at the Five Spot in New York." }
-
 guest:
   - { art: x-chicago, title: "On the Chicago Scene", by: "Max Roach", date: 1958-06-03, issue: "EmArcy MG 36132, 1958", shop: 4337783, discogs: release/4337783, text: "With the young Booker Little on trumpet and George Coleman on tenor. There is no piano on most of it." }
   - { art: x-newport, title: "At Newport", by: "Max Roach", date: 1958-07-06, issue: "EmArcy MG 36140, 1958", shop: 7198829, discogs: release/7198829, text: "Ray Draper's tuba takes the place of the piano. Recorded at the festival." }

@@ -24,12 +24,10 @@ records:
   - { art: n-michelle, title: "Plays Michelle", date: 1966-04-13, sessions: "13 and 14 April 1966", issue: "Impulse! A-9113, 1966", discogs: master/464561, text: "Pop songs for a studio band, with his soprano sax up front." }
   - { art: n-sound, title: "Sound Pieces", date: 1966-09-07, sessions: "7, 27 and 28 September 1966", issue: "Impulse! A-9129, 1967", discogs: master/512645, text: "One side with a big orchestra, the other with a quartet." }
   - { art: n-dream, title: "The Kennedy Dream", date: 1967-02-16, sessions: "16 and 17 February 1967", issue: "Impulse! A-9144, 1967", discogs: master/621987, text: "A tribute to John F. Kennedy with his recorded voice between the pieces." }
+  - { art: v-losangeles, title: "Live from Los Angeles", date: 1967-06-02, sessions: "2 to 4 June 1967", issue: "Impulse! AS-9153, 1967", discogs: master/287823, text: "A big band at Marty's on the Hill, a small club." }
   - { art: n-black, title: "Black, Brown and Beautiful", date: 1969-10, issue: "Flying Dutchman FDS 116, 1970", discogs: master/304230, text: "Written in memory of Martin Luther King Jr." }
-
-live:
-  - { art: l-nelson-la, title: "Marty's on the Hill", date: 1967-06-02, when: "2 to 4 June 1967", text: "A big band at a small club, recorded as Live from Los Angeles." }
-  - { art: l-nelson-berlin, title: "Berlin", date: 1970-11-05, text: "His Berlin Dialogue for Orchestra is played for the first time at the jazz festival." }
-  - { art: l-nelson-montreux, title: "Montreux", date: 1971-06-18, text: "Swiss Suite with a big band. Gato Barbieri and Eddie Vinson are the soloists." }
+  - { art: v-berlindialogue, title: "Berlin Dialogue for Orchestra", date: 1970-11-05, issue: "Flying Dutchman FD-10134, 1971", discogs: master/633521, text: "A suite about the divided city, played for the first time at the Berlin jazz festival." }
+  - { art: v-swiss, title: "Swiss Suite", date: 1971-06-18, issue: "Flying Dutchman FD-10149, 1972", discogs: "search/?q=Oliver+Nelson+Swiss+Suite&type=master", text: "Live in Montreux with a big band. Gato Barbieri and Eddie Vinson are the soloists." }
 
 guest:
   - { art: g-bashin, title: "Bashin': The Unpredictable Jimmy Smith", by: "Jimmy Smith", date: 1962-03-26, when: "26 and 28 March 1962", issue: "Verve V6-8474, 1962", discogs: "search/?q=Jimmy+Smith+Bashin%27++The+Unpredictable+Jimmy+Smith&type=master", text: "Nelson wrote the big-band side. Walk on the Wild Side was a hit, and led to a lot of studio work for him." }

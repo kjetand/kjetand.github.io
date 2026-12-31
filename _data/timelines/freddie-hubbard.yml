@@ -21,16 +21,12 @@ records:
   - { art: f-body, title: "The Body & the Soul", date: 1963-03-08, sessions: "8 and 11 March, 2 May 1963", issue: "Impulse! A-38, 1964", discogs: master/266335, text: "Orchestra and strings arranged by Wayne Shorter." }
   - { art: f-breaking, title: "Breaking Point!", date: 1964-05-07, issue: "Blue Note BLP 4172, 1964", discogs: master/195759, text: "The first record by his own working band." }
   - { art: f-blue, title: "Blue Spirits", date: 1965-02-19, sessions: "19 and 26 February 1965, 5 March 1966", issue: "Blue Note BLP 4196, 1967", discogs: master/177608, text: "Larger bands with Joe Henderson, Hank Mobley and Harold Mabern." }
+  - { art: v-cookers, title: "The Night of the Cookers, Vol. 1", date: 1965-04-09, sessions: "9 and 10 April 1965", issue: "Blue Note BLP 4207, 1965", discogs: master/333603, text: "A trumpet battle with Lee Morgan at Club La Marchal in Brooklyn." }
   - { art: f-backlash, title: "Backlash", date: 1966-10-19, sessions: "19 and 24 October 1966", issue: "Atlantic SD 1477, 1967", discogs: master/72301, text: "The first recording of Little Sunflower." }
   - { art: f-clay, title: "Red Clay", date: 1970-01-27, sessions: "27 to 29 January 1970", issue: "CTI CTI 6001, 1970", discogs: master/72319, text: "With Joe Henderson, Herbie Hancock, Ron Carter and Lenny White." }
   - { art: f-straight, title: "Straight Life", date: 1970-11-16, issue: "CTI CTI 6007, 1971", discogs: "search/?q=Freddie+Hubbard+Straight+Life&type=master", text: "Two long jams and a ballad with George Benson on guitar." }
   - { art: f-first, title: "First Light", date: 1971-09-14, sessions: "14 to 16 September 1971", issue: "CTI CTI 6013, 1971", discogs: master/72355, text: "Strings by Don Sebesky. It won him a Grammy." }
-
-live:
-  - { art: l-hubbard-cookers, title: "Night of the Cookers", date: 1965-04-09, when: "9 and 10 April 1965", text: "A trumpet battle with Lee Morgan in a Brooklyn club, on two Blue Note LPs." }
-  - { art: l-hubbard-bowl, title: "Hollywood Bowl", date: 1972-07-30, text: "The whole label on one stage." }
-  - { art: l-vsop76, title: "V.S.O.P.", date: 1976-06-29, text: "A Herbie Hancock evening at the Newport festival in New York. Hubbard stands in for Miles Davis in the old quintet." }
-  - { art: l-hubbard-keystone, title: "Keystone Korner", date: 1981-11-27, text: "With Joe Henderson and Bobby Hutcherson." }
+  - { art: v-keystonebop, title: "Keystone Bop", date: 1981-11, sessions: "November 1981", issue: "Fantasy F-9615, 1982", discogs: master/259321, text: "Live in San Francisco with Joe Henderson and Bobby Hutcherson." }
 
 guest:
   - { art: outward, title: "Outward Bound", by: "Eric Dolphy", date: 1960-04-01, issue: "New Jazz 8236, 1960", shop: 2973552, discogs: release/2973552, text: "The debut as a leader, with Freddie Hubbard, Jaki Byard, George Tucker and Roy Haynes." }
@@ -43,6 +39,8 @@ guest:
   - { art: e-empyrean, title: "Empyrean Isles", by: "Herbie Hancock", date: 1964-06-17, issue: "Blue Note BLP 4175, 1964", discogs: master/47777, text: "Cantaloupe Island is on it." }
   - { art: e-maiden, title: "Maiden Voyage", by: "Herbie Hancock", date: 1965-03-17, issue: "Blue Note BLP 4195, 1965", discogs: master/47828, text: "With Freddie Hubbard, George Coleman, Ron Carter and Tony Williams." }
   - { art: ascension, title: "Ascension", by: "John Coltrane", date: 1965-06-28, issue: "Impulse! A-95, 1966", discogs: master/32364, text: "Eleven musicians, among them Freddie Hubbard, Archie Shepp and Pharoah Sanders, in one long piece." }
+  - { art: v-ctibowl, title: "CTI Summer Jazz at the Hollywood Bowl", by: "Various artists", date: 1972-07-30, issue: "CTI 7076, 1977", discogs: master/365561, text: "The whole label on one stage. The three LPs came out five years later." }
+  - { art: v-vsop, title: "V.S.O.P.", by: "Herbie Hancock", date: 1976-06-29, issue: "Columbia PG 34688, 1977", discogs: master/47927, text: "An evening with three of his bands. Freddie Hubbard stands in for Miles Davis in the old quintet." }
 
 milestones:
   - { title: "Born in Indianapolis", date: 1958-01, when: "7 April 1938", text: "He played with the Montgomery brothers as a teenager." }

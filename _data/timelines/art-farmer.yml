@@ -13,6 +13,7 @@ eras:
 
 records:
   - { art: af-septet, title: "The Art Farmer Septet", date: 1953-07-02, sessions: "2 July 1953 and 7 June 1954", issue: "Prestige PRLP 7031, 1956", discogs: master/418373, text: "Work of Art, with arrangements by Quincy Jones and Gigi Gryce." }
+  - { art: v-stockholm, title: "With the Swedish All Stars", date: 1953-09-15, issue: "Prestige PRLP 167, 1954", discogs: release/10343700, text: "On tour with Lionel Hampton, the two trumpeters slip out to record, although Hampton had forbidden it. Quincy Jones wrote the arrangements." }
   - { art: two, title: "2 Trumpets", date: 1956-08-03, issue: "Prestige PRLP 7062, 1957", shop: 4976202, discogs: release/4976202, text: "Shared with Donald Byrd. Jackie McLean joins them on the fast tunes, and each trumpeter gets a ballad to himself." }
   - { art: af-market, title: "Farmer's Market", date: 1956-11-23, issue: "New Jazz NJLP 8203, 1958", discogs: master/258192, text: "With Hank Mobley and Kenny Drew. His twin brother Addison plays bass." }
   - { art: af-portrait, title: "Portrait of Art Farmer", date: 1958-04-19, sessions: "19 April and 1 May 1958", issue: "Contemporary C 3554, 1958", discogs: master/531172, text: "A quartet with Hank Jones and Roy Haynes." }
@@ -28,13 +29,8 @@ records:
   - { art: af-half, title: "Live at the Half-Note", date: 1963-12-05, sessions: "5 to 7 December 1963", issue: "Atlantic 1421, 1964", discogs: master/540162, text: "The same quartet, with Steve Swallow and Walter Perkins." }
   - { art: af-sweden, title: "To Sweden with Love", date: 1964-04-28, sessions: "28 and 30 April 1964", issue: "Atlantic 1430, 1964", discogs: master/301287, text: "Swedish folk songs, recorded in Stockholm." }
   - { art: af-softly, title: "Sing Me Softly of the Blues", date: 1965-03-12, sessions: "12, 16 and 30 March 1965", issue: "Atlantic 1442, 1965", discogs: master/361792, text: "Tunes by Carla Bley, with Steve Kuhn on piano." }
+  - { art: v-boomers, title: "At Boomers", date: 1976-05-14, sessions: "14 and 15 May 1976", issue: "East Wind EW-8042, 1976", discogs: "search/?q=Art+Farmer+At+Boomers&type=master", text: "Live in New York with Clifford Jordan and Cedar Walton." }
   - { art: af-crawl, title: "Crawl Space", date: 1977-01, issue: "CTI 7073, 1977", discogs: master/120760, text: "With Dave Grusin and Eric Gale." }
-
-live:
-  - { art: l-brown-stock, title: "Stockholm", date: 1953-09-15, text: "On tour with Lionel Hampton he slips out to record with Art Farmer and Swedish musicians, although Hampton had forbidden it." }
-  - { art: l-farmer-newport, title: "Newport", date: 1958-07-05, text: "You can see him in the film Jazz on a Summer's Day." }
-  - { art: l-fivespot59, title: "Five Spot", date: 1959-11-17, text: "The quartet comes to New York and splits the town in two. The Jazztet shares the bill. Two weeks became more than two months." }
-  - { art: l-farmer-boomers, title: "Boomers", date: 1976-05-14, text: "With Clifford Jordan and Cedar Walton." }
 
 guest:
   - { art: s-stylings, title: "The Stylings of Silver", by: "Horace Silver", date: 1957-05-08, issue: "Blue Note BLP 1562, 1957", shop: 8476532, discogs: release/8476532, text: "With Art Farmer, Hank Mobley and Teddy Kotick." }

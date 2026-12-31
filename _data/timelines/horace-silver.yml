@@ -18,20 +18,17 @@ records:
   - { art: g-silver, title: "6 Pieces of Silver", date: 1956-11-10, issue: "Blue Note BLP 1539, 1956", discogs: master/155013, text: "The album with “Señor Blues”, his first hit with a band of his own." }
   - { art: s-stylings, title: "The Stylings of Silver", date: 1957-05-08, issue: "Blue Note BLP 1562, 1957", shop: 8476532, discogs: release/8476532, text: "With Art Farmer, Hank Mobley and Teddy Kotick." }
   - { art: s-further, title: "Further Explorations", date: 1958-01-13, issue: "Blue Note BLP 1589, 1958", discogs: master/239850, text: "Art Farmer again, now with Clifford Jordan on tenor." }
+  - { art: v-silvernewport, title: "Live at Newport '58", date: 1958-07-06, issue: "Blue Note, 2008", discogs: master/431899, text: "With Louis Smith on trumpet. The tape was found and released fifty years later." }
   - { art: s-finger, title: "Finger Poppin'", date: 1959-01-31, issue: "Blue Note BLP 4008, 1959", discogs: master/155006, text: "The first record by the classic quintet with Blue Mitchell and Junior Cook." }
   - { art: s-blowin, title: "Blowin' the Blues Away", date: 1959-08-29, sessions: "29 and 30 August, 13 September 1959", issue: "Blue Note BLP 4017, 1959", shop: 1186962, discogs: release/1186962, text: "Sister Sadie and Peace on the same album. The sleeve drawing is by Paula Donohue." }
   - { art: s-scope, title: "Horace-Scope", date: 1960-07-08, sessions: "8 and 9 July 1960", issue: "Blue Note BLP 4042, 1960", discogs: master/155016, text: "Strollin' and Nica's Dream." }
+  - { art: v-doin, title: "Doin' the Thing", date: 1961-05-19, sessions: "19 and 20 May 1961", issue: "Blue Note BLP 4076, 1961", discogs: master/155011, text: "The quintet in the basement of the Village Gate. Filthy McNasty comes from here." }
   - { art: s-tokyo, title: "The Tokyo Blues", date: 1962-07-13, sessions: "13 and 14 July 1962", issue: "Blue Note BLP 4110, 1962", discogs: master/229234, text: "Written after a tour of Japan." }
   - { art: s-serenade, title: "Silver's Serenade", date: 1963-05-07, sessions: "7 and 8 May 1963", issue: "Blue Note BLP 4131, 1963", discogs: master/344555, text: "The last full album by the quintet with Mitchell and Cook." }
   - { art: s-song, title: "Song for My Father", date: 1964-10-26, sessions: "October 1963 to October 1964", issue: "Blue Note BLP 4185, 1965", discogs: master/155008, text: "The man on the sleeve is his father, John Tavares Silva from Cape Verde." }
   - { art: s-verdean, title: "The Cape Verdean Blues", date: 1965-10-01, sessions: "1 and 22 October 1965", issue: "Blue Note BLP 4220, 1966", discogs: master/155017, text: "With Woody Shaw and Joe Henderson, and J. J. Johnson on one side." }
   - { art: s-jody, title: "The Jody Grind", date: 1966-11-02, sessions: "2 and 23 November 1966", issue: "Blue Note BST 84250, 1967", discogs: master/393780, text: "With Woody Shaw and Tyrone Washington." }
   - { art: s-sister, title: "Serenade to a Soul Sister", date: 1968-02-23, sessions: "23 February and 29 March 1968", issue: "Blue Note BST 84277, 1968", discogs: master/155007, text: "With Stanley Turrentine on one side and Bennie Maupin on the other." }
-
-live:
-  - { art: l-silver-newport, title: "Newport", date: 1958-07-06, text: "With Louis Smith on trumpet. The tape was found and released fifty years later." }
-  - { art: l-silver-gate, title: "Village Gate", date: 1961-05-19, when: "19 and 20 May 1961", text: "The quintet in the basement on Bleecker Street, recorded as Doin' the Thing." }
-  - { art: l-silver-tokyo, title: "Tokyo", date: 1962-01, text: "The Japanese tour that gave him The Tokyo Blues." }
 
 guest:
   - { art: b-birdland, title: "A Night at Birdland, Vol. 1", by: "Art Blakey", date: 1954-02-21, issue: "Blue Note BLP 5037, 1954", shop: 4293538, discogs: release/4293538, text: "Clifford Brown, Lou Donaldson, Horace Silver and Curly Russell, introduced by Pee Wee Marquette." }

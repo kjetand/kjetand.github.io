@@ -22,19 +22,10 @@ records:
   - { title: The Tenor Scene, date: 1961-01-06, issue: "Prestige PRLP 7191, 1961", art: tenor, shop: 2943978, discogs: release/2943978, text: "Live with Eddie “Lockjaw” Davis at Minton's Playhouse. The same night filled three more albums." }
   - { title: Change of Pace, date: 1961-02-07, sessions: "7 and 16 February 1961", issue: "Riverside RLP 368, 1961", art: change, discogs: master/850701, text: "An unusual band: Julius Watkins on French horn, two basses and drums." }
   - { title: Blues for Harvey, date: 1973-07-04, sessions: "4–5 July 1973", issue: "SteepleChase SCS-1004, 1973", art: harvey, discogs: master/534747, text: "Live at Jazzhus Montmartre in Copenhagen with Kenny Drew, Mads Vinding and Ed Thigpen." }
+  - { art: v-griffintokyo, title: "Live in Tokyo", date: 1976-04-23, issue: "Philips, 1976", discogs: master/513356, text: "With Horace Parlan on piano." }
   - { title: Return of the Griffin, date: 1978-10-17, issue: "Galaxy GXY-5117, 1979", art: return, discogs: master/458091, text: "Made on his first visit home in fifteen years, with Ronnie Mathews, Ray Drummond and Keith Copeland." }
-
-live:
-  - { art: l-griffin-0, title: Five Spot, date: 1958-08-07, text: "With Thelonious Monk's quartet in New York. It became two albums, Thelonious in Action and Misterioso." }
-  - { art: l-griffin-1, title: Minton's, date: 1961-01-06, text: "With Eddie “Lockjaw” Davis at the club in Harlem. The tapes filled four Prestige albums." }
-  - { art: l-griffin-2, title: Tsubo, date: 1962-06-25, text: "A guest with Wes Montgomery at the club in Berkeley, California." }
-  - { art: l-griffin-3, title: Edenville, date: 1964-08-08, sessions: "8–14 August 1964", when: August 1964, text: "A week by the sea in Normandy with Bud Powell, taped by a friend." }
-  - { art: l-griffin-4, title: Montmartre, date: 1973-07-04, text: "Two nights in Copenhagen, released as Blues for Harvey." }
-  - { art: l-griffin-5, title: Montreux, date: 1975-07-16, text: "With Dizzy Gillespie's Big 7 at the festival in Switzerland." }
-  - { art: l-griffin-6, title: Tokyo, date: 1976-05, when: "1976", text: "A concert released on Philips as Live in Tokyo." }
-  - { art: l-griffin-7, title: Carnegie Hall, date: 1978-09, when: "1978", text: "Back in the United States together with Dexter Gordon." }
-  - { art: l-griffin-8, title: New York, date: 1979-07-06, text: "Two nights in July, released as NYC Underground." }
-  - { art: l-griffin-9, title: Montmartre again, date: 1984-07, text: "Another meeting with Lockjaw Davis in Copenhagen, released as Tough Tenors Back Again!" }
+  - { art: v-underground, title: "NYC Underground", date: 1979-07-06, sessions: "6 and 7 July 1979", issue: "Galaxy GXY-5132, 1981", discogs: "search/?q=Johnny+Griffin+NYC+Underground&type=master", text: "Two nights at the Village Vanguard." }
+  - { art: v-backagain, title: "Tough Tenors Back Again!", date: 1984-07-10, issue: "Storyville, 1984", discogs: release/12935887, text: "Another meeting with Lockjaw Davis, at the Montmartre in Copenhagen." }
 
 guest:
   - { art: g-tunisia, title: A Night in Tunisia, by: Art Blakey, date: 1957-04-02, issue: "Vik, 1958", discogs: master/345885, text: "Griffin was in the Jazz Messengers for a few months in 1957." }
@@ -43,11 +34,15 @@ guest:
   - { art: g-chicago, title: The Chicago Sound, by: Wilbur Ware, date: 1957-10-16, issue: "Riverside RLP 12-252, 1957", discogs: master/291040, text: "The bassist's own album, full of musicians from Griffin's home town." }
   - { art: g-misterioso, title: Misterioso, by: Thelonious Monk, date: 1958-08-07, issue: "Riverside RLP 12-279, 1958", discogs: master/214903, text: "Live at the Five Spot, with the Chirico painting on the sleeve." }
   - { art: g-big6, title: Big 6, by: Blue Mitchell, date: 1958-07-02, issue: "Riverside, 1958", discogs: master/462857, text: "The trumpeter's first album as a leader." }
+  - { art: p-action, title: "Thelonious in Action", by: "Thelonious Monk", date: 1958-08-07, issue: "Riverside RLP 12-262, 1958", discogs: master/178128, text: "Live at the Five Spot, where Griffin had taken over from John Coltrane in the quartet." }
   - { art: g-dracula, title: Blues for Dracula, by: Philly Joe Jones, date: 1958-09-17, issue: "Riverside RLP 12-282, 1958", discogs: master/364359, text: "The drummer opens the album with his Dracula imitation." }
   - { art: g-fullhouse, title: Full House, by: Wes Montgomery, date: 1962-06-25, issue: "Riverside, 1962", discogs: master/178131, text: "Live in Berkeley with Wynton Kelly, Paul Chambers and Jimmy Cobb." }
+  - { art: v-hothouse, title: "Hot House", by: "Bud Powell", date: 1964-08-08, sessions: "August 1964", issue: "Fontana, 1966", discogs: "search/?q=Bud+Powell+Hot+House&type=master", text: "With Bud Powell during a week by the sea in Normandy, taped by a friend." }
   - { art: g-saxnoend, title: Sax No End, by: Clarke–Boland Big Band, date: 1967-06-18, issue: "SABA SB 15138, 1967", discogs: master/179300, text: "Griffin was in Kenny Clarke and Francy Boland's European big band from 1967 to 1969." }
   - { art: g-allsmiles, title: All Smiles, by: Clarke–Boland Big Band, date: 1968-05-13, issue: "MPS 15214, 1968", discogs: master/289443, text: "Standards for big band, recorded in Cologne." }
+  - { art: v-big7, title: "The Dizzy Gillespie Big 7 at Montreux", by: "Dizzy Gillespie", date: 1975-07-16, issue: "Pablo 2310 749, 1975", discogs: "search/?q=Dizzy+Gillespie+The+Dizzy+Gillespie+Big+7+at+Montreux&type=master", text: "Two tenors, Johnny Griffin and Eddie “Lockjaw” Davis, with Milt Jackson on vibes." }
   - { art: g-midtown, title: A Little New York Midtown Music, by: Nat Adderley, date: 1978-09-18, issue: "Galaxy GXY-5120, 1979", discogs: master/270349, text: "Twenty years after they first recorded together." }
+  - { art: v-dexcarnegie, title: "Live at Carnegie Hall", by: "Dexter Gordon", date: 1978-09-23, issue: "Columbia, 1998", discogs: master/706677, text: "Griffin comes on as a guest for two tunes." }
   - { art: g-looklisten, title: Look Stop Listen, by: Dameronia, date: 1983-07-11, issue: "Uptown, 1983", discogs: master/838237, text: "Philly Joe Jones's band playing the music of Tadd Dameron." }
   - { art: g-frenchcooking, title: French Cooking, by: Paris Reunion Band, date: 1985-06, when: "1985", issue: "Sonet", discogs: master/667544, text: "With Nathan Davis, Woody Shaw, Dizzy Reece and Slide Hampton." }
 

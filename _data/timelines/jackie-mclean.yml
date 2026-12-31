@@ -25,11 +25,8 @@ records:
   - { art: j-time, title: "It's Time!", date: 1964-08-05, issue: "Blue Note BLP 4179, 1965", discogs: master/266483, text: "With Charles Tolliver, on one of his first record dates. The sleeve is made of exclamation marks." }
   - { art: j-gospel, title: "New and Old Gospel", date: 1967-03-24, issue: "Blue Note BST 84262, 1968", shop: 2344617, discogs: release/2344617, text: "Ornette Coleman plays trumpet all the way through." }
   - { art: j-demon, title: "Demon's Dance", date: 1967-12-22, issue: "Blue Note BST 84345, 1970", discogs: master/345301, text: "The last of his Blue Note sessions, with Woody Shaw and Jack DeJohnette." }
+  - { art: v-mcleanmont, title: "Live at Montmartre", date: 1972-08-05, issue: "SteepleChase SCS-1001, 1972", discogs: "search/?q=Jackie+McLean+Live+at+Montmartre&type=master", text: "With Kenny Drew in Copenhagen. The very first record on the SteepleChase label." }
   - { art: g-meeting, title: "The Meeting", date: 1973-07-20, sessions: "20 and 21 July 1973", issue: "SteepleChase SCS-1006, 1974", discogs: master/326938, text: "Live at the Montmartre in Copenhagen, side by side with Dexter Gordon." }
-
-live:
-  - { art: l-mclean-connection, title: "The Connection", date: 1959-07-15, text: "He plays and acts in Jack Gelber's play about addicts waiting for their dealer." }
-  - { art: l-mclean-mont, title: "Montmartre", date: 1972-08-05, text: "Live at Montmartre with Kenny Drew, the start of his years with SteepleChase." }
 
 guest:
   - { art: m-quintsext, title: "Quintet / Sextet", by: "Miles Davis", date: 1955-08-05, issue: "Prestige PRLP 7034, 1956", discogs: release/1966614, text: "With Milt Jackson and, on two tracks, Jackie McLean." }

@@ -23,18 +23,6 @@ records:
   - { title: If, date: 1976-06, when: "1976", issue: "Tomorrow International TMI 1001, 1976", art: if, discogs: master/206511, text: "Jazz-funk on his own label, with George Caldwell, Abraham Laboriel, Dave Palamar and Willie Amoaku." }
   - { title: London by Night, date: 1987-06, when: "1987", issue: "Hot House, 1987", art: london, discogs: master/511281, text: "With old friends from the European years: Dusko Goykovich, Kenny Drew, Jimmy Woode and Al Levitt." }
 
-live:
-  - { art: l-davis-0, title: Club Saint-Germain, date: 1962-09, when: 1962–63, text: "About a year in Kenny Clarke's group at the club in Paris." }
-  - { art: l-chat-1964, title: Chat Qui Pêche, date: 1964-05, when: Spring 1964, text: "With Eric Dolphy and Donald Byrd. Davis remembered daily rehearsals, and playing every night from ten until four in the morning." }
-  - { art: l-davis-2, title: Champs-Élysées, date: 1965-02-09, text: "A radio concert in the theatre on the Champs-Élysées. One track is on the 2018 album Live in Paris." }
-  - { art: l-davis-3, title: Jazz Messengers, date: 1965-03, when: "1965", text: "Tours Europe with Art Blakey, filling in for Wayne Shorter. Blakey offers him a steady job, but Davis stays in Paris with his family." }
-  - { art: l-davis-4, title: Studio 105, date: 1966-11-19, text: "At the Maison de la Radio in Paris, with the Georges Arvanitas Trio." }
-  - { art: l-davis-5, title: Musée d'Art Moderne, date: 1967-10-22, text: "Another radio concert with the Arvanitas trio, at the museum of modern art in Paris." }
-  - { art: l-davis-6, title: Montreux, date: 1970-06, when: "1970", text: "At the jazz festival with the sextet he led with the Belgian saxophonist Etienne Verschueren." }
-  - { art: l-montreux-1973, title: Montreux with Byrd, date: 1973-07-05, text: "In Donald Byrd's ten-piece band. Blue Note did not release the tape until 2022." }
-  - { art: l-davis-8, title: Paris Reunion Band, date: 1985-06, when: 1985–89, text: "Davis brings together Americans who had lived in Europe: Johnny Griffin, Woody Shaw, Joe Henderson, Nat Adderley, Kenny Drew and others." }
-  - { art: l-davis-9, title: Berlin, date: 1988-06, when: "1988", text: "The Paris Reunion Band at Jazzbühne in East Berlin, released on Amiga." }
-
 guest:
   - { art: g-unrealized, title: Unrealized Tapes, by: Eric Dolphy, date: 1964-06-11, issue: "West Wind, 1988", discogs: master/233262, text: "A Paris radio session with Donald Byrd, eighteen days before Dolphy died." }
   - { art: g-inparis, title: In Paris, by: Larry Young, date: 1965-02, when: 1964–65, issue: "Resonance, 2016", discogs: master/973156, text: "Radio recordings from December 1964 to February 1965. Woody Shaw and Billy Brooks are in the band." }
@@ -44,8 +32,10 @@ guest:
   - { art: g-souleyes, title: Soul Eyes, by: Benny Bailey, date: 1968-01-11, issue: "SABA SB 15158, 1968", discogs: master/600610, text: "Live at the Domicile in Munich, with Mal Waldron and Jimmy Woode." }
   - { art: g-hampton, title: Sextet, by: Slide Hampton, date: 1968-06, when: "1968", issue: "LRC", discogs: release/6530737, text: "With Dave Pike, Hampton Hawes, Henri Texier and Daniel Humair." }
   - { art: g-communications, title: Communications Network, by: Clifford Thornton, date: 1972-06, when: "1972", issue: "Third World", discogs: release/1244302, text: "Davis plays on “Festivals and Funerals”." }
+  - { art: v-byrdmontreux, title: "Live: Cookin' with Blue Note at Montreux", by: "Donald Byrd", date: 1973-07-05, issue: "Blue Note, 2022", discogs: "search/?q=Donald+Byrd+Live%3A+Cookin%27+with+Blue+Note+at+Montreux&type=master", text: "Davis plays saxophones in the ten-piece band. The tape stayed in the vault for almost fifty years." }
   - { art: g-frenchcooking, title: French Cooking, by: Paris Reunion Band, date: 1985-06, when: "1985", issue: "Sonet" , discogs: master/667544, text: "With Woody Shaw, Dizzy Reece, Slide Hampton and Johnny Griffin." }
   - { art: g-forklook, title: For Klook, by: Paris Reunion Band, date: 1986-06, when: "1986", issue: "Sonet", discogs: release/4336002, text: "Klook was the nickname of Kenny Clarke, who died in 1985." }
+  - { art: v-jazzbuhne, title: "Jazzbühne Berlin '88", by: "Paris Reunion Band", date: 1988-06-04, issue: "Amiga 8 56 418, 1989", discogs: release/2507804, text: "Live in East Berlin, with Joe Henderson, Woody Shaw and Nat Adderley among the guests." }
   - { art: g-rootssax, title: Salutes the Saxophone, by: Roots, date: 1991-06, when: "1991", issue: "In + Out", discogs: master/673329, text: "Two volumes with Arthur Blythe, Chico Freeman, Sam Rivers and Don Pullen." }
   - { art: g-stablemates, title: Stablemates, by: Roots, date: 1992-06, when: "1992", issue: "In + Out", discogs: release/1564548, text: "The four saxophones again, now with Idris Muhammad on drums." }
 

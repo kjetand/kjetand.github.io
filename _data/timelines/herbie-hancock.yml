@@ -25,21 +25,21 @@ records:
   - { art: e-head, title: "Head Hunters", date: 1973-09, issue: "Columbia KC 32731, 1973", discogs: master/19493, text: "Chameleon. It became one of the best-selling jazz albums ever." }
   - { art: e-thrust, title: "Thrust", date: 1974-08, issue: "Columbia PC 32965, 1974", discogs: master/47917, text: "With Mike Clark on drums. Butterfly and Actual Proof." }
   - { art: e-manchild, title: "Man-Child", date: 1975, sessions: "1974 and 1975", issue: "Columbia PC 33812, 1975", discogs: master/47832, text: "Funk with guitars and horns." }
+  - { art: v-vsop, title: "V.S.O.P.", date: 1976-06-29, issue: "Columbia PG 34688, 1977", discogs: master/47927, text: "An evening with three of his bands. Freddie Hubbard stands in for Miles Davis in the old quintet." }
+  - { art: v-evening, title: "An Evening with Hancock & Corea", date: 1978-02, sessions: "February 1978", issue: "Columbia PC2 35663, 1978", discogs: master/57012, text: "From a tour with two grand pianos and no amplifiers." }
   - { art: e-shock, title: "Future Shock", date: 1983, issue: "Columbia FC 38814, 1983", discogs: master/19473, text: "Rockit brought scratching to television all over the world." }
-
-live:
-  - { art: l-m-antibes, title: "Antibes", date: 1963-07, when: "July 1963", text: "The new rhythm section in the south of France, with George Coleman on tenor." }
-  - { art: l-m-plugged, title: "Plugged Nickel", date: 1965-12-22, when: "22 and 23 December 1965", text: "Two nights with the second quintet in a small Chicago club." }
-  - { art: l-vsop76, title: "V.S.O.P.", date: 1976-06-29, text: "A Herbie Hancock evening at the Newport festival in New York. Hubbard stands in for Miles Davis in the old quintet." }
-  - { art: l-corea-hancock, title: "Two Pianos", date: 1978-02, text: "He and Hancock tour with two grand pianos and no amplifiers." }
-  - { art: l-hancock-grammy, title: "Rockit", date: 1984-02-28, text: "Dancing robots and a turntable on American prime-time television." }
 
 guest:
   - { art: royal, title: "Royal Flush", by: "Donald Byrd", date: 1961-09-21, issue: "Blue Note BLP 4101, 1962", discogs: master/38849, text: "Herbie Hancock's debut on Blue Note, with Pepper Adams, Butch Warren and Billy Higgins." }
   - { art: f-tones, title: "Hub-Tones", by: "Freddie Hubbard", date: 1962-10-10, issue: "Blue Note BLP 4115, 1963", discogs: master/72373, text: "With James Spaulding and Herbie Hancock." }
   - { art: persp, title: "A New Perspective", by: "Donald Byrd", date: 1963-01-12, issue: "Blue Note BLP 4124, 1964", discogs: master/38957, text: "A septet and eight singers, arranged by Duke Pearson. “Cristo Redentor” became the best known track." }
+  - { art: v-illinois, title: "The Illinois Concert", by: "Eric Dolphy", date: 1963-03-10, issue: "Blue Note, 1999", discogs: master/287333, text: "At the University of Illinois. Hancock is 22 and has just made his own first album." }
   - { art: m-steps, title: "Seven Steps to Heaven", by: "Miles Davis", date: 1963-04-16, when: "16 April to 14 May 1963", issue: "Columbia CL 2051, 1963", discogs: master/65108, text: "Hancock, Ron Carter and Tony Williams appear with Miles Davis for the first time." }
+  - { art: v-ineurope, title: "In Europe", by: "Miles Davis", date: 1963-07-27, issue: "Columbia CL 2183, 1964", discogs: master/199015, text: "The festival in Antibes, with the new rhythm section of Hancock, Ron Carter and Tony Williams and George Coleman on tenor." }
+  - { art: v-valentine, title: "My Funny Valentine", by: "Miles Davis", date: 1964-02-12, issue: "Columbia CL 2306, 1965", discogs: master/65094, text: "The ballads from one evening at Philharmonic Hall in New York." }
+  - { art: v-fourmore, title: "Four & More", by: "Miles Davis", date: 1964-02-12, issue: "Columbia CL 2453, 1966", discogs: master/198980, text: "The fast tunes from the same evening as My Funny Valentine." }
   - { art: m-esp, title: "E.S.P.", by: "Miles Davis", date: 1965-01-20, when: "20 to 22 January 1965", issue: "Columbia, 1965", discogs: master/62363, text: "The first studio album by the quintet with Wayne Shorter." }
+  - { art: v-plugged, title: "Live at the Plugged Nickel", by: "Miles Davis", date: 1965-12-22, sessions: "22 and 23 December 1965", issue: "Columbia C2 38266, 1982", discogs: master/62386, text: "Two nights in a small Chicago club, with the second quintet taking every tune apart." }
   - { art: u-happen, title: "Happenings", by: "Bobby Hutcherson", date: 1966-02-08, issue: "Blue Note BLP 4231, 1967", discogs: master/92909, text: "A quartet with Herbie Hancock, including Maiden Voyage." }
   - { art: m-smiles, title: "Miles Smiles", by: "Miles Davis", date: 1966-10-24, when: "24 and 25 October 1966", issue: "Columbia, 1967", discogs: master/65601, text: "Footprints and Freedom Jazz Dance, with the second quintet." }
   - { art: m-nefertiti, title: "Nefertiti", by: "Miles Davis", date: 1967-06-07, when: "7 June to 19 July 1967", issue: "Columbia, 1968", discogs: master/33067, text: "On the title track the horns repeat the tune while the rhythm section does the improvising." }

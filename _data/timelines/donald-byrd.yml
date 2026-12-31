@@ -13,7 +13,9 @@ eras:
   - { name: Later Years, from: 1983, to: 1994, color: e }
 
 records:
+  - { art: v-byrdjazz, title: "Byrd Jazz", date: 1955-08-23, issue: "Transition TRLP 5, 1956", discogs: master/358005, text: "A concert in his home town Detroit, with Yusef Lateef and Barry Harris." }
   - { title: 2 Trumpets, date: 1956-08-03, issue: "Prestige PRLP 7062, 1957", art: two, shop: 4976202, discogs: release/4976202, text: "Shared with Art Farmer. Jackie McLean joins them on the fast tunes, and each trumpeter gets a ballad to himself." }
+  - { art: v-newport57, title: "At Newport", date: 1957-07-05, issue: "Verve MG V-8238, 1957", discogs: master/289516, text: "The Jazz Lab he led with Gigi Gryce on one side, the Cecil Taylor Quartet on the other." }
   - { title: Byrd in Paris, date: 1958-10-22, issue: "Brunswick 87 903, 1958", art: paris, shop: 3761438, discogs: release/3761438, text: "A Wednesday evening at the Olympia with Bobby Jaspar, Walter Davis Jr., Doug Watkins and Art Taylor. On the sleeve Byrd is reading Le Figaro." }
   - { title: Off to the Races, date: 1958-12-21, issue: "Blue Note BLP 4007, 1959", art: races, discogs: master/38988, text: "His first album as a leader for Blue Note, with Jackie McLean, Pepper Adams, Wynton Kelly, Sam Jones and Art Taylor." }
   - { title: Fuego, date: 1959-10-04, issue: "Blue Note BLP 4026, 1960", art: fuego, shop: 464697, discogs: release/464697, text: "Byrd plays a pocket trumpet here. With Jackie McLean, Duke Pearson, Doug Watkins and Lex Humphries." }
@@ -26,26 +28,19 @@ records:
   - { title: A New Perspective, date: 1963-01-12, issue: "Blue Note BLP 4124, 1964", art: persp, discogs: master/38957, text: "A septet and eight singers, arranged by Duke Pearson. “Cristo Redentor” became the best known track." }
   - { title: Electric Byrd, date: 1970-05-15, issue: "Blue Note BST 84349, 1970", art: electric, discogs: master/38925, text: "Electric piano, flutes and Brazilian percussion, with Ron Carter, Airto Moreira and Hermeto Pascoal." }
   - { title: Black Byrd, date: 1972-04-03, sessions: "3–4 April and 24 November 1972", issue: "Blue Note BN-LA047-F, 1973", art: black, discogs: master/38881, text: "Jazz-funk produced by Larry Mizell. For many years it was the best-selling album on Blue Note." }
+  - { art: v-byrdmontreux, title: "Live: Cookin' with Blue Note at Montreux", date: 1973-07-05, issue: "Blue Note, 2022", discogs: "search/?q=Donald+Byrd+Live%3A+Cookin%27+with+Blue+Note+at+Montreux&type=master", text: "A ten-piece band with Nathan Davis on saxophones. The tape stayed in the vault for almost fifty years." }
   - { title: Places and Spaces, date: 1975-08-18, sessions: "18, 20 and 25 August 1975", issue: "Blue Note BN-LA549-G, 1975", art: places, discogs: master/38871, text: "Another album with the Mizell brothers, with horns, voices and synthesizer. Later a favourite source of samples." }
 
-live:
-  - { art: l-byrd-0, title: Byrd Jazz, date: 1955-08-23, text: "In his home town Detroit. The tape became one of his first albums, on the small Transition label." }
-  - { art: l-byrd-1, title: Café Bohemia, date: 1955-09, when: "1955", text: "In George Wallington's quintet at the club in Greenwich Village." }
-  - { art: l-byrd-2, title: Newport, date: 1957-07, when: "1957", text: "At the festival with the Jazz Lab, the group he led with the saxophonist Gigi Gryce." }
-  - { art: l-byrd-3, title: Five Spot, date: 1958-04, when: "1958", text: "With Pepper Adams at the club in New York. The album is called 10 to 4 at the 5 Spot." }
-  - { art: l-byrd-4, title: Olympia, date: 1958-10-22, text: "The Paris concert on Byrd in Paris and Parisian Thoroughfare." }
-  - { art: l-byrd-5, title: Town Hall, date: 1959-02-28, text: "In Thelonious Monk's ten-piece orchestra in New York." }
-  - { art: l-byrd-6, title: Half Note, date: 1960-11-11, text: "One night in Manhattan with Pepper Adams, enough for two Blue Note albums." }
-  - { art: l-chat-1964, title: Chat Qui Pêche, date: 1964-05, when: Spring 1964, text: "In Paris with Eric Dolphy and Nathan Davis." }
-  - { art: l-montreux-1973, title: Montreux, date: 1973-07-05, text: "A ten-piece band with Nathan Davis. Blue Note released the tape in December 2022, on what would have been Byrd's 90th birthday." }
-
 guest:
+  - { art: gw-boh, title: "Quintet at the Bohemia", by: "George Wallington", date: 1955-09-09, issue: "Progressive PLP 1001, 1955", discogs: "search/?q=George+Wallington+Quintet+at+the+Bohemia&type=master", text: "Live at the club in Greenwich Village, with Jackie McLean and Paul Chambers." }
   - { art: g-messengers, title: The Jazz Messengers, by: Art Blakey, date: 1956-04-06, issue: "Columbia CL 897, 1956", discogs: master/155022, text: "The Messengers with Hank Mobley, Horace Silver and Doug Watkins." }
   - { art: g-silver, title: 6 Pieces of Silver, by: Horace Silver, date: 1956-11-10, issue: "Blue Note BLP 1539, 1956", discogs: master/155013, text: "The album with “Señor Blues”." }
   - { art: g-rollins1, title: Volume 1, by: Sonny Rollins, date: 1956-12-16, issue: "Blue Note BLP 1542, 1957", discogs: master/225611, text: "Rollins's first album for Blue Note, with Wynton Kelly, Gene Ramey and Max Roach." }
   - { art: g-allnight, title: All Night Long, by: Kenny Burrell, date: 1956-12-28, issue: "Prestige PRLP 7073, 1957", shop: 1603958, discogs: release/1603958, text: "A long, relaxed jam session." }
   - { art: g-jazzlab, title: Jazz Lab, by: Gigi Gryce, date: 1957-02-04, issue: "Columbia CL 998, 1957", discogs: master/345282, text: "Led by Byrd and Gryce together." }
   - { art: lush, title: Lush Life, by: John Coltrane, date: 1958-01-10, issue: "Prestige PRLP 7188, 1961", shop: 4941040, discogs: release/4941040, text: "Byrd is on the long title track." }
+  - { art: v-tentofour, title: "10 to 4 at the 5 Spot", by: "Pepper Adams", date: 1958-04-15, issue: "Riverside RLP 12-265, 1958", discogs: master/324818, text: "Live in New York with Donald Byrd, Bobby Timmons, Doug Watkins and Elvin Jones." }
+  - { art: p-townhall, title: "Orchestra at Town Hall", by: "Thelonious Monk", date: 1959-02-28, issue: "Riverside RLP 12-300, 1959", discogs: master/200738, text: "Byrd plays in the tentet that turns Monk's piano pieces into music for a small big band." }
   - { art: g-newsoil, title: New Soil, by: Jackie McLean, date: 1959-05-02, issue: "Blue Note BLP 4013, 1959", discogs: master/347860, text: "Five months before the two made Fuego." }
   - { art: g-outworld, title: Out of This World, by: Pepper Adams, date: 1961-03-02, issue: "Warwick W 2041, 1961", discogs: master/350908, text: "The quintet with Adams. Herbie Hancock's first recording." }
   - { art: g-noroom, title: No Room for Squares, by: Hank Mobley, date: 1963-03-07, issue: "Blue Note BLP 4149, 1964", discogs: master/62800, text: "Byrd plays on the March session." }

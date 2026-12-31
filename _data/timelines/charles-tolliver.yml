@@ -17,17 +17,14 @@ records:
   - { art: c-loos, title: "Live at the Loosdrecht Jazz Festival", date: 1972-08-09, issue: "Strata-East SES 19740/1, 1973", shop: 1476947, discogs: release/1476947, text: "A double album from the Netherlands, with John Hicks on piano." }
   - { art: c-tokyo, title: "Live in Tokyo", date: 1973-12-07, issue: "Strata-East SES 19745, 1974", discogs: master/175052, text: "With Stanley Cowell, Clint Houston and Clifford Barbaro." }
   - { art: c-impact, title: "Impact", date: 1975-01-17, issue: "Strata-East SES 19757, 1975", discogs: master/411711, text: "A big band with strings." }
+  - { art: v-quasimodo, title: "Live in Berlin at the Quasimodo, Vol. 1", date: 1988-07, sessions: "21 and 22 July 1988", issue: "Strata-East, 1990", discogs: release/1976594, text: "The first of two albums from the Berlin club." }
   - { art: c-love, title: "With Love", date: 2006-06, issue: "Blue Note, 2007", discogs: master/854942, text: "The big band again, thirty years on." }
   - { art: c-emperor, title: "Emperor March", date: 2008-07, issue: "Half Note, 2009", discogs: "search/?q=Charles+Tolliver+Emperor+March&type=master", text: "The big band live at the Blue Note in New York." }
   - { art: c-connect, title: "Connect", date: 2019-11, issue: "Gearbox, 2020", discogs: "search/?q=Charles+Tolliver+Connect&type=master", text: "Recorded in London, with Binker Golding as a guest." }
 
-live:
-  - { art: l-tolliver-gate, title: "The New Wave in Jazz", date: 1965-03-28, text: "A benefit night for the Black Arts Repertory Theatre, recorded by Impulse!. His own Brilliant Corners is on the LP." }
-  - { art: l-tolliver-tokyo, title: "Tokyo", date: 1973-12-07, text: "Music Inc. in Japan, issued as Live in Tokyo." }
-  - { art: l-tolliver-berlin, title: "Quasimodo", date: 1988-07, text: "Two albums from the Berlin club." }
-
 guest:
   - { art: j-time, title: "It's Time!", by: "Jackie McLean", date: 1964-08-05, issue: "Blue Note BLP 4179, 1965", discogs: master/266483, text: "With Charles Tolliver, on one of his first record dates. The sleeve is made of exclamation marks." }
+  - { art: v-newwave, title: "The New Wave in Jazz", by: "Various artists", date: 1965-03-28, issue: "Impulse! A-90, 1965", discogs: master/199879, text: "A benefit night at the Village Gate for the Black Arts Repertory Theatre. Tolliver's own Brilliant Corners arrangement is played by the group with James Spaulding and Bobby Hutcherson." }
   - { art: s-sister, title: "Serenade to a Soul Sister", by: "Horace Silver", date: 1968-02-23, when: "23 February and 29 March 1968", issue: "Blue Note BST 84277, 1968", discogs: master/155007, text: "With Stanley Turrentine on one side and Bennie Maupin on the other." }
   - { art: x-members, title: "Members, Don't Git Weary", by: "Max Roach", date: 1968-06-25, when: "25 and 26 June 1968", issue: "Atlantic SD 1510, 1968", discogs: master/183533, text: "With Charles Tolliver, Gary Bartz and Stanley Cowell, all at the start of their careers." }
   - { art: i-lines, title: "Time Lines", by: "Andrew Hill", date: 2005, issue: "Blue Note, 2006", discogs: "search/?q=Andrew+Hill+Time+Lines&type=master", text: "Back on Blue Note for his last studio album, with Charles Tolliver." }

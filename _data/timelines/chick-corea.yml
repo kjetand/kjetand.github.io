@@ -14,28 +14,26 @@ records:
   - { art: k-tones, title: "Tones for Joan's Bones", date: 1966-11-30, sessions: "30 November and 1 December 1966", issue: "Vortex 2004, 1968", shop: 5417384, discogs: release/5417384, text: "His first album, with Woody Shaw and Joe Farrell." }
   - { art: k-sings, title: "Now He Sings, Now He Sobs", date: 1968-03-14, sessions: "14, 19 and 27 March 1968", issue: "Solid State SS 18039, 1968", shop: 12133853, discogs: release/12133853, text: "Trio with Miroslav Vitouš and Roy Haynes, a record that changed piano playing." }
   - { art: k-song, title: "The Song of Singing", date: 1970-04-07, sessions: "7 and 8 April 1970", issue: "Blue Note BST 84353, 1971", discogs: master/143631, text: "With Dave Holland and Barry Altschul, two-thirds of what became Circle." }
+  - { art: v-circle, title: "Paris-Concert", date: 1971-02-21, issue: "ECM 1018/19, 1972", discogs: master/217630, text: "Corea with Anthony Braxton, Dave Holland and Barry Altschul." }
   - { art: k-piano, title: "Piano Improvisations, Vol. 1", date: 1971-04-21, sessions: "21 and 22 April 1971", issue: "ECM 1014, 1971", discogs: master/289671, text: "Solo piano made in Oslo." }
   - { art: k-rtf, title: "Return to Forever", date: 1972-02-02, sessions: "2 and 3 February 1972", issue: "ECM 1022, 1972", discogs: master/123528, text: "With Flora Purim, Airto, Joe Farrell and Stanley Clarke." }
   - { art: k-feather, title: "Light as a Feather", date: 1972-10, issue: "Polydor PD 5525, 1973", discogs: master/41925, text: "Spain was first heard here." }
   - { art: k-crystal, title: "Crystal Silence", date: 1972-11-06, issue: "ECM 1024, 1973", discogs: master/9738, text: "Duets with Gary Burton, recorded in Oslo in a day." }
   - { art: k-leprechaun, title: "The Leprechaun", date: 1975, issue: "Polydor PD 6062, 1976", discogs: master/119938, text: "A fairy-tale concept album with strings, brass and synthesizers." }
   - { art: k-heart, title: "My Spanish Heart", date: 1976-10, issue: "Polydor PD2-9003, 1976", discogs: master/119937, text: "A double album with a big cast and a lot of flamenco." }
+  - { art: v-evening, title: "An Evening with Hancock & Corea", date: 1978-02, sessions: "February 1978", issue: "Columbia PC2 35663, 1978", discogs: master/57012, text: "From a tour with two grand pianos and no amplifiers." }
+  - { art: v-zurich, title: "In Concert, Zürich, October 28, 1979", date: 1979-10-28, issue: "ECM 1182/83, 1980", discogs: master/390162, text: "Piano and vibraphone alone on stage. It won a Grammy." }
   - { art: k-trio, title: "Trio Music", date: 1981-11, issue: "ECM 1232, 1982", discogs: master/123543, text: "Vitouš and Haynes again, with one LP of free playing and one of Monk." }
   - { art: k-akoustic, title: "Chick Corea Akoustic Band", date: 1989-01, issue: "GRP, 1989", discogs: master/396328, text: "Standards with John Patitucci and Dave Weckl." }
-
-live:
-  - { art: l-m-fillmore, title: "Fillmore", date: 1970-06, when: "1970", text: "Rock audiences at the Fillmore East and Fillmore West." }
-  - { art: l-m-wight, title: "Isle of Wight", date: 1970-08-29, text: "About 600,000 people, the largest crowd of his career." }
-  - { art: l-corea-circle, title: "Paris Concert", date: 1971-02-21, text: "With Anthony Braxton, Dave Holland and Barry Altschul." }
-  - { art: l-corea-vanguard, title: "Return to Forever", date: 1971-11, text: "The first job by the new band." }
-  - { art: l-corea-hancock, title: "Two Pianos", date: 1978-02, text: "He and Hancock tour with two grand pianos and no amplifiers." }
-  - { art: l-corea-zurich, title: "Zürich", date: 1979-10-28, text: "The duo live, on two ECM records." }
 
 guest:
   - { art: g-sweetrain, title: "Sweet Rain", by: "Stan Getz", date: 1967-03-30, issue: "Verve V6-8693, 1967", discogs: "search/?q=Stan+Getz+Sweet+Rain&type=master", text: "With Ron Carter and Grady Tate. Two of the tunes are by Corea." }
   - { art: u-eclipse, title: "Total Eclipse", by: "Bobby Hutcherson", date: 1968-07-12, issue: "Blue Note BST 84291, 1969", shop: 15341000, discogs: release/15341000, text: "The first record by his quintet with Harold Land." }
   - { art: m-silent, title: "In a Silent Way", by: "Miles Davis", date: 1969-02-18, issue: "Columbia, 1969", discogs: master/8408, text: "Three electric keyboards and John McLaughlin on guitar, edited by Teo Macero from one session." }
   - { art: m-bitches, title: "Bitches Brew", by: "Miles Davis", date: 1969-08-19, when: "19 to 21 August 1969", issue: "Columbia, 1970", discogs: master/8260, text: "A double album made with a large electric band. The sleeve painting is by Mati Klarwein." }
+  - { art: v-fillmore, title: "At Fillmore", by: "Miles Davis", date: 1970-06-17, sessions: "17 to 20 June 1970", issue: "Columbia G 30038, 1970", discogs: master/65664, text: "Four nights for a rock audience in New York, with both Chick Corea and Keith Jarrett on keyboards." }
+  - { art: v-bblive, title: "Bitches Brew Live", by: "Miles Davis", date: 1970-08-29, sessions: "July 1969 and 29 August 1970", issue: "Columbia/Legacy, 2011", discogs: master/324196, text: "Newport 1969 and the Isle of Wight 1970, where he played for hundreds of thousands of people." }
+  - { art: v-elvintown, title: "Live", by: "Elvin Jones", date: 1971-09-12, issue: "PM PMR-004, 1975", discogs: master/606107, text: "A memorial concert for John Coltrane at Town Hall in New York. Corea plays piano, next to Frank Foster and Joe Farrell." }
 
 milestones:
   - { title: "Born in Chelsea", date: 1962-01, when: "12 June 1941", text: "In Massachusetts. His father was a trumpeter and bandleader." }

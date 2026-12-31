@@ -20,15 +20,12 @@ records:
   - { art: x-hawk2, title: "At the Black Hawk, Vol. 2", date: 1959-09-22, sessions: "22 to 24 September 1959", issue: "Contemporary M 3578, 1960", shop: 4105298, discogs: release/4105298, text: "The same photo with the title in red. Victor Feldman is on piano." }
   - { art: x-hawk3, title: "At the Black Hawk, Vol. 3", date: 1959-09-23, sessions: "22 to 24 September 1959", issue: "Contemporary M 3579, 1960", shop: 4058454, discogs: release/4058454, text: "The green one. Long tracks from the same three nights." }
   - { art: x-hawk4, title: "At the Black Hawk, Vol. 4", date: 1959-09-24, sessions: "22 to 24 September 1959", issue: "Contemporary M 3580, 1960", shop: 4007847, discogs: release/4007847, text: "The last volume, with the title in crimson." }
+  - { art: v-mannehole, title: "Live! At the Manne-Hole, Vol. 1", date: 1961-03-03, sessions: "3 to 5 March 1961", issue: "Contemporary M 3593, 1961", discogs: "search/?q=Shelly+Manne+Live%21+At+the+Manne-Hole%2C+Vol.+1&type=master", text: "In the club he had opened in Hollywood a few months before." }
   - { art: x-234, title: "2-3-4", date: 1962-02-05, sessions: "5 and 8 February 1962", issue: "Impulse! A-20, 1962", shop: 735373, discogs: release/735373, text: "Duo, trio and quartet, with Coleman Hawkins and Hank Jones." }
   - { art: x-london, title: "Alive in London", date: 1970-07-30, sessions: "30 and 31 July 1970", issue: "Contemporary S 7629, 1970", discogs: master/640676, text: "Two nights at Ronnie Scott's with a much freer band." }
 
-live:
-  - { art: l-manne-light, title: "The Lighthouse", date: 1953, text: "The club on the pier where the West Coast sound took shape. He was the house drummer for a while." }
-  - { art: l-manne-hole, title: "Shelly's Manne-Hole", date: 1960-11-04, text: "He opens his own club on Cahuenga Boulevard and plays there most weekends." }
-  - { art: l-manne-scotts, title: "Ronnie Scott's", date: 1970-07-30, when: "30 and 31 July 1970", text: "The nights that became Alive in London." }
-
 guest:
+  - { art: v-lighthouse, title: "Sunday Jazz à la Lighthouse", by: "Howard Rumsey's Lighthouse All-Stars", date: 1953-02-21, issue: "Contemporary C 3501, 1953", discogs: master/308240, text: "The club on the pier in Hermosa Beach, where the West Coast sound took shape." }
   - { art: r-west, title: "Way Out West", by: "Sonny Rollins", date: 1957-03-07, issue: "Contemporary, 1957", discogs: master/174528, text: "Cowboy songs with only Ray Brown and Shelly Manne. William Claxton took the photograph in the desert." }
   - { art: z-tomorrow, title: "Tomorrow Is the Question!", by: "Ornette Coleman", date: 1959-01-16, when: "January to March 1959", issue: "Contemporary M 3569, 1959", discogs: master/61722, text: "The piano is gone. Shelly Manne plays drums." }
   - { art: hm-maggie, title: "Maggie's Back in Town!!", by: "Howard McGhee", date: 1961-06-26, issue: "Contemporary M 3596, 1961", discogs: master/308124, text: "With Phineas Newborn, Leroy Vinnegar and Shelly Manne." }

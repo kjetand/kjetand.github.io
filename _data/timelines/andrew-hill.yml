@@ -20,14 +20,11 @@ records:
   - { art: i-grass, title: "Grass Roots", date: 1968-08-05, issue: "Blue Note BST 84303, 1969", discogs: "search/?q=Andrew+Hill+Grass+Roots&type=master", text: "With Lee Morgan and Booker Ervin." }
   - { art: i-lift, title: "Lift Every Voice", date: 1969-05-16, issue: "Blue Note BST 84330, 1970", discogs: "search/?q=Andrew+Hill+Lift+Every+Voice&type=master", text: "A quintet and a choir." }
   - { art: i-passing, title: "Passing Ships", date: 1969-11-07, sessions: "7 and 14 November 1969", issue: "Blue Note, 2003", discogs: master/140565, text: "A nine-piece band, found again in the archives after more than thirty years." }
+  - { art: v-hillmontreux, title: "Live at Montreux", date: 1975-07-20, issue: "Arista Freedom AL 1023, 1975", discogs: master/322866, text: "A solo piano concert by the lake." }
   - { art: i-shades, title: "Shades", date: 1986-07-03, sessions: "3 and 4 July 1986", issue: "Soul Note, 1987", discogs: "search/?q=Andrew+Hill+Shades&type=master", text: "With Clifford Jordan, Rufus Reid and Ben Riley." }
   - { art: i-dusk, title: "Dusk", date: 1999-09, issue: "Palmetto, 2000", discogs: "search/?q=Andrew+Hill+Dusk&type=master", text: "The comeback, inspired by Jean Toomer's book Cane." }
+  - { art: v-beautiful, title: "A Beautiful Day", date: 2002-01-24, sessions: "24 to 26 January 2002", issue: "Palmetto, 2002", discogs: "search/?q=Andrew+Hill+A+Beautiful+Day&type=master", text: "A sixteen-piece band, recorded over three nights at Birdland in New York." }
   - { art: i-lines, title: "Time Lines", date: 2005, issue: "Blue Note, 2006", discogs: "search/?q=Andrew+Hill+Time+Lines&type=master", text: "Back on Blue Note for his last studio album, with Charles Tolliver." }
-
-live:
-  - { art: l-hill-montreux, title: "Montreux", date: 1975-07-20, text: "A solo concert, issued as Live at Montreux." }
-  - { art: l-hill-birdland, title: "Birdland", date: 2002-01-24, when: "24 to 26 January 2002", text: "A sixteen-piece band, recorded as A Beautiful Day." }
-  - { art: l-hill-trinity, title: "Trinity Church", date: 2007-03-29, text: "His last concert, three weeks before he died." }
 
 guest:
   - { art: g-ourthing, title: "Our Thing", by: "Joe Henderson", date: 1963-09-09, issue: "Blue Note BLP 4152, 1964", discogs: master/176821, text: "With Kenny Dorham on trumpet and Pete La Roca on drums, two months before Hill recorded Black Fire." }

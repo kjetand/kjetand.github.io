@@ -19,15 +19,12 @@ records:
   - { art: u-oblique, title: "Oblique", date: 1967-07-21, issue: "Blue Note, 1980", discogs: master/92905, text: "First issued in Japan." }
   - { art: u-patterns, title: "Patterns", date: 1968-03-14, issue: "Blue Note, 1980", discogs: "search/?q=Bobby+Hutcherson+Patterns&type=master", text: "With James Spaulding and Stanley Cowell. It too waited until 1980." }
   - { art: u-eclipse, title: "Total Eclipse", date: 1968-07-12, issue: "Blue Note BST 84291, 1969", shop: 15341000, discogs: release/15341000, text: "The first record by his quintet with Harold Land." }
+  - { art: v-blowup, title: "Blow Up", date: 1969-07-25, issue: "JMY, 1990", discogs: "search/?q=Bobby+Hutcherson+Blow+Up&type=master", text: "The quintet with Harold Land at the festival in Antibes. It took more than twenty years to come out." }
   - { art: u-medina, title: "Medina", date: 1969-08-11, issue: "Blue Note, 1980", discogs: "search/?q=Bobby+Hutcherson+Medina&type=master", text: "More by the band with Harold Land." }
   - { art: u-now, title: "Now!", date: 1969-10-03, sessions: "3 October and 5 November 1969", issue: "Blue Note BST 84333, 1970", discogs: master/92913, text: "With voices, among them Gene McDaniels." }
   - { art: u-sanfran, title: "San Francisco", date: 1970-07-15, issue: "Blue Note BST 84362, 1971", discogs: master/92899, text: "With Harold Land and Joe Sample." }
+  - { art: v-hutchmontreux, title: "Live at Montreux", date: 1973-07-05, issue: "Blue Note BN-LA249-G, 1974", discogs: master/141279, text: "With Woody Shaw on trumpet, on Blue Note's own night at the festival." }
   - { art: u-montara, title: "Montara", date: 1975-08-12, sessions: "12 and 14 August 1975", issue: "Blue Note BN-LA551-G, 1975", discogs: master/92916, text: "Latin grooves from Los Angeles, much sampled later." }
-
-live:
-  - { art: l-hutch-antibes, title: "Antibes", date: 1969-07-25, text: "The quintet with Harold Land on the Riviera." }
-  - { art: l-hutch-montreux, title: "Montreux", date: 1973-07-05, text: "With Woody Shaw, issued as Live at Montreux." }
-  - { art: l-hutch-sf, title: "SFJazz Collective", date: 2004-03, when: "spring 2004", text: "One of the founding members, alongside Joshua Redman." }
 
 guest:
   - { art: j-one, title: "One Step Beyond", by: "Jackie McLean", date: 1963-04-30, issue: "Blue Note BLP 4137, 1964", discogs: master/114691, text: "The first record of Tony Williams, who was seventeen. Grachan Moncur III plays trombone." }
@@ -35,7 +32,10 @@ guest:
   - { art: i-judgment, title: "Judgment!", by: "Andrew Hill", date: 1964-01-08, issue: "Blue Note BLP 4159, 1964", discogs: master/140557, text: "With Bobby Hutcherson and Elvin Jones." }
   - { art: lunch, title: "Out to Lunch!", by: "Eric Dolphy", date: 1964-02-25, issue: "Blue Note 4163, 1964", discogs: master/64167, text: "With Freddie Hubbard, Bobby Hutcherson, Richard Davis and Tony Williams. Released in August 1964, two months after Dolphy's death." }
   - { art: i-andrew, title: "Andrew!!!", by: "Andrew Hill", date: 1964-06-25, issue: "Blue Note BLP 4203, 1968", shop: 22725161, discogs: release/22725161, text: "With John Gilmore and Bobby Hutcherson. It was held back for four years." }
+  - { art: v-newwave, title: "The New Wave in Jazz", by: "Various artists", date: 1965-03-28, issue: "Impulse! A-90, 1965", discogs: master/199879, text: "A benefit night at the Village Gate for the Black Arts Repertory Theatre. Tolliver's own Brilliant Corners arrangement is played by the group with James Spaulding and Bobby Hutcherson." }
   - { art: d-around, title: "Gettin' Around", by: "Dexter Gordon", date: 1965-05-28, when: "28 and 29 May 1965", issue: "Blue Note BLP 4204, 1966", discogs: release/3380709, text: "Hutcherson next to Dexter Gordon, who made no more albums for Blue Note in the sixties after this one." }
+  - { art: v-keystonebop, title: "Keystone Bop", by: "Freddie Hubbard", date: 1981-11, sessions: "November 1981", issue: "Fantasy F-9615, 1982", discogs: master/259321, text: "Live in San Francisco with Joe Henderson and Bobby Hutcherson." }
+  - { art: v-sfjazz, title: "SFJAZZ Collective", by: "SFJAZZ Collective", date: 2004-03, sessions: "spring 2004", issue: "Nonesuch, 2005", discogs: master/274238, text: "The first concerts of the band he helped to start, with Joshua Redman as leader." }
 
 milestones:
   - { title: "Born in Los Angeles", date: 1960-01, when: "27 January 1941", text: "He heard Milt Jackson on a record at twelve and bought a set of vibes." }
